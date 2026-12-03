@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<ellipse cx="100" cy="180" rx="80" ry="6" fill="#1F2A44" opacity="0.1"/>
+<path d="M77 42V24" fill="none" stroke="#5B6478" stroke-width="4" stroke-linecap="round"/>
+<circle cx="77" cy="22" r="4" fill="#FF5A5F"/>
+<rect x="24" y="76" width="36" height="102" fill="#8E7CF0"/>
+<rect x="58" y="42" width="38" height="136" fill="#33B5E5"/>
+<polygon points="124,62 142,40 160,62" fill="#E5671B"/>
+<rect x="124" y="62" width="36" height="116" fill="#FF8A3D"/>
+<rect x="92" y="90" width="36" height="88" fill="#20C5B5"/>
+<rect x="154" y="108" width="26" height="70" fill="#FF5A5F"/>
+<path d="M52 76h8v102h-8zM88 42h8v48h-8zM152 62h8v46h-8zM120 90h8v88h-8zM172 108h8v70h-8z" fill="#1F2A44" opacity="0.12"/>
+<path d="M30 86h8v8h-8zM42 86h8v8h-8zM30 102h8v8h-8zM42 102h8v8h-8zM30 118h8v8h-8zM42 118h8v8h-8zM30 134h8v8h-8zM42 134h8v8h-8zM30 150h8v8h-8zM42 150h8v8h-8zM64 52h8v8h-8zM76 52h8v8h-8zM64 68h8v8h-8zM76 68h8v8h-8zM64 84h8v8h-8zM64 100h8v8h-8zM76 100h8v8h-8zM64 116h8v8h-8zM64 132h8v8h-8zM76 132h8v8h-8zM64 148h8v8h-8zM130 72h8v8h-8zM142 72h8v8h-8zM130 88h8v8h-8zM142 88h8v8h-8zM142 104h8v8h-8zM98 100h8v8h-8zM110 100h8v8h-8zM98 116h8v8h-8zM110 132h8v8h-8zM98 148h8v8h-8zM110 148h8v8h-8zM160 118h8v8h-8zM160 134h8v8h-8zM160 150h8v8h-8z" fill="#FFFFFF" opacity="0.6"/>
+<path d="M76 158h10v20H76zM102 164h12v14h-12z" fill="#1F2A44" opacity="0.3"/>
+</svg>

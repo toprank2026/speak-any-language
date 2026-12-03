@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<rect x="97" y="26" width="6" height="104" rx="3" fill="#7A4E31"/>
+<polygon points="103,24 122,30 103,36" fill="#FF5A5F" stroke="#FF5A5F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 38Q152 80 164 124H106Z" fill="#FFFFFF"/>
+<path d="M106 98H154L158 107H106Z" fill="#FF5A5F"/>
+<path d="M94 48Q66 90 52 124H94Z" fill="#FFC93C"/>
+<path d="M94 64Q78 92 70 112" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+<path d="M28 128H174Q168 152 150 162H52Q34 152 28 128Z" fill="#FF5A5F"/>
+<rect x="24" y="124" width="154" height="8" rx="4" fill="#D93A40"/>
+<circle cx="70" cy="143" r="4.5" fill="#FFFFFF"/>
+<circle cx="100" cy="143" r="4.5" fill="#FFFFFF"/>
+<circle cx="130" cy="143" r="4.5" fill="#FFFFFF"/>
+<path d="M16 158Q30 148 44 158Q58 168 72 158Q86 148 100 158Q114 168 128 158Q142 148 156 158Q170 168 184 158V170Q184 176 178 176H22Q16 176 16 170Z" fill="#33B5E5"/>
+<path d="M28 168Q36 164 44 168M106 170Q114 166 122 170M150 168Q158 164 166 168" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>

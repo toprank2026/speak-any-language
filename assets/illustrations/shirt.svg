@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M70 30L100 40L130 30L160 44L180 116L158 126L146 88V170Q100 180 54 170V88L42 126L20 116L40 44Z" fill="#33B5E5" stroke="#33B5E5" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,116 158,126 154.5,115 176.5,105" fill="#1E8FC0" stroke="#1E8FC0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="20,116 42,126 45.5,115 23.5,105" fill="#1E8FC0" stroke="#1E8FC0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 92V170" fill="none" stroke="#1E8FC0" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+<path d="M100 44V174" fill="none" stroke="#1E8FC0" stroke-width="3" stroke-linecap="round"/>
+<path d="M118 92h22v16q0 6-11 9q-11-3-11-9z" fill="#1E8FC0"/>
+<polygon points="70,30 100,42 86,62 64,40" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,30 100,42 114,62 136,40" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100" cy="76" r="3.5" fill="#FFFFFF"/>
+<circle cx="100" cy="102" r="3.5" fill="#FFFFFF"/>
+<circle cx="100" cy="128" r="3.5" fill="#FFFFFF"/>
+<circle cx="100" cy="154" r="3.5" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,912 @@
+{
+  "language": "zh",
+  "groups": [
+    { "id": "basics", "title": { "en": "Basics", "ar": "الأساسيات", "zh": "基础" }, "color": "sky" },
+    { "id": "nature", "title": { "en": "Nature", "ar": "الطبيعة", "zh": "自然" }, "color": "grass" },
+    { "id": "people", "title": { "en": "People & body", "ar": "الإنسان والجسم", "zh": "人与身体" }, "color": "rose" },
+    { "id": "animals", "title": { "en": "Animals", "ar": "الحيوانات", "zh": "动物" }, "color": "sun" },
+    { "id": "things", "title": { "en": "Things", "ar": "الأشياء", "zh": "物品" }, "color": "plum" }
+  ],
+  "characters": [
+    {
+      "char": "一",
+      "pinyin": "yī",
+      "meaning": { "en": "one", "ar": "واحد" },
+      "group": "basics",
+      "illustration": "pic_one",
+      "color": "earth",
+      "story": {
+        "en": "One long log lies flat on the ground: a single stroke for the number one — the easiest character of all!",
+        "ar": "جذع طويل واحد ممدود على الأرض: خطّ واحد للعدد واحد، إنه أسهل رمز على الإطلاق!"
+      },
+      "components": [],
+      "compounds": [
+        { "text": "一起", "pinyin": "yì qǐ", "meaning": { "en": "together", "ar": "معًا" } },
+        { "text": "一样", "pinyin": "yí yàng", "meaning": { "en": "the same", "ar": "متماثل" } },
+        { "text": "第一", "pinyin": "dì yī", "meaning": { "en": "first", "ar": "الأول" } }
+      ]
+    },
+    {
+      "char": "二",
+      "pinyin": "èr",
+      "meaning": { "en": "two", "ar": "اثنان" },
+      "group": "basics",
+      "illustration": "pic_two",
+      "color": "sky",
+      "story": {
+        "en": "Two logs lie one above the other, a short one on top and a long one below: two strokes for two.",
+        "ar": "جذعان ممدودان أحدهما فوق الآخر، القصير في الأعلى والطويل في الأسفل: خطّان للعدد اثنين."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "二十", "pinyin": "èr shí", "meaning": { "en": "twenty", "ar": "عشرون" } },
+        { "text": "第二", "pinyin": "dì èr", "meaning": { "en": "second", "ar": "الثاني" } },
+        { "text": "星期二", "pinyin": "xīng qī èr", "meaning": { "en": "Tuesday", "ar": "يوم الثلاثاء" } }
+      ]
+    },
+    {
+      "char": "三",
+      "pinyin": "sān",
+      "meaning": { "en": "three", "ar": "ثلاثة" },
+      "group": "basics",
+      "illustration": "pic_three",
+      "color": "teal",
+      "story": {
+        "en": "Three layers stacked up — count the strokes: three! The middle one is the shortest, the bottom one the longest.",
+        "ar": "ثلاث طبقات بعضها فوق بعض، عُدّ الخطوط: ثلاثة! الخط الأوسط هو الأقصر، والسفلي هو الأطول."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "三十", "pinyin": "sān shí", "meaning": { "en": "thirty", "ar": "ثلاثون" } },
+        { "text": "星期三", "pinyin": "xīng qī sān", "meaning": { "en": "Wednesday", "ar": "يوم الأربعاء" } },
+        { "text": "三明治", "pinyin": "sān míng zhì", "meaning": { "en": "sandwich", "ar": "شطيرة" } }
+      ]
+    },
+    {
+      "char": "上",
+      "pinyin": "shàng",
+      "meaning": { "en": "up, above", "ar": "فوق، أعلى" },
+      "group": "basics",
+      "illustration": "pic_up",
+      "color": "sun",
+      "story": {
+        "en": "A flagpole stands on the long ground line with a little flag on its side — everything here is above the ground: up!",
+        "ar": "سارية منتصبة على خط الأرض الطويل وعلى جانبها راية صغيرة: كل شيء هنا فوق الأرض، إلى الأعلى!"
+      },
+      "components": [],
+      "compounds": [
+        { "text": "上午", "pinyin": "shàng wǔ", "meaning": { "en": "morning", "ar": "الصباح" } },
+        { "text": "晚上", "pinyin": "wǎn shang", "meaning": { "en": "evening", "ar": "المساء" } },
+        { "text": "马上", "pinyin": "mǎ shàng", "meaning": { "en": "right away", "ar": "فورًا" } }
+      ]
+    },
+    {
+      "char": "下",
+      "pinyin": "xià",
+      "meaning": { "en": "down, below", "ar": "تحت، أسفل" },
+      "group": "basics",
+      "illustration": "pic_down",
+      "color": "flame",
+      "story": {
+        "en": "It’s 上 flipped upside down: under a long beam hangs a cord with a little lantern beside it — down, below!",
+        "ar": "إنه 上 مقلوبًا: تحت عارضة طويلة يتدلّى حبل وبجانبه فانوس صغير، إلى الأسفل!"
+      },
+      "components": [],
+      "compounds": [
+        { "text": "下午", "pinyin": "xià wǔ", "meaning": { "en": "afternoon", "ar": "بعد الظهر" } },
+        { "text": "下雨", "pinyin": "xià yǔ", "meaning": { "en": "it rains", "ar": "تمطر" } },
+        { "text": "下课", "pinyin": "xià kè", "meaning": { "en": "class is over", "ar": "انتهاء الدرس" } }
+      ]
+    },
+    {
+      "char": "中",
+      "pinyin": "zhōng",
+      "meaning": { "en": "middle, center", "ar": "وسط، منتصف" },
+      "group": "basics",
+      "illustration": "pic_middle",
+      "color": "coral",
+      "story": {
+        "en": "An arrow shoots straight through the middle of a target — a perfect hit, right in the center!",
+        "ar": "سهم يخترق الهدف من منتصفه تمامًا: إصابة مثالية في الوسط!"
+      },
+      "components": [],
+      "compounds": [
+        { "text": "中国", "pinyin": "Zhōng guó", "meaning": { "en": "China", "ar": "الصين" } },
+        { "text": "中文", "pinyin": "Zhōng wén", "meaning": { "en": "Chinese (language)", "ar": "اللغة الصينية" } },
+        { "text": "中午", "pinyin": "zhōng wǔ", "meaning": { "en": "noon", "ar": "الظهر" } }
+      ]
+    },
+    {
+      "char": "大",
+      "pinyin": "dà",
+      "meaning": { "en": "big", "ar": "كبير" },
+      "group": "basics",
+      "illustration": "pic_big",
+      "color": "plum",
+      "story": {
+        "en": "A person 人 stretches both arms (the line across) as wide as they can: “It was this big!”",
+        "ar": "شخص 人 يمدّ ذراعيه (الخط الأفقي) على أوسع ما يمكن وكأنه يقول: «كان بهذا الحجم!»"
+      },
+      "components": [],
+      "compounds": [
+        { "text": "大家", "pinyin": "dà jiā", "meaning": { "en": "everyone", "ar": "الجميع" } },
+        { "text": "大学", "pinyin": "dà xué", "meaning": { "en": "university", "ar": "جامعة" } },
+        { "text": "长大", "pinyin": "zhǎng dà", "meaning": { "en": "grow up", "ar": "يكبر" } }
+      ]
+    },
+    {
+      "char": "小",
+      "pinyin": "xiǎo",
+      "meaning": { "en": "small", "ar": "صغير" },
+      "group": "basics",
+      "illustration": "pic_small",
+      "color": "grass",
+      "story": {
+        "en": "A tiny sprout pokes up from the ground with a little leaf on each side — everything about it is small.",
+        "ar": "برعم صغير يطلّ من الأرض وعلى كل جانب منه ورقة صغيرة: كل ما فيه صغير."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "小时", "pinyin": "xiǎo shí", "meaning": { "en": "hour", "ar": "ساعة" } },
+        { "text": "小心", "pinyin": "xiǎo xīn", "meaning": { "en": "be careful", "ar": "احذر" } },
+        { "text": "小孩", "pinyin": "xiǎo hái", "meaning": { "en": "child", "ar": "طفل" } }
+      ]
+    },
+    {
+      "char": "人",
+      "pinyin": "rén",
+      "meaning": { "en": "person", "ar": "شخص، إنسان" },
+      "group": "basics",
+      "illustration": "pic_person",
+      "color": "rose",
+      "story": {
+        "en": "Two strokes lean on each other like a pair of legs in mid-stride — a person walking.",
+        "ar": "خطّان يستند أحدهما إلى الآخر كساقين في منتصف الخطوة: إنسان يمشي."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "人们", "pinyin": "rén men", "meaning": { "en": "people", "ar": "الناس" } },
+        { "text": "工人", "pinyin": "gōng rén", "meaning": { "en": "worker", "ar": "عامل" } },
+        { "text": "中国人", "pinyin": "Zhōng guó rén", "meaning": { "en": "Chinese person", "ar": "شخص صيني" } }
+      ]
+    },
+    {
+      "char": "天",
+      "pinyin": "tiān",
+      "meaning": { "en": "sky; day", "ar": "سماء؛ يوم" },
+      "group": "basics",
+      "illustration": "pic_sky",
+      "color": "sky",
+      "story": {
+        "en": "Above a big person 大 stretches one more line 一 — the sky, high over everyone’s head.",
+        "ar": "فوق الشخص الكبير 大 يمتدّ خطّ آخر 一: إنها السماء العالية فوق رؤوس الجميع."
+      },
+      "components": ["一", "大"],
+      "compounds": [
+        { "text": "今天", "pinyin": "jīn tiān", "meaning": { "en": "today", "ar": "اليوم" } },
+        { "text": "明天", "pinyin": "míng tiān", "meaning": { "en": "tomorrow", "ar": "غدًا" } },
+        { "text": "天气", "pinyin": "tiān qì", "meaning": { "en": "weather", "ar": "الطقس" } }
+      ]
+    },
+    {
+      "char": "日",
+      "pinyin": "rì",
+      "meaning": { "en": "sun; day", "ar": "شمس؛ يوم" },
+      "group": "nature",
+      "illustration": "pic_sun",
+      "color": "sun",
+      "story": {
+        "en": "Long ago it was drawn as a round sun with a dot in the middle. Over time the circle became a box and the dot a line — the sun in a window.",
+        "ar": "قديمًا كان يُرسم على شكل شمس مستديرة في وسطها نقطة، ومع الزمن صارت الدائرة مربّعًا والنقطة خطًّا، كأنها شمس تطلّ من نافذة."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "生日", "pinyin": "shēng rì", "meaning": { "en": "birthday", "ar": "عيد ميلاد" } },
+        { "text": "节日", "pinyin": "jié rì", "meaning": { "en": "festival, holiday", "ar": "عيد، مناسبة" } },
+        { "text": "日本", "pinyin": "Rì běn", "meaning": { "en": "Japan", "ar": "اليابان" } }
+      ]
+    },
+    {
+      "char": "月",
+      "pinyin": "yuè",
+      "meaning": { "en": "moon; month", "ar": "قمر؛ شهر" },
+      "group": "nature",
+      "illustration": "pic_moon",
+      "color": "plum",
+      "story": {
+        "en": "A tall crescent moon with two wisps of cloud drifting across it. The moon goes through its phases in about a month, so 月 also means “month”.",
+        "ar": "هلال طويل تعبره غيمتان خفيفتان. ويُكمل القمر دورته في نحو شهر، لذلك يعني 月 «الشهر» أيضًا."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "月亮", "pinyin": "yuè liang", "meaning": { "en": "the moon", "ar": "القمر" } },
+        { "text": "上个月", "pinyin": "shàng ge yuè", "meaning": { "en": "last month", "ar": "الشهر الماضي" } },
+        { "text": "月饼", "pinyin": "yuè bǐng", "meaning": { "en": "mooncake", "ar": "كعكة القمر" } }
+      ]
+    },
+    {
+      "char": "明",
+      "pinyin": "míng",
+      "meaning": { "en": "bright", "ar": "مضيء، ساطع" },
+      "group": "nature",
+      "illustration": "pic_bright",
+      "color": "sky",
+      "story": {
+        "en": "The sun 日 and the moon 月 shine side by side — what could be brighter?",
+        "ar": "الشمس 日 والقمر 月 يسطعان جنبًا إلى جنب: فهل هناك ما هو أشدّ ضياءً؟"
+      },
+      "components": ["日", "月"],
+      "compounds": [
+        { "text": "明天", "pinyin": "míng tiān", "meaning": { "en": "tomorrow", "ar": "غدًا" } },
+        { "text": "明白", "pinyin": "míng bai", "meaning": { "en": "understand", "ar": "يفهم" } },
+        { "text": "聪明", "pinyin": "cōng ming", "meaning": { "en": "clever", "ar": "ذكي" } }
+      ]
+    },
+    {
+      "char": "山",
+      "pinyin": "shān",
+      "meaning": { "en": "mountain", "ar": "جبل" },
+      "group": "nature",
+      "illustration": "pic_mountain",
+      "color": "earth",
+      "story": {
+        "en": "Three peaks rise from one wide base, the middle one the tallest — a mountain range!",
+        "ar": "ثلاث قمم ترتفع من قاعدة عريضة واحدة، والوسطى أعلاها: إنها سلسلة جبال!"
+      },
+      "components": [],
+      "compounds": [
+        { "text": "火山", "pinyin": "huǒ shān", "meaning": { "en": "volcano", "ar": "بركان" } },
+        { "text": "爬山", "pinyin": "pá shān", "meaning": { "en": "climb mountains", "ar": "يتسلّق الجبال" } },
+        { "text": "山水", "pinyin": "shān shuǐ", "meaning": { "en": "landscape", "ar": "مناظر طبيعية" } }
+      ]
+    },
+    {
+      "char": "火",
+      "pinyin": "huǒ",
+      "meaning": { "en": "fire", "ar": "نار" },
+      "group": "nature",
+      "illustration": "pic_fire",
+      "color": "flame",
+      "story": {
+        "en": "A flame leaps up in the middle, with two sparks flying off its sides.",
+        "ar": "لهب يرتفع في الوسط وتتطاير منه شرارتان على الجانبين."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "火山", "pinyin": "huǒ shān", "meaning": { "en": "volcano", "ar": "بركان" } },
+        { "text": "火车", "pinyin": "huǒ chē", "meaning": { "en": "train", "ar": "قطار" } },
+        { "text": "大火", "pinyin": "dà huǒ", "meaning": { "en": "big fire", "ar": "حريق كبير" } }
+      ]
+    },
+    {
+      "char": "炎",
+      "pinyin": "yán",
+      "meaning": { "en": "blazing, scorching", "ar": "ملتهب، شديد الحرارة" },
+      "group": "nature",
+      "illustration": "pic_flame",
+      "color": "coral",
+      "story": {
+        "en": "Fire 火 piled on top of fire 火 — flame upon flame makes a roaring, scorching blaze.",
+        "ar": "نار 火 فوق نار 火: لهب فوق لهب يصنع حريقًا مستعرًا شديد الحرارة."
+      },
+      "components": ["火", "火"],
+      "compounds": [
+        { "text": "炎热", "pinyin": "yán rè", "meaning": { "en": "scorching hot", "ar": "حارّ جدًّا" } },
+        { "text": "发炎", "pinyin": "fā yán", "meaning": { "en": "become inflamed", "ar": "يلتهب" } },
+        { "text": "肺炎", "pinyin": "fèi yán", "meaning": { "en": "pneumonia", "ar": "التهاب رئوي" } }
+      ]
+    },
+    {
+      "char": "水",
+      "pinyin": "shuǐ",
+      "meaning": { "en": "water", "ar": "ماء" },
+      "group": "nature",
+      "illustration": "pic_water",
+      "color": "sky",
+      "story": {
+        "en": "A stream flows down the middle while splashes leap out on both sides.",
+        "ar": "جدول ماء يجري في الوسط، والرذاذ يتطاير على جانبيه."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "水果", "pinyin": "shuǐ guǒ", "meaning": { "en": "fruit", "ar": "فاكهة" } },
+        { "text": "喝水", "pinyin": "hē shuǐ", "meaning": { "en": "drink water", "ar": "يشرب الماء" } },
+        { "text": "开水", "pinyin": "kāi shuǐ", "meaning": { "en": "boiled water", "ar": "ماء مغلي" } }
+      ]
+    },
+    {
+      "char": "木",
+      "pinyin": "mù",
+      "meaning": { "en": "tree; wood", "ar": "شجرة؛ خشب" },
+      "group": "nature",
+      "illustration": "pic_tree",
+      "color": "grass",
+      "story": {
+        "en": "A tree: the line across is its branches, the tall stroke its trunk, and the two slanting strokes its roots spreading into the ground.",
+        "ar": "شجرة: الخط الأفقي أغصانها، والخط العمودي جذعها، والخطّان المائلان جذورها الممتدّة في الأرض."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "木头", "pinyin": "mù tou", "meaning": { "en": "wood", "ar": "خشب" } },
+        { "text": "树木", "pinyin": "shù mù", "meaning": { "en": "trees", "ar": "أشجار" } },
+        { "text": "积木", "pinyin": "jī mù", "meaning": { "en": "building blocks (toy)", "ar": "مكعبات البناء" } }
+      ]
+    },
+    {
+      "char": "林",
+      "pinyin": "lín",
+      "meaning": { "en": "woods, grove", "ar": "أيكة، غابة صغيرة" },
+      "group": "nature",
+      "illustration": "pic_woods",
+      "color": "teal",
+      "story": {
+        "en": "Two trees 木 stand side by side — the left one tucks in its root to make room. Two trees together make a grove.",
+        "ar": "شجرتان 木 جنبًا إلى جنب، واليسرى تضمّ جذرها لتُفسح المكان لأختها. شجرتان معًا تصنعان غابة صغيرة."
+      },
+      "components": ["木", "木"],
+      "compounds": [
+        { "text": "森林", "pinyin": "sēn lín", "meaning": { "en": "forest", "ar": "غابة" } },
+        { "text": "树林", "pinyin": "shù lín", "meaning": { "en": "woods", "ar": "غابة صغيرة" } },
+        { "text": "竹林", "pinyin": "zhú lín", "meaning": { "en": "bamboo grove", "ar": "غابة خيزران" } }
+      ]
+    },
+    {
+      "char": "森",
+      "pinyin": "sēn",
+      "meaning": { "en": "dense forest", "ar": "غابة كثيفة" },
+      "group": "nature",
+      "illustration": "pic_forest",
+      "color": "grass",
+      "story": {
+        "en": "Three trees 木, one on top and two below. So many trees together make a deep, dense forest.",
+        "ar": "ثلاث أشجار 木، واحدة في الأعلى واثنتان في الأسفل. أشجار كثيرة معًا تصنع غابة كثيفة."
+      },
+      "components": ["木", "木", "木"],
+      "compounds": [
+        { "text": "森林", "pinyin": "sēn lín", "meaning": { "en": "forest", "ar": "غابة" } },
+        { "text": "阴森", "pinyin": "yīn sēn", "meaning": { "en": "gloomy, eerie", "ar": "موحش، مخيف" } },
+        { "text": "森林公园", "pinyin": "sēn lín gōng yuán", "meaning": { "en": "forest park", "ar": "منتزه غابات" } }
+      ]
+    },
+    {
+      "char": "土",
+      "pinyin": "tǔ",
+      "meaning": { "en": "soil, earth", "ar": "تراب، تربة" },
+      "group": "nature",
+      "illustration": "pic_earth",
+      "color": "earth",
+      "story": {
+        "en": "A small mound of soil sits on the long ground line, with a sprout poking up through it — the earth where plants grow.",
+        "ar": "كومة صغيرة من التراب فوق خط الأرض الطويل، وبرعم يطلّ منها: إنها التربة التي تنمو فيها النباتات."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "土豆", "pinyin": "tǔ dòu", "meaning": { "en": "potato", "ar": "بطاطس" } },
+        { "text": "土地", "pinyin": "tǔ dì", "meaning": { "en": "land", "ar": "أرض" } },
+        { "text": "泥土", "pinyin": "ní tǔ", "meaning": { "en": "soil, mud", "ar": "طين، تراب" } }
+      ]
+    },
+    {
+      "char": "石",
+      "pinyin": "shí",
+      "meaning": { "en": "stone, rock", "ar": "حجر، صخر" },
+      "group": "nature",
+      "illustration": "pic_stone",
+      "color": "plum",
+      "story": {
+        "en": "Under the jutting edge of a cliff lies a rock — the slanting stroke is the cliff face, the little box the rock.",
+        "ar": "تحت حافة جرف بارزة تستقرّ صخرة: الخط المائل واجهة الجرف، والمربّع الصغير هو الصخرة."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "石头", "pinyin": "shí tou", "meaning": { "en": "stone", "ar": "حجر" } },
+        { "text": "石油", "pinyin": "shí yóu", "meaning": { "en": "oil (petroleum)", "ar": "نفط" } },
+        { "text": "宝石", "pinyin": "bǎo shí", "meaning": { "en": "gem", "ar": "حجر كريم" } }
+      ]
+    },
+    {
+      "char": "田",
+      "pinyin": "tián",
+      "meaning": { "en": "field, farmland", "ar": "حقل، أرض زراعية" },
+      "group": "nature",
+      "illustration": "pic_field",
+      "color": "grass",
+      "story": {
+        "en": "A rice field seen from above, split by little paths into four neat plots.",
+        "ar": "حقل أرز يُرى من الأعلى، تقسمه ممرّات صغيرة إلى أربع قطع مرتّبة."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "种田", "pinyin": "zhòng tián", "meaning": { "en": "farm the land", "ar": "يزرع الأرض" } },
+        { "text": "稻田", "pinyin": "dào tián", "meaning": { "en": "rice paddy", "ar": "حقل أرز" } },
+        { "text": "田野", "pinyin": "tián yě", "meaning": { "en": "open fields", "ar": "حقول واسعة" } }
+      ]
+    },
+    {
+      "char": "雨",
+      "pinyin": "yǔ",
+      "meaning": { "en": "rain", "ar": "مطر" },
+      "group": "nature",
+      "illustration": "pic_rain",
+      "color": "teal",
+      "story": {
+        "en": "Raindrops patter down from a cloud: the top line is the sky, the frame the cloud, and the four dots the drops.",
+        "ar": "قطرات المطر تتساقط من الغيمة: الخط العلوي هو السماء، والإطار هو الغيمة، والنقاط الأربع هي القطرات."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "下雨", "pinyin": "xià yǔ", "meaning": { "en": "it rains", "ar": "تمطر" } },
+        { "text": "雨伞", "pinyin": "yǔ sǎn", "meaning": { "en": "umbrella", "ar": "مظلة" } },
+        { "text": "大雨", "pinyin": "dà yǔ", "meaning": { "en": "heavy rain", "ar": "مطر غزير" } }
+      ]
+    },
+    {
+      "char": "云",
+      "pinyin": "yún",
+      "meaning": { "en": "cloud", "ar": "سحابة، غيمة" },
+      "group": "nature",
+      "illustration": "pic_cloud",
+      "color": "sky",
+      "story": {
+        "en": "Under two lines of sky, a puff of cloud curls up and around like steam.",
+        "ar": "تحت خطّين يمثّلان السماء، تلتفّ غيمة كنفثة من البخار."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "白云", "pinyin": "bái yún", "meaning": { "en": "white cloud", "ar": "سحابة بيضاء" } },
+        { "text": "多云", "pinyin": "duō yún", "meaning": { "en": "cloudy", "ar": "غائم" } },
+        { "text": "乌云", "pinyin": "wū yún", "meaning": { "en": "dark cloud", "ar": "سحابة داكنة" } }
+      ]
+    },
+    {
+      "char": "竹",
+      "pinyin": "zhú",
+      "meaning": { "en": "bamboo", "ar": "خيزران" },
+      "group": "nature",
+      "illustration": "pic_bamboo",
+      "color": "teal",
+      "story": {
+        "en": "Two bamboo stalks stand side by side, their leaves drooping from the top.",
+        "ar": "ساقا خيزران تقفان جنبًا إلى جنب، وأوراقهما تتدلّى من الأعلى."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "竹子", "pinyin": "zhú zi", "meaning": { "en": "bamboo", "ar": "خيزران" } },
+        { "text": "竹林", "pinyin": "zhú lín", "meaning": { "en": "bamboo grove", "ar": "غابة خيزران" } },
+        { "text": "爆竹", "pinyin": "bào zhú", "meaning": { "en": "firecracker", "ar": "مفرقعات" } }
+      ]
+    },
+    {
+      "char": "米",
+      "pinyin": "mǐ",
+      "meaning": { "en": "rice", "ar": "أرز" },
+      "group": "nature",
+      "illustration": "pic_rice",
+      "color": "sun",
+      "story": {
+        "en": "Grains of rice burst off the stalk in every direction — two fly up, two fly down.",
+        "ar": "حبوب الأرز تتطاير من السنبلة في كل اتجاه: اثنتان إلى الأعلى واثنتان إلى الأسفل."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "米饭", "pinyin": "mǐ fàn", "meaning": { "en": "cooked rice", "ar": "أرز مطبوخ" } },
+        { "text": "大米", "pinyin": "dà mǐ", "meaning": { "en": "rice (uncooked)", "ar": "أرز غير مطبوخ" } },
+        { "text": "玉米", "pinyin": "yù mǐ", "meaning": { "en": "corn", "ar": "ذرة" } }
+      ]
+    },
+    {
+      "char": "女",
+      "pinyin": "nǚ",
+      "meaning": { "en": "woman, female", "ar": "امرأة، أنثى" },
+      "group": "people",
+      "illustration": "pic_woman",
+      "color": "rose",
+      "story": {
+        "en": "A graceful woman sits with her arms crossed in front of her — the long line across is her arms.",
+        "ar": "امرأة أنيقة تجلس وذراعاها متقاطعتان أمامها، والخط الأفقي الطويل هو ذراعاها."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "女儿", "pinyin": "nǚ ér", "meaning": { "en": "daughter", "ar": "ابنة" } },
+        { "text": "女人", "pinyin": "nǚ rén", "meaning": { "en": "woman", "ar": "امرأة" } },
+        { "text": "女孩", "pinyin": "nǚ hái", "meaning": { "en": "girl", "ar": "فتاة" } }
+      ]
+    },
+    {
+      "char": "子",
+      "pinyin": "zǐ",
+      "meaning": { "en": "child; son", "ar": "طفل؛ ابن" },
+      "group": "people",
+      "illustration": "pic_child",
+      "color": "sky",
+      "story": {
+        "en": "A swaddled baby: a little head on top, arms stretched wide, and legs wrapped up into one hooked line.",
+        "ar": "رضيع مقمّط: رأس صغير في الأعلى، وذراعان ممدودتان، وساقان ملفوفتان في خط واحد معقوف."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "孩子", "pinyin": "hái zi", "meaning": { "en": "child", "ar": "طفل" } },
+        { "text": "儿子", "pinyin": "ér zi", "meaning": { "en": "son", "ar": "ابن" } },
+        { "text": "桌子", "pinyin": "zhuō zi", "meaning": { "en": "table", "ar": "طاولة" } }
+      ]
+    },
+    {
+      "char": "好",
+      "pinyin": "hǎo",
+      "meaning": { "en": "good", "ar": "جيد" },
+      "group": "people",
+      "illustration": "pic_good",
+      "color": "sun",
+      "story": {
+        "en": "A mother 女 hugging her child 子 — what could be better? That’s good!",
+        "ar": "أمّ 女 تحتضن طفلها 子: هل هناك ما هو أجمل من ذلك؟ إنه شيء جيد!"
+      },
+      "components": ["女", "子"],
+      "compounds": [
+        { "text": "你好", "pinyin": "nǐ hǎo", "meaning": { "en": "hello", "ar": "مرحبًا" } },
+        { "text": "好吃", "pinyin": "hǎo chī", "meaning": { "en": "delicious", "ar": "لذيذ" } },
+        { "text": "好看", "pinyin": "hǎo kàn", "meaning": { "en": "good-looking", "ar": "جميل" } }
+      ]
+    },
+    {
+      "char": "从",
+      "pinyin": "cóng",
+      "meaning": { "en": "from; follow", "ar": "من؛ يتبع" },
+      "group": "people",
+      "illustration": "pic_follow",
+      "color": "teal",
+      "story": {
+        "en": "One person 人 walks right behind another 人, following in their footsteps. Today 从 usually means “from”, as in “from here”.",
+        "ar": "شخص 人 يمشي خلف شخص آخر 人 ويتبع خطاه. واليوم يعني 从 غالبًا «من»، كما في «من هنا»."
+      },
+      "components": ["人", "人"],
+      "compounds": [
+        { "text": "从前", "pinyin": "cóng qián", "meaning": { "en": "once upon a time; formerly", "ar": "كان يا ما كان؛ في الماضي" } },
+        { "text": "从小", "pinyin": "cóng xiǎo", "meaning": { "en": "since childhood", "ar": "منذ الصغر" } },
+        { "text": "服从", "pinyin": "fú cóng", "meaning": { "en": "obey", "ar": "يطيع" } }
+      ]
+    },
+    {
+      "char": "众",
+      "pinyin": "zhòng",
+      "meaning": { "en": "crowd", "ar": "حشد، جمهور" },
+      "group": "people",
+      "illustration": "pic_crowd",
+      "color": "plum",
+      "story": {
+        "en": "Three people 人, one on top and two below. When people gather like this, you’ve got a crowd.",
+        "ar": "ثلاثة أشخاص 人، واحد في الأعلى واثنان في الأسفل. وحين يجتمع الناس هكذا يصبحون حشدًا."
+      },
+      "components": ["人", "人", "人"],
+      "compounds": [
+        { "text": "观众", "pinyin": "guān zhòng", "meaning": { "en": "audience", "ar": "الجمهور، المشاهدون" } },
+        { "text": "大众", "pinyin": "dà zhòng", "meaning": { "en": "the general public", "ar": "عامة الناس" } },
+        { "text": "众多", "pinyin": "zhòng duō", "meaning": { "en": "numerous", "ar": "عديد، كثير" } }
+      ]
+    },
+    {
+      "char": "休",
+      "pinyin": "xiū",
+      "meaning": { "en": "rest", "ar": "راحة" },
+      "group": "people",
+      "illustration": "pic_rest",
+      "color": "grass",
+      "story": {
+        "en": "A person 亻 (that’s 人 written on the side) leans against a tree 木 — time to rest.",
+        "ar": "شخص 亻 (أي 人 حين يُكتب على الجانب) يستند إلى شجرة 木: حان وقت الراحة."
+      },
+      "components": ["人", "木"],
+      "compounds": [
+        { "text": "休息", "pinyin": "xiū xi", "meaning": { "en": "rest", "ar": "يستريح" } },
+        { "text": "休假", "pinyin": "xiū jià", "meaning": { "en": "take a vacation", "ar": "يأخذ إجازة" } },
+        { "text": "退休", "pinyin": "tuì xiū", "meaning": { "en": "retire", "ar": "يتقاعد" } }
+      ]
+    },
+    {
+      "char": "男",
+      "pinyin": "nán",
+      "meaning": { "en": "man, male", "ar": "رجل، ذكر" },
+      "group": "people",
+      "illustration": "pic_man",
+      "color": "earth",
+      "story": {
+        "en": "Strength 力 at work in the field 田 — in ancient China, the one plowing the fields was the man.",
+        "ar": "قوة 力 تعمل في الحقل 田: ففي الصين القديمة كان الرجل هو من يحرث الحقول."
+      },
+      "components": ["田", "力"],
+      "compounds": [
+        { "text": "男人", "pinyin": "nán rén", "meaning": { "en": "man", "ar": "رجل" } },
+        { "text": "男孩", "pinyin": "nán hái", "meaning": { "en": "boy", "ar": "ولد، صبي" } },
+        { "text": "男生", "pinyin": "nán shēng", "meaning": { "en": "male student, boy", "ar": "طالب، فتى" } }
+      ]
+    },
+    {
+      "char": "口",
+      "pinyin": "kǒu",
+      "meaning": { "en": "mouth; opening", "ar": "فم؛ فتحة" },
+      "group": "people",
+      "illustration": "pic_mouth",
+      "color": "coral",
+      "story": {
+        "en": "A wide-open mouth, as if saying “ah!” — a simple square opening.",
+        "ar": "فم مفتوح على اتساعه كأنه يقول «آه!»: فتحة مربّعة بسيطة."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "门口", "pinyin": "mén kǒu", "meaning": { "en": "doorway", "ar": "مدخل الباب" } },
+        { "text": "出口", "pinyin": "chū kǒu", "meaning": { "en": "exit", "ar": "مخرج" } },
+        { "text": "人口", "pinyin": "rén kǒu", "meaning": { "en": "population", "ar": "عدد السكان" } }
+      ]
+    },
+    {
+      "char": "品",
+      "pinyin": "pǐn",
+      "meaning": { "en": "goods; quality", "ar": "بضاعة؛ جودة" },
+      "group": "people",
+      "illustration": "pic_goods",
+      "color": "flame",
+      "story": {
+        "en": "Three boxes 口, one stacked on two — a pile of goods. Or three mouths 口 tasting together: 品 also means “to savor”.",
+        "ar": "ثلاثة صناديق 口، واحد فوق اثنين: كومة من البضائع. أو ثلاثة أفواه 口 تتذوّق معًا، لذا يعني 品 أيضًا «يتذوّق»."
+      },
+      "components": ["口", "口", "口"],
+      "compounds": [
+        { "text": "商品", "pinyin": "shāng pǐn", "meaning": { "en": "goods, merchandise", "ar": "بضائع، سلع" } },
+        { "text": "食品", "pinyin": "shí pǐn", "meaning": { "en": "food products", "ar": "مواد غذائية" } },
+        { "text": "品尝", "pinyin": "pǐn cháng", "meaning": { "en": "taste, savor", "ar": "يتذوّق" } }
+      ]
+    },
+    {
+      "char": "目",
+      "pinyin": "mù",
+      "meaning": { "en": "eye", "ar": "عين" },
+      "group": "people",
+      "illustration": "pic_eye",
+      "color": "sky",
+      "story": {
+        "en": "An eye turned upright — tilt your head and you’ll see it: the frame is the eye, the two lines inside its pupil.",
+        "ar": "عين أُديرت لتقف عموديًا، أمِل رأسك وستراها: الإطار هو العين، والخطّان في داخله البؤبؤ."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "节目", "pinyin": "jié mù", "meaning": { "en": "show, program", "ar": "برنامج" } },
+        { "text": "目的", "pinyin": "mù dì", "meaning": { "en": "purpose", "ar": "هدف، غاية" } },
+        { "text": "题目", "pinyin": "tí mù", "meaning": { "en": "topic; exam question", "ar": "موضوع؛ سؤال امتحان" } }
+      ]
+    },
+    {
+      "char": "耳",
+      "pinyin": "ěr",
+      "meaning": { "en": "ear", "ar": "أذن" },
+      "group": "people",
+      "illustration": "pic_ear",
+      "color": "rose",
+      "story": {
+        "en": "An ear seen from the side: the frame is its outer rim, the short lines inside its folds, and the long stroke drops down like an earlobe.",
+        "ar": "أذن تُرى من الجانب: الإطار حافتها الخارجية، والخطوط القصيرة في الداخل ثناياها، والخط الطويل ينزل كشحمة الأذن."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "耳朵", "pinyin": "ěr duo", "meaning": { "en": "ear", "ar": "أذن" } },
+        { "text": "耳机", "pinyin": "ěr jī", "meaning": { "en": "earphones", "ar": "سماعات الأذن" } },
+        { "text": "耳环", "pinyin": "ěr huán", "meaning": { "en": "earring", "ar": "قرط" } }
+      ]
+    },
+    {
+      "char": "手",
+      "pinyin": "shǒu",
+      "meaning": { "en": "hand", "ar": "يد" },
+      "group": "people",
+      "illustration": "pic_hand",
+      "color": "sun",
+      "story": {
+        "en": "An open hand: the three lines across are its spread fingers, and the hooked stroke running down is the arm.",
+        "ar": "يد مفتوحة: الخطوط الثلاثة العرضية أصابعها الممدودة، والخط المعقوف النازل هو الذراع."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "手机", "pinyin": "shǒu jī", "meaning": { "en": "mobile phone", "ar": "هاتف محمول" } },
+        { "text": "手表", "pinyin": "shǒu biǎo", "meaning": { "en": "wristwatch", "ar": "ساعة يد" } },
+        { "text": "洗手间", "pinyin": "xǐ shǒu jiān", "meaning": { "en": "restroom", "ar": "دورة المياه" } }
+      ]
+    },
+    {
+      "char": "心",
+      "pinyin": "xīn",
+      "meaning": { "en": "heart", "ar": "قلب" },
+      "group": "people",
+      "illustration": "pic_heart",
+      "color": "coral",
+      "story": {
+        "en": "A beating heart: the curved hook holds it like a bowl, and the three dots are its beats.",
+        "ar": "قلب ينبض: الخط المعقوف يحتضنه كوعاء، والنقاط الثلاث نبضاته."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "开心", "pinyin": "kāi xīn", "meaning": { "en": "happy", "ar": "سعيد" } },
+        { "text": "小心", "pinyin": "xiǎo xīn", "meaning": { "en": "be careful", "ar": "احذر" } },
+        { "text": "中心", "pinyin": "zhōng xīn", "meaning": { "en": "center", "ar": "مركز" } }
+      ]
+    },
+    {
+      "char": "力",
+      "pinyin": "lì",
+      "meaning": { "en": "strength, power", "ar": "قوة" },
+      "group": "people",
+      "illustration": "pic_strength",
+      "color": "flame",
+      "story": {
+        "en": "An old wooden plow biting into the soil — that takes strength! You can also see a flexed arm with a bulging muscle.",
+        "ar": "محراث خشبي قديم يشقّ التربة، وهذا يحتاج إلى قوة! ويمكنك أن ترى فيه أيضًا ذراعًا مثنيّة بعضلة بارزة."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "努力", "pinyin": "nǔ lì", "meaning": { "en": "work hard", "ar": "يجتهد" } },
+        { "text": "力气", "pinyin": "lì qi", "meaning": { "en": "physical strength", "ar": "قوة بدنية" } },
+        { "text": "巧克力", "pinyin": "qiǎo kè lì", "meaning": { "en": "chocolate", "ar": "شوكولاتة" } }
+      ]
+    },
+    {
+      "char": "马",
+      "pinyin": "mǎ",
+      "meaning": { "en": "horse", "ar": "حصان" },
+      "group": "animals",
+      "illustration": "pic_horse",
+      "color": "sun",
+      "story": {
+        "en": "A horse standing upright: its head and flowing mane at the top, its body and tail sweeping down. In the traditional form 馬 you can still count its four legs.",
+        "ar": "حصان مرسوم واقفًا: رأسه وعُرفه المتطاير في الأعلى، وجسمه وذيله ينحدران إلى الأسفل. وفي الشكل التقليدي 馬 ما زال بإمكانك عدّ قوائمه الأربع."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "马上", "pinyin": "mǎ shàng", "meaning": { "en": "right away", "ar": "فورًا" } },
+        { "text": "马路", "pinyin": "mǎ lù", "meaning": { "en": "road", "ar": "شارع" } },
+        { "text": "斑马", "pinyin": "bān mǎ", "meaning": { "en": "zebra", "ar": "حمار وحشي" } }
+      ]
+    },
+    {
+      "char": "鱼",
+      "pinyin": "yú",
+      "meaning": { "en": "fish", "ar": "سمكة" },
+      "group": "animals",
+      "illustration": "pic_fish",
+      "color": "teal",
+      "story": {
+        "en": "A fish standing on its tail: the pointed head on top, the scaly body in the middle, and the tail as the line at the bottom.",
+        "ar": "سمكة واقفة على ذيلها: الرأس المدبّب في الأعلى، والجسم المغطّى بالحراشف في الوسط، والذيل هو الخط في الأسفل."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "金鱼", "pinyin": "jīn yú", "meaning": { "en": "goldfish", "ar": "سمكة ذهبية" } },
+        { "text": "钓鱼", "pinyin": "diào yú", "meaning": { "en": "go fishing", "ar": "يصطاد السمك" } },
+        { "text": "鲨鱼", "pinyin": "shā yú", "meaning": { "en": "shark", "ar": "سمك القرش" } }
+      ]
+    },
+    {
+      "char": "鸟",
+      "pinyin": "niǎo",
+      "meaning": { "en": "bird", "ar": "طائر" },
+      "group": "animals",
+      "illustration": "pic_bird",
+      "color": "sky",
+      "story": {
+        "en": "A bird in profile: the dot is its bright eye, the curving hooks its head, body and folded wing, and the line at the bottom its feet.",
+        "ar": "طائر من الجانب: النقطة عينه اللامعة، والخطوط المعقوفة رأسه وجسمه وجناحه المطويّ، والخط السفلي قدماه."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "小鸟", "pinyin": "xiǎo niǎo", "meaning": { "en": "little bird", "ar": "عصفور صغير" } },
+        { "text": "鸟窝", "pinyin": "niǎo wō", "meaning": { "en": "bird’s nest", "ar": "عشّ الطائر" } },
+        { "text": "鸵鸟", "pinyin": "tuó niǎo", "meaning": { "en": "ostrich", "ar": "نعامة" } }
+      ]
+    },
+    {
+      "char": "牛",
+      "pinyin": "niú",
+      "meaning": { "en": "ox, cow", "ar": "ثور، بقرة" },
+      "group": "animals",
+      "illustration": "pic_ox",
+      "color": "earth",
+      "story": {
+        "en": "An ox’s head seen from the front: the bars across are its horns and ears, and the long line runs down its face.",
+        "ar": "رأس ثور من الأمام: الخطوط العرضية قرناه وأذناه، والخط الطويل ينزل على وجهه."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "牛奶", "pinyin": "niú nǎi", "meaning": { "en": "milk", "ar": "حليب" } },
+        { "text": "牛肉", "pinyin": "niú ròu", "meaning": { "en": "beef", "ar": "لحم البقر" } },
+        { "text": "牛仔裤", "pinyin": "niú zǎi kù", "meaning": { "en": "jeans", "ar": "بنطال جينز" } }
+      ]
+    },
+    {
+      "char": "羊",
+      "pinyin": "yáng",
+      "meaning": { "en": "sheep, goat", "ar": "خروف، ماعز" },
+      "group": "animals",
+      "illustration": "pic_sheep",
+      "color": "grass",
+      "story": {
+        "en": "A ram’s head from the front: the two dots on top are its curly horns, the lines across its face and ears, and the long stroke runs down its nose.",
+        "ar": "رأس كبش من الأمام: النقطتان في الأعلى قرناه الملتفّان، والخطوط العرضية وجهه وأذناه، والخط الطويل ينزل على أنفه."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "羊肉", "pinyin": "yáng ròu", "meaning": { "en": "lamb, mutton", "ar": "لحم الضأن" } },
+        { "text": "山羊", "pinyin": "shān yáng", "meaning": { "en": "goat", "ar": "ماعز" } },
+        { "text": "羊毛", "pinyin": "yáng máo", "meaning": { "en": "wool", "ar": "صوف" } }
+      ]
+    },
+    {
+      "char": "门",
+      "pinyin": "mén",
+      "meaning": { "en": "door, gate", "ar": "باب، بوابة" },
+      "group": "things",
+      "illustration": "pic_door",
+      "color": "coral",
+      "story": {
+        "en": "A doorway: two side posts, a beam across the top, and a dot for the latch. The traditional 門 shows both swinging doors.",
+        "ar": "مدخل باب: قائمان على الجانبين وعارضة في الأعلى، ونقطة هي المزلاج. والشكل التقليدي 門 يُظهر مصراعَي الباب كليهما."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "开门", "pinyin": "kāi mén", "meaning": { "en": "open the door", "ar": "يفتح الباب" } },
+        { "text": "门口", "pinyin": "mén kǒu", "meaning": { "en": "doorway", "ar": "مدخل الباب" } },
+        { "text": "门票", "pinyin": "mén piào", "meaning": { "en": "admission ticket", "ar": "تذكرة دخول" } }
+      ]
+    },
+    {
+      "char": "车",
+      "pinyin": "chē",
+      "meaning": { "en": "vehicle, car", "ar": "مركبة، سيارة" },
+      "group": "things",
+      "illustration": "pic_vehicle",
+      "color": "sun",
+      "story": {
+        "en": "A cart seen from above: the long vertical stroke is the axle, and the bars across it are the two wheels and the body. The traditional 車 shows it even more clearly.",
+        "ar": "عربة تُرى من الأعلى: الخط العمودي الطويل هو المحور، والخطوط العرضية هي العجلتان وجسم العربة. والشكل التقليدي 車 يوضّح ذلك أكثر."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "汽车", "pinyin": "qì chē", "meaning": { "en": "car", "ar": "سيارة" } },
+        { "text": "火车", "pinyin": "huǒ chē", "meaning": { "en": "train", "ar": "قطار" } },
+        { "text": "自行车", "pinyin": "zì xíng chē", "meaning": { "en": "bicycle", "ar": "دراجة هوائية" } }
+      ]
+    },
+    {
+      "char": "刀",
+      "pinyin": "dāo",
+      "meaning": { "en": "knife", "ar": "سكين" },
+      "group": "things",
+      "illustration": "pic_knife",
+      "color": "teal",
+      "story": {
+        "en": "A cleaver pointing down: the handle at the top, the hooked stroke the thick back of the blade, and the sweeping stroke on the left its sharp edge.",
+        "ar": "ساطور يتّجه نصله إلى الأسفل: المقبض في الأعلى، والخط المعقوف ظهر النصل، والخط المائل على اليسار حدّه القاطع."
+      },
+      "components": [],
+      "compounds": [
+        { "text": "刀子", "pinyin": "dāo zi", "meaning": { "en": "knife", "ar": "سكين" } },
+        { "text": "剪刀", "pinyin": "jiǎn dāo", "meaning": { "en": "scissors", "ar": "مقص" } },
+        { "text": "刀叉", "pinyin": "dāo chā", "meaning": { "en": "knife and fork", "ar": "سكين وشوكة" } }
+      ]
+    },
+    {
+      "char": "尖",
+      "pinyin": "jiān",
+      "meaning": { "en": "pointed, sharp", "ar": "مدبّب، حادّ" },
+      "group": "things",
+      "illustration": "pic_sharp",
+      "color": "plum",
+      "story": {
+        "en": "Small 小 on top, big 大 below — something that narrows from big to small ends in a sharp point.",
+        "ar": "صغير 小 في الأعلى وكبير 大 في الأسفل: ما يضيق من الكبير إلى الصغير ينتهي برأس مدبّب."
+      },
+      "components": ["小", "大"],
+      "compounds": [
+        { "text": "笔尖", "pinyin": "bǐ jiān", "meaning": { "en": "pen tip, nib", "ar": "سنّ القلم" } },
+        { "text": "指尖", "pinyin": "zhǐ jiān", "meaning": { "en": "fingertip", "ar": "طرف الإصبع" } },
+        { "text": "尖叫", "pinyin": "jiān jiào", "meaning": { "en": "scream", "ar": "يصرخ" } }
+      ]
+    }
+  ]
+}

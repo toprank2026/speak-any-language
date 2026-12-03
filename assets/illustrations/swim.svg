@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<g transform="translate(0 -10)">
+<path d="M22 96C40 78 160 78 178 96" fill="none" stroke="#D93A40" stroke-width="8" stroke-linecap="round"/>
+<path d="M92 92Q100 86 108 92" fill="none" stroke="#FF5A5F" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="66" cy="96" rx="30" ry="24" fill="#FF5A5F"/>
+<ellipse cx="134" cy="96" rx="30" ry="24" fill="#FF5A5F"/>
+<ellipse cx="66" cy="96" rx="21" ry="15" fill="#33B5E5"/>
+<ellipse cx="134" cy="96" rx="21" ry="15" fill="#33B5E5"/>
+<path d="M87 96A21 15 0 0 1 45 96A21 11 0 0 0 87 96ZM155 96A21 15 0 0 1 113 96A21 11 0 0 0 155 96Z" fill="#1E8FC0"/>
+<g fill="#FFFFFF" opacity="0.75">
+<ellipse cx="58" cy="90" rx="7" ry="4" transform="rotate(-20 58 90)"/>
+<ellipse cx="126" cy="90" rx="7" ry="4" transform="rotate(-20 126 90)"/>
+</g>
+<path d="M18 146Q31.5 134 45 146T72 146T99 146T126 146T153 146T180 146C180 158 174 164 164 164H34C24 164 18 158 18 146Z" fill="#33B5E5"/>
+<path d="M30 164H170C170 172 164 178 156 178H44C36 178 30 172 30 164Z" fill="#1E8FC0"/>
+<path d="M34 154Q44 148 54 154T74 154M118 154Q128 148 138 154T158 154" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+<g fill="#33B5E5">
+<circle cx="40" cy="128" r="4"/>
+<circle cx="164" cy="126" r="5"/>
+<circle cx="152" cy="136" r="3"/>
+</g>
+</g>
+</svg>

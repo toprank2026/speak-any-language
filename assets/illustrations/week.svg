@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<rect x="20" y="60" width="160" height="96" rx="14" fill="#C9CED6"/>
+<rect x="20" y="54" width="160" height="96" rx="14" fill="#FFFFFF"/>
+<path d="M20 68A14 14 0 0 1 34 54H166A14 14 0 0 1 180 68V84H20Z" fill="#FF5A5F"/>
+<path d="M20 78H180V84H20Z" fill="#D93A40" opacity="0.5"/>
+<circle cx="52" cy="68" r="6" fill="#D93A40"/>
+<circle cx="148" cy="68" r="6" fill="#D93A40"/>
+<rect x="47" y="40" width="10" height="30" rx="5" fill="#5B6478"/>
+<rect x="143" y="40" width="10" height="30" rx="5" fill="#5B6478"/>
+<g fill="#33B5E5">
+<rect x="29" y="96" width="17" height="40" rx="5"/>
+<rect x="50" y="96" width="17" height="40" rx="5"/>
+<rect x="71" y="96" width="17" height="40" rx="5"/>
+<rect x="92" y="96" width="17" height="40" rx="5"/>
+<rect x="113" y="96" width="17" height="40" rx="5"/>
+</g>
+<g fill="#FF8A3D">
+<rect x="134" y="96" width="17" height="40" rx="5"/>
+<rect x="155" y="96" width="17" height="40" rx="5"/>
+</g>
+<path d="M33 102V110M54 102V110M75 102V110M96 102V110M117 102V110M138 102V110M159 102V110" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>

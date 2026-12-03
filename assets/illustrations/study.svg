@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<rect x="16" y="168" width="168" height="9" rx="4.5" fill="#A9744F"/>
+<polygon points="100,66 140,88 112,102 36,102" fill="#FFE69A" opacity="0.8"/>
+<rect x="26" y="146" width="96" height="22" rx="4" fill="#FF5A5F"/>
+<rect x="36" y="150" width="86" height="14" rx="2" fill="#FFFFFF"/>
+<rect x="34" y="124" width="84" height="22" rx="4" fill="#33B5E5"/>
+<rect x="44" y="128" width="74" height="14" rx="2" fill="#FFFFFF"/>
+<rect x="30" y="102" width="78" height="22" rx="4" fill="#4CC06E"/>
+<rect x="40" y="106" width="68" height="14" rx="2" fill="#FFFFFF"/>
+<path d="M46 157H112M54 135H108M50 113H98" fill="none" stroke="#C9CED6" stroke-width="3" stroke-linecap="round"/>
+<rect x="130" y="160" width="44" height="10" rx="5" fill="#0F9A8C"/>
+<path d="M152 160L168 112L132 70" fill="none" stroke="#20C5B5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="168" cy="112" r="6" fill="#0F9A8C"/>
+<g transform="translate(126 66) rotate(30)">
+<circle cx="0" cy="12" r="9" fill="#FFE69A"/>
+<path d="M-24 12A24 24 0 0 1 24 12Z" fill="#20C5B5"/>
+<path d="M0 -12A24 24 0 0 1 24 12H12A14 22 0 0 0 0 -12Z" fill="#0F9A8C"/>
+</g>
+</svg>

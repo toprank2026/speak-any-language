@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M48 96C35 77 29 59 39 37" fill="none" stroke="#7A4E31" stroke-width="3.5" stroke-linecap="round"/>
+<g transform="translate(76 112) rotate(30) scale(0.9)">
+<path d="M-30 -36H50A12 12 0 0 1 62 -24V24A12 12 0 0 1 50 36H-30L-60 0Z" fill="#FFC93C" stroke="#FFC93C" stroke-width="6" stroke-linejoin="round"/>
+<path d="M-30 24H62A12 12 0 0 1 50 36H-30L-42 24Z" fill="#F2A900"/>
+<circle cx="-36" cy="0" r="8" fill="#FFFFFF" stroke="#F2A900" stroke-width="4"/>
+<circle cx="16" cy="0" r="22" fill="#F2A900"/>
+<circle cx="16" cy="0" r="16" fill="#FFE69A"/>
+<rect x="9" y="-7" width="14" height="14" rx="2" fill="#F2A900"/>
+</g>
+<path d="M157 90V50H142L160 26L178 50H163V90Z" fill="#FF5A5F" stroke="#FF5A5F" stroke-width="8" stroke-linejoin="round"/>
+<polygon points="128,134 160,134 172,148 116,148" fill="#BDE8F8"/>
+<polygon points="116,148 172,148 144,180" fill="#33B5E5"/>
+<polygon points="144,180 172,148 154,148" fill="#1E8FC0"/>
+<polygon points="128,134 138,148 116,148" fill="#FFFFFF" opacity="0.7"/>
+<path d="M174 112Q175 118 181 119Q175 120 174 126Q173 120 167 119Q173 118 174 112Z" fill="#33B5E5"/>
+</svg>

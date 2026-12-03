@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<ellipse cx="100" cy="172" rx="82" ry="6" fill="#1F2A44" opacity="0.1"/>
+<g transform="translate(19 -4) scale(0.9)">
+<rect x="30" y="148" width="152" height="16" rx="8" fill="#F2F4F7"/>
+<path d="M36 150V112Q36 98 50 100L76 104Q84 120 102 122L150 128Q176 132 180 150Z" fill="#D93A40"/>
+<path d="M76 104L82 90Q86 85 92 89L106 114Z" fill="#D93A40"/>
+<path d="M152 128Q176 132 180 150H142Q142 136 152 128Z" fill="#F2F4F7"/>
+<path d="M94 116L102 104M108 120L116 108M122 124L128 114" fill="none" stroke="#F2F4F7" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(-9 24) scale(0.9)">
+<rect x="30" y="148" width="152" height="16" rx="8" fill="#FFFFFF"/>
+<path d="M34 156H178" fill="none" stroke="#C9CED6" stroke-width="4" stroke-linecap="round"/>
+<path d="M36 150V112Q36 98 50 100L76 104Q84 120 102 122L150 128Q176 132 180 150Z" fill="#FF5A5F"/>
+<path d="M76 104L82 90Q86 85 92 89L106 114Z" fill="#D93A40"/>
+<path d="M152 128Q176 132 180 150H142Q142 136 152 128Z" fill="#FFFFFF"/>
+<path d="M36 128H58V150H36Z" fill="#D93A40"/>
+<path d="M94 116L102 104M108 120L116 108M122 124L128 114" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<path d="M48 110V124" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+</g>
+</svg>

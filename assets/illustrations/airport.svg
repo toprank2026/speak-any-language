@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<ellipse cx="100" cy="181" rx="82" ry="5" fill="#1F2A44" opacity="0.1"/>
+<polygon points="118,170 122,88 140,88 144,170" fill="#FFFFFF"/>
+<polygon points="131,88 140,88 144,170 131,170" fill="#C9CED6"/>
+<path d="M131 48V30" fill="none" stroke="#5B6478" stroke-width="4" stroke-linecap="round"/>
+<circle cx="131" cy="27" r="4.5" fill="#FF5A5F"/>
+<polygon points="102,56 160,56 154,84 108,84" fill="#BDE8F8"/>
+<path d="M118 56l2 28M131 56v28M144 56l-2 28" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<rect x="98" y="47" width="66" height="11" rx="4" fill="#33B5E5"/>
+<rect x="104" y="82" width="54" height="8" rx="3" fill="#5B6478"/>
+<rect x="18" y="168" width="164" height="12" rx="6" fill="#5B6478"/>
+<path d="M30 174h12M56 174h12M82 174h12M108 174h12M134 174h12M160 174h12" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(16 50) rotate(-15) scale(0.8)">
+<path d="M6 22L0 4Q0 0 5 0H12L32 18Z" fill="#33B5E5"/>
+<path d="M2 24Q2 16 14 16H80Q96 16 102 24Q96 32 80 32H14Q2 32 2 24Z" fill="#FFFFFF"/>
+<path d="M8 26L0 34H14L22 26Z" fill="#1E8FC0"/>
+<path d="M44 27H66L50 46H40Z" fill="#33B5E5"/>
+<path d="M28 22h3M38 22h3M48 22h3M58 22h3M68 22h3" fill="none" stroke="#33B5E5" stroke-width="4" stroke-linecap="round"/>
+<path d="M84 20Q94 20 98 24H84Z" fill="#1E8FC0"/>
+</g>
+</svg>

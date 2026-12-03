@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M16 178V100A84 84 0 0 1 184 100V178Z" fill="#5B6478"/>
+<path d="M28 178V100A72 72 0 0 1 172 100V178" fill="none" stroke="#1F2A44" stroke-width="4" opacity="0.3"/>
+<rect x="16" y="162" width="168" height="8" fill="#C9CED6"/>
+<path d="M22 86Q22 78 30 78H156Q176 78 182 100V146Q182 152 176 152H28Q22 152 22 146Z" fill="#FFFFFF"/>
+<path d="M22 88V86Q22 78 30 78H156Q168 78 175 88Z" fill="#20C5B5"/>
+<rect x="22" y="126" width="160" height="8" fill="#20C5B5"/>
+<path d="M30 94h22v22H30zM58 94h22v22H58zM114 94h20v22h-20zM144 94H166Q172 94 176 104V116H144Z" fill="#BDE8F8"/>
+<path d="M36 112l12-14M64 112l12-14M150 112l12-14" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<rect x="86" y="90" width="22" height="60" rx="2" fill="#C9CED6"/>
+<path d="M89 96h7v22h-7zM98 96h7v22h-7z" fill="#BDE8F8"/>
+<circle cx="174" cy="140" r="4" fill="#FFC93C"/>
+<path d="M36 156a8 8 0 1 0 16 0a8 8 0 1 0-16 0ZM60 156a8 8 0 1 0 16 0a8 8 0 1 0-16 0ZM124 156a8 8 0 1 0 16 0a8 8 0 1 0-16 0ZM148 156a8 8 0 1 0 16 0a8 8 0 1 0-16 0Z" fill="#1F2A44"/>
+<path d="M41 156a3 3 0 1 0 6 0a3 3 0 1 0-6 0ZM65 156a3 3 0 1 0 6 0a3 3 0 1 0-6 0ZM129 156a3 3 0 1 0 6 0a3 3 0 1 0-6 0ZM153 156a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z" fill="#C9CED6"/>
+</svg>

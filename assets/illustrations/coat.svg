@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M66 28L100 40L134 28L162 42L180 150L158 156L148 98V178H52V98L42 156L20 150L38 42Z" fill="#A9744F" stroke="#A9744F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180,150 158,156 155.7,144 177.7,138" fill="#7A4E31" stroke="#7A4E31" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="20,150 42,156 44.3,144 22.3,138" fill="#7A4E31" stroke="#7A4E31" stroke-width="4" stroke-linejoin="round"/>
+<path d="M82 32L100 40L118 32L100 76Z" fill="#FF5A5F" stroke="#FF5A5F" stroke-width="3" stroke-linejoin="round"/>
+<path d="M66 28L84 32L100 76L92 90L70 56Z" fill="#7A4E31" stroke="#7A4E31" stroke-width="3" stroke-linejoin="round"/>
+<path d="M134 28L116 32L100 76L108 90L130 56Z" fill="#7A4E31" stroke="#7A4E31" stroke-width="3" stroke-linejoin="round"/>
+<path d="M108 90V178M58 138h22M124 138h22" fill="none" stroke="#7A4E31" stroke-width="4" stroke-linecap="round"/>
+<path d="M88 106a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0ZM119 106a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0ZM88 130a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0ZM119 130a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0ZM88 154a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0ZM119 154a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0Z" fill="#FFC93C"/>
+<path d="M48 60L44 120" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+</svg>

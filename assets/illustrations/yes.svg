@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="74" fill="#4CC06E"/>
+<path d="M100 26A74 74 0 0 1 100 174A56 74 0 0 0 100 26Z" fill="#2E9B50" transform="rotate(35 100 100)"/>
+<polygon points="65.5,98.5 88,121 136.4,70.5 143.6,77.5 88,135 58.5,105.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<ellipse cx="66" cy="56" rx="14" ry="8" fill="#FFFFFF" opacity="0.35" transform="rotate(-40 66 56)"/>
+</svg>

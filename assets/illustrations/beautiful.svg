@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<polygon points="76,56 124,56 150,84 50,84" fill="#8E7CF0" stroke="#8E7CF0" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="50,84 150,84 100,158" fill="#6A57D1" stroke="#6A57D1" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="84,84 116,84 100,158" fill="#8E7CF0"/>
+<polygon points="76,56 100,56 84,84 50,84" fill="#FFFFFF" opacity="0.35"/>
+<polygon points="100,56 124,56 116,84 84,84" fill="#FFFFFF" opacity="0.15"/>
+<path d="M60 92L84 120" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+<path d="M156 26Q158 40 172 42Q158 44 156 58Q154 44 140 42Q154 40 156 26ZM40 40Q41 47 48 48Q41 49 40 56Q39 49 32 48Q39 47 40 40ZM166 104Q167 110 173 111Q167 112 166 118Q165 112 159 111Q165 110 166 104Z" fill="#FFC93C"/>
+<path d="M58 170C66 160 80 158 88 162C82 172 68 176 58 170Z" fill="#4CC06E"/>
+<g fill="#FF8FB1">
+<circle cx="50" cy="132" r="11"/>
+<circle cx="61" cy="140" r="11"/>
+<circle cx="57" cy="153" r="11"/>
+<circle cx="43" cy="153" r="11"/>
+<circle cx="39" cy="140" r="11"/>
+</g>
+<circle cx="50" cy="144" r="7" fill="#FFC93C"/>
+<circle cx="48" cy="142" r="2.5" fill="#FFFFFF" opacity="0.7"/>
+</svg>

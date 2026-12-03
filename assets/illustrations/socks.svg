@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<g transform="translate(8 -4)">
+<path d="M56 24H100V100Q100 108 108 112L148 128Q166 136 162 152Q158 168 140 164L74 150Q56 146 56 126Z" fill="#33B5E5"/>
+<path d="M56 50h44v9H56zM56 70h44v9H56z" fill="#FFFFFF" opacity="0.6"/>
+<path d="M56 112H80Q74 128 84 152L74 150Q56 146 56 126ZM140 124L148 128Q166 136 162 152Q158 168 140 164L132 162Q146 146 140 124Z" fill="#1E8FC0"/>
+<rect x="54" y="22" width="48" height="18" rx="5" fill="#FFFFFF"/>
+</g>
+<g transform="translate(-24 8)">
+<path d="M56 24H100V100Q100 108 108 112L148 128Q166 136 162 152Q158 168 140 164L74 150Q56 146 56 126Z" fill="#FFC93C"/>
+<path d="M56 52h44v9H56zM56 72h44v9H56z" fill="#FF5A5F"/>
+<path d="M56 112H80Q74 128 84 152L74 150Q56 146 56 126ZM140 124L148 128Q166 136 162 152Q158 168 140 164L132 162Q146 146 140 124Z" fill="#FF5A5F"/>
+<rect x="54" y="22" width="48" height="18" rx="5" fill="#FFFFFF"/>
+<path d="M64 27v8M74 27v8M84 27v8M94 27v8" fill="none" stroke="#C9CED6" stroke-width="3" stroke-linecap="round"/>
+<path d="M66 92V104" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+</g>
+</svg>

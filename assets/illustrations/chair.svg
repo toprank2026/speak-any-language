@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<ellipse cx="100" cy="180" rx="60" ry="6" fill="#1F2A44" opacity="0.1"/>
+<rect x="61" y="126" width="10" height="46" rx="3" fill="#E5671B"/>
+<rect x="129" y="126" width="10" height="46" rx="3" fill="#E5671B"/>
+<rect x="60" y="34" width="11" height="80" rx="4" fill="#FF8A3D"/>
+<rect x="129" y="34" width="11" height="80" rx="4" fill="#FF8A3D"/>
+<rect x="54" y="28" width="92" height="22" rx="9" fill="#FF8A3D"/>
+<rect x="64" y="62" width="72" height="11" rx="5" fill="#FF8A3D"/>
+<rect x="64" y="84" width="72" height="11" rx="5" fill="#FF8A3D"/>
+<path d="M64 34h50" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+<path d="M58 106H142L158 120H42Z" fill="#FFC49B"/>
+<rect x="42" y="119" width="116" height="13" rx="4" fill="#FF8A3D"/>
+<rect x="56" y="150" width="88" height="6" rx="3" fill="#E5671B"/>
+<rect x="46" y="128" width="12" height="50" rx="4" fill="#FF8A3D"/>
+<rect x="142" y="128" width="12" height="50" rx="4" fill="#FF8A3D"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<line x1="64" y1="29" x2="64" y2="20" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+<line x1="64" y1="139" x2="64" y2="148" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+<line x1="25" y1="84" x2="17" y2="84" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+<line x1="33" y1="40" x2="26" y2="33" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+<line x1="33" y1="128" x2="26" y2="135" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+<rect x="32" y="36" width="63" height="96" rx="26" fill="#FFC93C"/>
+<circle cx="58" cy="66" r="3" fill="#1F2A44"/>
+<circle cx="72" cy="65" r="3" fill="#1F2A44"/>
+<path d="M59,92Q65,98 71,92" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92,26C134,4 172,28 168,96C168,140 152,178 106,178C86,178 70,176 58,170C66,156 82,136 96,112C100,86 98,54 92,26Z" fill="#FFE69A"/>
+<path d="M140,20C160,34 168,60 168,96C168,140 152,178 106,178C138,168 159,140 159,96C159,62 153,38 140,20Z" fill="#FFC93C"/>
+<path d="M176,17Q176,24 183,24Q176,24 176,31Q176,24 169,24Q176,24 176,17Z" fill="#FFC93C"/>
+<path d="M28,153Q28,160 35,160Q28,160 28,167Q28,160 21,160Q28,160 28,153Z" fill="#FFC93C"/>
+<path d="M180,155Q180,160 185,160Q180,160 180,165Q180,160 175,160Q180,160 180,155Z" fill="#FFC93C"/>
+</svg>

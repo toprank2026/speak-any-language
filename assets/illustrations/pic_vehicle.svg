@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M35,134Q36,133 57,132Q78,130 111,128Q144,125 153,126Q163,128 164,129Q166,129 167,128Q168,127 168,126Q169,125 169,124Q169,122 168,121Q167,120 166,120Q165,120 155,118Q144,115 111,118Q78,122 57,123Q36,125 34,125Q33,125 32,126Q31,127 31,128Q31,129 31,131Q32,132 33,133Q34,134 35,134Z" fill="#A9744F"/>
+<circle cx="36" cy="128" r="19" fill="#A9744F"/>
+<circle cx="36" cy="128" r="13.5" fill="#FFE69A"/>
+<path d="M36,115L36,141M23,128L49,128M27,119L45,137M45,119L27,137" fill="none" stroke="#A9744F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="36" cy="128" r="5" fill="#A9744F"/>
+<circle cx="164" cy="124" r="19" fill="#A9744F"/>
+<circle cx="164" cy="124" r="13.5" fill="#FFE69A"/>
+<path d="M164,111L164,137M151,124L177,124M155,115L173,133M173,115L155,133" fill="none" stroke="#A9744F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164" cy="124" r="5" fill="#A9744F"/>
+<path d="M95,134Q95,136 94,146Q94,156 95,160Q95,163 95,164Q96,166 97,166Q98,167 99,167Q101,168 102,167Q104,166 104,165Q105,164 105,163Q105,161 104,158Q104,156 105,146Q105,136 105,135Q105,133 104,132Q103,131 102,131Q100,130 99,131Q97,131 96,132Q95,133 95,134Z" fill="#A9744F"/>
+<rect x="80" y="158" width="40" height="9" rx="4.5" fill="#A9744F"/>
+<rect x="54" y="22" width="92" height="120" rx="16" fill="#FF5A5F"/>
+<rect x="61" y="29" width="78" height="106" rx="11" fill="#FFC93C"/>
+<path d="M80,34L80,130M100,34L100,130M120,34L120,130" fill="none" stroke="#F2A900" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80" cy="44" r="9" fill="#FF5A5F"/>
+<path d="M80,36Q88,38 88,30Q80,28 80,36Z" fill="#4CC06E"/>
+<circle cx="120" cy="42" r="9" fill="#FF5A5F"/>
+<path d="M120,34Q128,36 128,28Q120,26 120,34Z" fill="#4CC06E"/>
+<circle cx="121" cy="78" r="9" fill="#FF5A5F"/>
+<path d="M121,70Q129,72 129,64Q121,62 121,70Z" fill="#4CC06E"/>
+<circle cx="80" cy="116" r="9" fill="#FF5A5F"/>
+<path d="M80,108Q88,110 88,102Q80,100 80,108Z" fill="#4CC06E"/>
+</svg>

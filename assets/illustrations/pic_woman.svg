@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M89,37Q89,39 90,42Q90,46 88,57Q85,69 82,80Q79,90 76,97Q73,104 73,105Q72,107 73,108Q74,109 75,110Q76,111 77,111Q79,112 80,111Q81,110 82,109Q83,108 86,101Q89,94 93,83Q97,73 100,60Q104,46 103,42Q103,37 103,35Q102,33 101,32Q99,31 97,30Q95,30 93,31Q91,32 90,33Q89,35 89,37Z" fill="#FFC93C"/>
+<path d="M100,34L88,26L90,42Z" fill="#F2A900"/>
+<circle cx="99" cy="34" r="4.5" fill="#F2A900"/>
+<ellipse cx="84" cy="168" rx="8" ry="4" fill="#FF5A5F"/>
+<ellipse cx="116" cy="168" rx="8" ry="4" fill="#FF5A5F"/>
+<path d="M84,94Q50,120 30,166L170,166Q150,120 120,96Z" fill="#FF8FB1"/>
+<path d="M100,80Q102,56 113,56Q124,56 125,78Q126,100 112,102Q98,104 100,80Z" fill="#FF8FB1"/>
+<path d="M30,104Q33,104 57,102Q81,100 117,97Q153,93 159,94Q164,96 166,96Q168,97 170,95Q172,94 174,92Q175,90 175,88Q175,86 173,84Q172,82 170,81Q168,80 161,79Q155,77 117,80Q79,84 55,86Q31,88 29,88Q27,89 25,90Q24,92 23,94Q23,97 24,99Q25,101 26,103Q28,104 30,104Z" fill="#FF8FB1"/>
+<rect x="88" y="95" width="34" height="8" rx="4" fill="#FFFFFF"/>
+<circle cx="23" cy="97" r="6.5" fill="#F6CBA4"/>
+<circle cx="175" cy="88" r="6.5" fill="#F6CBA4"/>
+<circle cx="112" cy="42" r="12" fill="#F6CBA4"/>
+<path d="M100,40Q100,26 112,26Q125,26 125,40Q117,31 100,40Z" fill="#5B3A29"/>
+<circle cx="125" cy="29" r="6" fill="#5B3A29"/>
+<circle cx="109.4" cy="43" r="2.1" fill="#1F2A44"/>
+<circle cx="116.6" cy="43" r="2.1" fill="#1F2A44"/>
+<path d="M110,47Q113,50 116,47" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="106.6" cy="46.6" r="2.1" fill="#FF8FB1" opacity="0.6"/>
+<circle cx="119.4" cy="46.6" r="2.1" fill="#FF8FB1" opacity="0.6"/>
+</svg>

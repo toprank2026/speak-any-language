@@ -1,0 +1,1429 @@
+{
+  "language": "zh",
+  "categories": [
+    {
+      "id": "basics",
+      "title": { "en": "Basics", "ar": "عبارات أساسية", "zh": "基本用语" },
+      "icon": "yes",
+      "color": "sky",
+      "items": [
+        {
+          "id": "p_basics_01",
+          "tokens": [["是的", "shì de"], ["。", ""]],
+          "meaning": { "en": "Yes.", "ar": "نعم." },
+          "note": { "en": "Chinese has no all-purpose 'yes': people often answer by repeating the verb, e.g. 是, 对, 有 or 好.", "ar": "لا توجد في الصينية كلمة واحدة تعني «نعم» دائمًا، فغالبًا يُجاب بتكرار الفعل، مثل 是 أو 对 أو 有 أو 好." }
+        },
+        {
+          "id": "p_basics_02",
+          "tokens": [["不", "bú"], ["是", "shì"], ["。", ""]],
+          "meaning": { "en": "No, it isn't.", "ar": "لا، ليس كذلك." }
+        },
+        {
+          "id": "p_basics_03",
+          "tokens": [["对", "duì"], ["。", ""]],
+          "meaning": { "en": "Right.", "ar": "صحيح." }
+        },
+        {
+          "id": "p_basics_04",
+          "tokens": [["真的", "zhēn de"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Really?", "ar": "حقًّا؟" }
+        },
+        {
+          "id": "p_basics_05",
+          "tokens": [["好的", "hǎo de"], ["。", ""]],
+          "meaning": { "en": "OK.", "ar": "حسنًا." }
+        },
+        {
+          "id": "p_basics_06",
+          "tokens": [["可以", "kě yǐ"], ["。", ""]],
+          "meaning": { "en": "Sure, that's fine.", "ar": "نعم، لا بأس." }
+        },
+        {
+          "id": "p_basics_07",
+          "tokens": [["请", "qǐng"], ["。", ""]],
+          "meaning": { "en": "Please. (After you.)", "ar": "تفضّل." },
+          "note": { "en": "Put 请 before a verb to invite someone politely: 请进 (come in), 请坐 (have a seat).", "ar": "ضع 请 قبل الفعل لتدعو أحدًا بأدب: 请进 (تفضّل بالدخول)، 请坐 (تفضّل بالجلوس)." }
+        },
+        {
+          "id": "p_basics_08",
+          "tokens": [["谢谢", "xiè xie"], ["！", ""]],
+          "meaning": { "en": "Thank you!", "ar": "شكرًا!" }
+        },
+        {
+          "id": "p_basics_09",
+          "tokens": [["非常", "fēi cháng"], ["感谢", "gǎn xiè"], ["！", ""]],
+          "meaning": { "en": "Thank you very much!", "ar": "شكرًا جزيلًا!" }
+        },
+        {
+          "id": "p_basics_10",
+          "tokens": [["不客气", "bú kè qi"], ["。", ""]],
+          "meaning": { "en": "You're welcome.", "ar": "عفوًا." }
+        },
+        {
+          "id": "p_basics_11",
+          "tokens": [["对不起", "duì bu qǐ"], ["。", ""]],
+          "meaning": { "en": "I'm sorry.", "ar": "أعتذر." },
+          "note": { "en": "A real apology. For small things, 不好意思 sounds lighter.", "ar": "اعتذار حقيقي، أما للأمور البسيطة فعبارة 不好意思 أخفّ." }
+        },
+        {
+          "id": "p_basics_12",
+          "tokens": [["没关系", "méi guān xi"], ["。", ""]],
+          "meaning": { "en": "That's all right.", "ar": "لا بأس." }
+        },
+        {
+          "id": "p_basics_13",
+          "tokens": [["不好意思", "bù hǎo yì si"], ["。", ""]],
+          "meaning": { "en": "Excuse me. / Sorry.", "ar": "المعذرة." },
+          "note": { "en": "Also used to get someone's attention or to show you feel a little embarrassed.", "ar": "تُستخدم أيضًا لجذب انتباه شخص ما أو للتعبير عن شيء من الحرج." }
+        },
+        {
+          "id": "p_basics_14",
+          "tokens": [["打扰", "dǎ rǎo"], ["一下", "yí xià"], ["。", ""]],
+          "meaning": { "en": "Excuse me. (Sorry to bother you.)", "ar": "عذرًا على الإزعاج." }
+        },
+        {
+          "id": "p_basics_15",
+          "tokens": [["请问", "qǐng wèn"], ["，", ""], ["这", "zhè"], ["是", "shì"], ["什么", "shén me"], ["？", ""]],
+          "meaning": { "en": "Excuse me, what is this?", "ar": "عفوًا، ما هذا؟" }
+        },
+        {
+          "id": "p_basics_16",
+          "tokens": [["没问题", "méi wèn tí"], ["。", ""]],
+          "meaning": { "en": "No problem.", "ar": "لا مشكلة." }
+        },
+        {
+          "id": "p_basics_17",
+          "tokens": [["请", "qǐng"], ["等", "děng"], ["一下", "yí xià"], ["。", ""]],
+          "meaning": { "en": "Please wait a moment.", "ar": "انتظر لحظة من فضلك." }
+        },
+        {
+          "id": "p_basics_18",
+          "tokens": [["我", "wǒ"], ["知道", "zhī dao"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I see. / Got it.", "ar": "فهمت." }
+        },
+        {
+          "id": "p_basics_19",
+          "tokens": [["我", "wǒ"], ["不", "bù"], ["知道", "zhī dao"], ["。", ""]],
+          "meaning": { "en": "I don't know.", "ar": "لا أعرف." }
+        },
+        {
+          "id": "p_basics_20",
+          "tokens": [["不用", "bú yòng"], ["了", "le"], ["，", ""], ["谢谢", "xiè xie"], ["。", ""]],
+          "meaning": { "en": "No need, thanks.", "ar": "لا داعي، شكرًا." },
+          "note": { "en": "A polite way to turn down an offer, such as a bag or more food.", "ar": "طريقة مهذبة لرفض عرض ما، ككيس أو مزيد من الطعام." }
+        }
+      ]
+    },
+    {
+      "id": "greetings",
+      "title": { "en": "Greetings", "ar": "التحيات", "zh": "问候" },
+      "icon": "hello",
+      "color": "sun",
+      "items": [
+        {
+          "id": "p_greetings_01",
+          "tokens": [["你好", "nǐ hǎo"], ["！", ""]],
+          "meaning": { "en": "Hello!", "ar": "مرحبًا!" }
+        },
+        {
+          "id": "p_greetings_02",
+          "tokens": [["您好", "nín hǎo"], ["！", ""]],
+          "meaning": { "en": "Hello! (polite)", "ar": "مرحبًا! (بصيغة الاحترام)" },
+          "note": { "en": "您 is the polite 'you': use it with older people, customers and strangers.", "ar": "您 صيغة الاحترام لـ«أنت»، وتُستعمل مع كبار السن والزبائن والغرباء." }
+        },
+        {
+          "id": "p_greetings_03",
+          "tokens": [["大家", "dà jiā"], ["好", "hǎo"], ["！", ""]],
+          "meaning": { "en": "Hello, everyone!", "ar": "مرحبًا بالجميع!" }
+        },
+        {
+          "id": "p_greetings_04",
+          "tokens": [["早上", "zǎo shang"], ["好", "hǎo"], ["！", ""]],
+          "meaning": { "en": "Good morning!", "ar": "صباح الخير!" },
+          "note": { "en": "Among friends, a quick 早！ is enough.", "ar": "بين الأصدقاء تكفي كلمة 早！ وحدها." }
+        },
+        {
+          "id": "p_greetings_05",
+          "tokens": [["下午", "xià wǔ"], ["好", "hǎo"], ["！", ""]],
+          "meaning": { "en": "Good afternoon!", "ar": "مساء الخير! (بعد الظهر)" }
+        },
+        {
+          "id": "p_greetings_06",
+          "tokens": [["晚上", "wǎn shang"], ["好", "hǎo"], ["！", ""]],
+          "meaning": { "en": "Good evening!", "ar": "مساء الخير!" }
+        },
+        {
+          "id": "p_greetings_07",
+          "tokens": [["你", "nǐ"], ["好", "hǎo"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "How are you?", "ar": "كيف حالك؟" },
+          "note": { "en": "This sounds a bit like a textbook; friends more often ask 最近怎么样？", "ar": "تبدو هذه العبارة مدرسية بعض الشيء، والأصدقاء يسألون غالبًا: 最近怎么样？" }
+        },
+        {
+          "id": "p_greetings_08",
+          "tokens": [["我", "wǒ"], ["很", "hěn"], ["好", "hǎo"], ["，", ""], ["你", "nǐ"], ["呢", "ne"], ["？", ""]],
+          "meaning": { "en": "I'm fine, and you?", "ar": "أنا بخير، وأنت؟" }
+        },
+        {
+          "id": "p_greetings_09",
+          "tokens": [["最近", "zuì jìn"], ["怎么样", "zěn me yàng"], ["？", ""]],
+          "meaning": { "en": "How have you been lately?", "ar": "كيف أحوالك هذه الأيام؟" }
+        },
+        {
+          "id": "p_greetings_10",
+          "tokens": [["还", "hái"], ["不错", "bú cuò"], ["。", ""]],
+          "meaning": { "en": "Not bad.", "ar": "ليس سيئًا." }
+        },
+        {
+          "id": "p_greetings_11",
+          "tokens": [["好久不见", "hǎo jiǔ bú jiàn"], ["！", ""]],
+          "meaning": { "en": "Long time no see!", "ar": "لم أرك منذ زمن طويل!" }
+        },
+        {
+          "id": "p_greetings_12",
+          "tokens": [["再见", "zài jiàn"], ["！", ""]],
+          "meaning": { "en": "Goodbye!", "ar": "مع السلامة!" }
+        },
+        {
+          "id": "p_greetings_13",
+          "tokens": [["明天", "míng tiān"], ["见", "jiàn"], ["！", ""]],
+          "meaning": { "en": "See you tomorrow!", "ar": "أراك غدًا!" }
+        },
+        {
+          "id": "p_greetings_14",
+          "tokens": [["回头", "huí tóu"], ["见", "jiàn"], ["！", ""]],
+          "meaning": { "en": "See you later!", "ar": "أراك لاحقًا!" }
+        },
+        {
+          "id": "p_greetings_15",
+          "tokens": [["晚安", "wǎn ān"], ["！", ""]],
+          "meaning": { "en": "Good night!", "ar": "تصبح على خير!" }
+        },
+        {
+          "id": "p_greetings_16",
+          "tokens": [["慢走", "màn zǒu"], ["！", ""]],
+          "meaning": { "en": "Take care!", "ar": "رافقتك السلامة!" },
+          "note": { "en": "Said by a host to a guest who is leaving; literally 'walk slowly'.", "ar": "يقولها المضيف لضيفه عند المغادرة، ومعناها الحرفي «امشِ ببطء»." }
+        },
+        {
+          "id": "p_greetings_17",
+          "tokens": [["欢迎", "huān yíng"], ["光临", "guāng lín"], ["！", ""]],
+          "meaning": { "en": "Welcome!", "ar": "أهلًا وسهلًا!" }
+        },
+        {
+          "id": "p_greetings_18",
+          "tokens": [["吃饭", "chī fàn"], ["了", "le"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Have you eaten?", "ar": "هل أكلت؟" },
+          "note": { "en": "A friendly everyday greeting, not an invitation to a meal.", "ar": "تحية يومية ودّية، وليست دعوة إلى الطعام." }
+        }
+      ]
+    },
+    {
+      "id": "introductions",
+      "title": { "en": "Introductions", "ar": "التعارف", "zh": "自我介绍" },
+      "icon": "name",
+      "color": "grass",
+      "items": [
+        {
+          "id": "p_introductions_01",
+          "tokens": [["我", "wǒ"], ["叫", "jiào"], ["阿里", "Ā lǐ"], ["。", ""]],
+          "meaning": { "en": "My name is Ali.", "ar": "اسمي علي." }
+        },
+        {
+          "id": "p_introductions_02",
+          "tokens": [["你", "nǐ"], ["叫", "jiào"], ["什么", "shén me"], ["名字", "míng zi"], ["？", ""]],
+          "meaning": { "en": "What's your name?", "ar": "ما اسمك؟" }
+        },
+        {
+          "id": "p_introductions_03",
+          "tokens": [["您", "nín"], ["贵姓", "guì xìng"], ["？", ""]],
+          "meaning": { "en": "May I ask your surname?", "ar": "ما اسم عائلتك الكريم؟" },
+          "note": { "en": "A polite way to ask someone's surname; answer with 我姓…", "ar": "طريقة مهذبة للسؤال عن اسم العائلة، ويُجاب عنها بـ 我姓…" }
+        },
+        {
+          "id": "p_introductions_04",
+          "tokens": [["我", "wǒ"], ["姓", "xìng"], ["王", "Wáng"], ["。", ""]],
+          "meaning": { "en": "My surname is Wang.", "ar": "اسم عائلتي وانغ." },
+          "note": { "en": "In Chinese names the surname comes first: in 王小明, 王 is the surname.", "ar": "في الأسماء الصينية يأتي اسم العائلة أولًا: في 王小明 يكون 王 هو اسم العائلة." }
+        },
+        {
+          "id": "p_introductions_05",
+          "tokens": [["认识", "rèn shi"], ["你", "nǐ"], ["很", "hěn"], ["高兴", "gāo xìng"], ["。", ""]],
+          "meaning": { "en": "Nice to meet you.", "ar": "تشرفت بمعرفتك." }
+        },
+        {
+          "id": "p_introductions_06",
+          "tokens": [["我", "wǒ"], ["也", "yě"], ["很", "hěn"], ["高兴", "gāo xìng"], ["认识", "rèn shi"], ["你", "nǐ"], ["。", ""]],
+          "meaning": { "en": "Nice to meet you too.", "ar": "وأنا أيضًا تشرفت بمعرفتك." }
+        },
+        {
+          "id": "p_introductions_07",
+          "tokens": [["你", "nǐ"], ["是", "shì"], ["哪", "nǎ"], ["国", "guó"], ["人", "rén"], ["？", ""]],
+          "meaning": { "en": "Which country are you from?", "ar": "من أي بلد أنت؟" }
+        },
+        {
+          "id": "p_introductions_08",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["埃及", "Āi jí"], ["人", "rén"], ["。", ""]],
+          "meaning": { "en": "I'm from Egypt.", "ar": "أنا من مصر." }
+        },
+        {
+          "id": "p_introductions_09",
+          "tokens": [["我", "wǒ"], ["来自", "lái zì"], ["沙特阿拉伯", "Shā tè Ā lā bó"], ["。", ""]],
+          "meaning": { "en": "I'm from Saudi Arabia.", "ar": "أنا من السعودية." }
+        },
+        {
+          "id": "p_introductions_10",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["美国", "Měi guó"], ["人", "rén"], ["。", ""]],
+          "meaning": { "en": "I'm from the US.", "ar": "أنا من الولايات المتحدة." }
+        },
+        {
+          "id": "p_introductions_11",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["英国", "Yīng guó"], ["人", "rén"], ["。", ""]],
+          "meaning": { "en": "I'm from the UK.", "ar": "أنا من المملكة المتحدة." }
+        },
+        {
+          "id": "p_introductions_12",
+          "tokens": [["你", "nǐ"], ["住", "zhù"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where do you live?", "ar": "أين تسكن؟" }
+        },
+        {
+          "id": "p_introductions_13",
+          "tokens": [["我", "wǒ"], ["住", "zhù"], ["在", "zài"], ["北京", "Běi jīng"], ["。", ""]],
+          "meaning": { "en": "I live in Beijing.", "ar": "أسكن في بكين." }
+        },
+        {
+          "id": "p_introductions_14",
+          "tokens": [["你", "nǐ"], ["今年", "jīn nián"], ["多", "duō"], ["大", "dà"], ["？", ""]],
+          "meaning": { "en": "How old are you?", "ar": "كم عمرك؟" },
+          "note": { "en": "Ask a child 你几岁？ and an older person 您多大年纪？", "ar": "اسأل الطفل: 你几岁？ واسأل كبير السن: 您多大年纪？" }
+        },
+        {
+          "id": "p_introductions_15",
+          "tokens": [["我", "wǒ"], ["今年", "jīn nián"], ["二十五", "èr shí wǔ"], ["岁", "suì"], ["。", ""]],
+          "meaning": { "en": "I'm 25 years old.", "ar": "عمري خمسة وعشرون عامًا." }
+        },
+        {
+          "id": "p_introductions_16",
+          "tokens": [["这", "zhè"], ["是", "shì"], ["我", "wǒ"], ["的", "de"], ["朋友", "péng you"], ["。", ""]],
+          "meaning": { "en": "This is my friend.", "ar": "هذا صديقي." }
+        },
+        {
+          "id": "p_introductions_17",
+          "tokens": [["我", "wǒ"], ["来", "lái"], ["介绍", "jiè shào"], ["一下", "yí xià"], ["。", ""]],
+          "meaning": { "en": "Let me introduce you.", "ar": "اسمح لي أن أعرّفك." },
+          "note": { "en": "一下 after a verb makes a request or action sound softer and more casual.", "ar": "إضافة 一下 بعد الفعل تجعل الطلب أو الفعل ألطف وأقل رسمية." }
+        },
+        {
+          "id": "p_introductions_18",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["第一次", "dì yī cì"], ["来", "lái"], ["中国", "Zhōng guó"], ["。", ""]],
+          "meaning": { "en": "This is my first time in China.", "ar": "هذه أول مرة أزور فيها الصين." }
+        },
+        {
+          "id": "p_introductions_19",
+          "tokens": [["你", "nǐ"], ["结婚", "jié hūn"], ["了", "le"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Are you married?", "ar": "هل أنت متزوج؟" },
+          "note": { "en": "Questions about age, marriage or salary are common in China and are usually just friendly curiosity.", "ar": "الأسئلة عن العمر والزواج والراتب شائعة في الصين، وغالبًا ما تكون فضولًا وديًّا فقط." }
+        },
+        {
+          "id": "p_introductions_20",
+          "tokens": [["我", "wǒ"], ["有", "yǒu"], ["两", "liǎng"], ["个", "ge"], ["孩子", "hái zi"], ["。", ""]],
+          "meaning": { "en": "I have two children.", "ar": "لديّ طفلان." }
+        }
+      ]
+    },
+    {
+      "id": "conversation",
+      "title": { "en": "Conversation", "ar": "المحادثة", "zh": "交流" },
+      "icon": "speak",
+      "color": "plum",
+      "items": [
+        {
+          "id": "p_conversation_01",
+          "tokens": [["我", "wǒ"], ["听不懂", "tīng bu dǒng"], ["。", ""]],
+          "meaning": { "en": "I can't understand what you're saying.", "ar": "لا أفهم ما تقوله." },
+          "note": { "en": "听不懂 = you can't understand what you hear; for something you can't read, say 看不懂.", "ar": "听不懂 تعني أنك لا تفهم ما تسمعه، أما ما لا تستطيع قراءته فقل عنه 看不懂." }
+        },
+        {
+          "id": "p_conversation_02",
+          "tokens": [["我", "wǒ"], ["不", "bù"], ["明白", "míng bai"], ["。", ""]],
+          "meaning": { "en": "I don't understand.", "ar": "لا أفهم." }
+        },
+        {
+          "id": "p_conversation_03",
+          "tokens": [["请", "qǐng"], ["说", "shuō"], ["慢", "màn"], ["一点", "yì diǎn"], ["。", ""]],
+          "meaning": { "en": "Please speak more slowly.", "ar": "تكلّم ببطء أكثر من فضلك." },
+          "note": { "en": "一点 after an adjective means 'a bit more': 慢一点 = a bit slower.", "ar": "一点 بعد الصفة تعني «أكثر قليلًا»: 慢一点 = أبطأ قليلًا." }
+        },
+        {
+          "id": "p_conversation_04",
+          "tokens": [["请", "qǐng"], ["再", "zài"], ["说", "shuō"], ["一遍", "yí biàn"], ["。", ""]],
+          "meaning": { "en": "Please say it again.", "ar": "من فضلك، قلها مرة أخرى." }
+        },
+        {
+          "id": "p_conversation_05",
+          "tokens": [["你", "nǐ"], ["会", "huì"], ["说", "shuō"], ["英语", "Yīng yǔ"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can you speak English?", "ar": "هل تتكلم الإنجليزية؟" },
+          "note": { "en": "会 is used for skills you have learned, such as languages, swimming or driving.", "ar": "تُستخدم 会 للمهارات المكتسبة بالتعلّم، كاللغات والسباحة وقيادة السيارة." }
+        },
+        {
+          "id": "p_conversation_06",
+          "tokens": [["你", "nǐ"], ["会", "huì"], ["说", "shuō"], ["阿拉伯语", "Ā lā bó yǔ"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can you speak Arabic?", "ar": "هل تتكلم العربية؟" }
+        },
+        {
+          "id": "p_conversation_07",
+          "tokens": [["这", "zhè"], ["是", "shì"], ["什么", "shén me"], ["意思", "yì si"], ["？", ""]],
+          "meaning": { "en": "What does this mean?", "ar": "ماذا يعني هذا؟" }
+        },
+        {
+          "id": "p_conversation_08",
+          "tokens": [["这个", "zhè ge"], ["用", "yòng"], ["中文", "Zhōng wén"], ["怎么", "zěn me"], ["说", "shuō"], ["？", ""]],
+          "meaning": { "en": "How do you say this in Chinese?", "ar": "كيف نقول هذا بالصينية؟" }
+        },
+        {
+          "id": "p_conversation_09",
+          "tokens": [["我", "wǒ"], ["在", "zài"], ["学", "xué"], ["中文", "Zhōng wén"], ["。", ""]],
+          "meaning": { "en": "I'm learning Chinese.", "ar": "أنا أتعلم الصينية." }
+        },
+        {
+          "id": "p_conversation_10",
+          "tokens": [["我", "wǒ"], ["会", "huì"], ["说", "shuō"], ["一点", "yì diǎn"], ["中文", "Zhōng wén"], ["。", ""]],
+          "meaning": { "en": "I can speak a little Chinese.", "ar": "أتكلم القليل من الصينية." }
+        },
+        {
+          "id": "p_conversation_11",
+          "tokens": [["你", "nǐ"], ["的", "de"], ["中文", "Zhōng wén"], ["说", "shuō"], ["得", "de"], ["很", "hěn"], ["好", "hǎo"], ["！", ""]],
+          "meaning": { "en": "Your Chinese is very good!", "ar": "لغتك الصينية جيدة جدًّا!" }
+        },
+        {
+          "id": "p_conversation_12",
+          "tokens": [["哪里", "nǎ lǐ"], ["哪里", "nǎ lǐ"], ["。", ""]],
+          "meaning": { "en": "Oh, not at all.", "ar": "لا، أنت تجاملني." },
+          "note": { "en": "A traditional modest reply to praise; a simple 谢谢 is also fine today.", "ar": "ردّ تقليدي متواضع على المديح، ويكفي اليوم أيضًا أن تقول 谢谢." }
+        },
+        {
+          "id": "p_conversation_13",
+          "tokens": [["请", "qǐng"], ["你", "nǐ"], ["写", "xiě"], ["一下", "yí xià"], ["。", ""]],
+          "meaning": { "en": "Please write it down for me.", "ar": "اكتبه لي من فضلك." }
+        },
+        {
+          "id": "p_conversation_14",
+          "tokens": [["我", "wǒ"], ["说", "shuō"], ["得", "de"], ["对", "duì"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Did I say it right?", "ar": "هل قلتها بشكل صحيح؟" }
+        },
+        {
+          "id": "p_conversation_15",
+          "tokens": [["这个", "zhè ge"], ["字", "zì"], ["怎么", "zěn me"], ["读", "dú"], ["？", ""]],
+          "meaning": { "en": "How do you pronounce this character?", "ar": "كيف يُقرأ هذا الحرف؟" },
+          "note": { "en": "读 here means 'read aloud'; to ask about meaning, use 什么意思.", "ar": "读 هنا تعني «يقرأ بصوت عالٍ»، أما للسؤال عن المعنى فاستخدم 什么意思." }
+        },
+        {
+          "id": "p_conversation_16",
+          "tokens": [["不好意思", "bù hǎo yì si"], ["，", ""], ["我", "wǒ"], ["没", "méi"], ["听", "tīng"], ["清楚", "qīng chu"], ["。", ""]],
+          "meaning": { "en": "Sorry, I didn't catch that.", "ar": "عذرًا، لم أسمع جيدًا." }
+        },
+        {
+          "id": "p_conversation_17",
+          "tokens": [["请", "qǐng"], ["帮", "bāng"], ["我", "wǒ"], ["翻译", "fān yì"], ["一下", "yí xià"], ["。", ""]],
+          "meaning": { "en": "Please translate this for me.", "ar": "ترجم لي هذا من فضلك." }
+        },
+        {
+          "id": "p_conversation_18",
+          "tokens": [["这里", "zhè lǐ"], ["有", "yǒu"], ["人", "rén"], ["会", "huì"], ["说", "shuō"], ["英语", "Yīng yǔ"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Does anyone here speak English?", "ar": "هل يوجد هنا من يتكلم الإنجليزية؟" }
+        },
+        {
+          "id": "p_conversation_19",
+          "tokens": [["我", "wǒ"], ["的", "de"], ["中文", "Zhōng wén"], ["不", "bú"], ["太", "tài"], ["好", "hǎo"], ["。", ""]],
+          "meaning": { "en": "My Chinese isn't very good.", "ar": "لغتي الصينية ليست جيدة جدًّا." }
+        },
+        {
+          "id": "p_conversation_20",
+          "tokens": [["我", "wǒ"], ["懂", "dǒng"], ["了", "le"], ["！", ""]],
+          "meaning": { "en": "I understand now!", "ar": "فهمت الآن!" }
+        }
+      ]
+    },
+    {
+      "id": "emergencies",
+      "title": { "en": "Emergencies", "ar": "الطوارئ", "zh": "紧急情况" },
+      "icon": "police",
+      "color": "coral",
+      "items": [
+        {
+          "id": "p_emergencies_01",
+          "tokens": [["救命", "jiù mìng"], ["！", ""]],
+          "meaning": { "en": "Help!", "ar": "النجدة!" },
+          "note": { "en": "Shout this only when you are in real danger.", "ar": "لا تصرخ بها إلا عند الخطر الحقيقي." }
+        },
+        {
+          "id": "p_emergencies_02",
+          "tokens": [["请", "qǐng"], ["帮帮", "bāng bang"], ["我", "wǒ"], ["！", ""]],
+          "meaning": { "en": "Please help me!", "ar": "ساعدني من فضلك!" }
+        },
+        {
+          "id": "p_emergencies_03",
+          "tokens": [["快", "kuài"], ["报警", "bào jǐng"], ["！", ""]],
+          "meaning": { "en": "Call the police!", "ar": "اتصل بالشرطة بسرعة!" },
+          "note": { "en": "The police number in China is 110.", "ar": "رقم الشرطة في الصين هو 110." }
+        },
+        {
+          "id": "p_emergencies_04",
+          "tokens": [["请", "qǐng"], ["叫", "jiào"], ["救护车", "jiù hù chē"], ["！", ""]],
+          "meaning": { "en": "Please call an ambulance!", "ar": "اطلب سيارة إسعاف من فضلك!" },
+          "note": { "en": "Emergency numbers in China: 120 for an ambulance, 119 for the fire brigade.", "ar": "أرقام الطوارئ في الصين: 120 للإسعاف، و119 للإطفاء." }
+        },
+        {
+          "id": "p_emergencies_05",
+          "tokens": [["我", "wǒ"], ["需要", "xū yào"], ["医生", "yī shēng"], ["。", ""]],
+          "meaning": { "en": "I need a doctor.", "ar": "أحتاج إلى طبيب." }
+        },
+        {
+          "id": "p_emergencies_06",
+          "tokens": [["医院", "yī yuàn"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the hospital?", "ar": "أين المستشفى؟" }
+        },
+        {
+          "id": "p_emergencies_07",
+          "tokens": [["我", "wǒ"], ["迷路", "mí lù"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I'm lost.", "ar": "لقد ضللت الطريق." }
+        },
+        {
+          "id": "p_emergencies_08",
+          "tokens": [["我", "wǒ"], ["的", "de"], ["护照", "hù zhào"], ["丢", "diū"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I've lost my passport.", "ar": "فقدت جواز سفري." },
+          "note": { "en": "Report a lost passport to the police first, then contact your embassy.", "ar": "إذا فقدت جواز سفرك فأبلغ الشرطة أولًا، ثم تواصل مع سفارتك." }
+        },
+        {
+          "id": "p_emergencies_09",
+          "tokens": [["我", "wǒ"], ["的", "de"], ["钱包", "qián bāo"], ["被", "bèi"], ["偷", "tōu"], ["了", "le"], ["！", ""]],
+          "meaning": { "en": "My wallet has been stolen!", "ar": "سُرقت محفظتي!" }
+        },
+        {
+          "id": "p_emergencies_10",
+          "tokens": [["小心", "xiǎo xīn"], ["！", ""]],
+          "meaning": { "en": "Be careful!", "ar": "انتبه!" }
+        },
+        {
+          "id": "p_emergencies_11",
+          "tokens": [["着火", "zháo huǒ"], ["了", "le"], ["！", ""]],
+          "meaning": { "en": "Fire!", "ar": "حريق!" }
+        },
+        {
+          "id": "p_emergencies_12",
+          "tokens": [["请", "qǐng"], ["联系", "lián xì"], ["我", "wǒ"], ["的", "de"], ["家人", "jiā rén"], ["。", ""]],
+          "meaning": { "en": "Please contact my family.", "ar": "تواصل مع عائلتي من فضلك." }
+        },
+        {
+          "id": "p_emergencies_13",
+          "tokens": [["我", "wǒ"], ["受伤", "shòu shāng"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I'm hurt.", "ar": "لقد أُصبت." }
+        },
+        {
+          "id": "p_emergencies_14",
+          "tokens": [["大使馆", "dà shǐ guǎn"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the embassy?", "ar": "أين السفارة؟" }
+        },
+        {
+          "id": "p_emergencies_15",
+          "tokens": [["我", "wǒ"], ["能", "néng"], ["用", "yòng"], ["一下", "yí xià"], ["你", "nǐ"], ["的", "de"], ["手机", "shǒu jī"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I use your phone?", "ar": "هل يمكنني استخدام هاتفك؟" }
+        },
+        {
+          "id": "p_emergencies_16",
+          "tokens": [["抓", "zhuā"], ["小偷", "xiǎo tōu"], ["！", ""]],
+          "meaning": { "en": "Stop, thief!", "ar": "أمسكوا اللص!" }
+        }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "title": { "en": "At the restaurant", "ar": "في المطعم", "zh": "在餐厅" },
+      "icon": "restaurant",
+      "color": "flame",
+      "items": [
+        {
+          "id": "p_restaurant_01",
+          "tokens": [["你好", "nǐ hǎo"], ["，", ""], ["我们", "wǒ men"], ["两", "liǎng"], ["个", "ge"], ["人", "rén"], ["。", ""]],
+          "meaning": { "en": "Hello, a table for two.", "ar": "مرحبًا، طاولة لشخصين." },
+          "note": { "en": "Staff usually greet you with 几位？ — 'How many people?'", "ar": "غالبًا ما يستقبلك الموظفون بسؤال 几位？ أي «كم شخصًا؟»." }
+        },
+        {
+          "id": "p_restaurant_02",
+          "tokens": [["请", "qǐng"], ["给", "gěi"], ["我", "wǒ"], ["菜单", "cài dān"], ["。", ""]],
+          "meaning": { "en": "The menu, please.", "ar": "قائمة الطعام من فضلك." }
+        },
+        {
+          "id": "p_restaurant_03",
+          "tokens": [["服务员", "fú wù yuán"], ["！", ""]],
+          "meaning": { "en": "Waiter!", "ar": "يا نادل!" },
+          "note": { "en": "Calling out 服务员 is the normal, polite way to get the staff's attention.", "ar": "مناداة 服务员 بصوت مسموع هي الطريقة العادية المهذبة لجذب انتباه الموظفين." }
+        },
+        {
+          "id": "p_restaurant_04",
+          "tokens": [["我", "wǒ"], ["要", "yào"], ["这个", "zhè ge"], ["。", ""]],
+          "meaning": { "en": "I'd like this.", "ar": "أريد هذا." }
+        },
+        {
+          "id": "p_restaurant_05",
+          "tokens": [["什么", "shén me"], ["菜", "cài"], ["好吃", "hǎo chī"], ["？", ""]],
+          "meaning": { "en": "What's good here?", "ar": "ما الأطباق اللذيذة هنا؟" }
+        },
+        {
+          "id": "p_restaurant_06",
+          "tokens": [["我", "wǒ"], ["不", "bù"], ["吃", "chī"], ["辣", "là"], ["。", ""]],
+          "meaning": { "en": "I don't eat spicy food.", "ar": "لا آكل الطعام الحار." }
+        },
+        {
+          "id": "p_restaurant_07",
+          "tokens": [["我", "wǒ"], ["不", "bù"], ["吃", "chī"], ["肉", "ròu"], ["。", ""]],
+          "meaning": { "en": "I don't eat meat.", "ar": "لا آكل اللحم." }
+        },
+        {
+          "id": "p_restaurant_08",
+          "tokens": [["我", "wǒ"], ["不", "bù"], ["吃", "chī"], ["猪肉", "zhū ròu"], ["。", ""]],
+          "meaning": { "en": "I don't eat pork.", "ar": "لا آكل لحم الخنزير." },
+          "note": { "en": "Look for 清真 (halal) signs; many Chinese cities have halal restaurants.", "ar": "ابحث عن لافتة 清真 (حلال)، ففي كثير من المدن الصينية مطاعم حلال." }
+        },
+        {
+          "id": "p_restaurant_09",
+          "tokens": [["这里", "zhè lǐ"], ["有", "yǒu"], ["清真", "qīng zhēn"], ["菜", "cài"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you have halal food here?", "ar": "هل يوجد هنا طعام حلال؟" }
+        },
+        {
+          "id": "p_restaurant_10",
+          "tokens": [["我", "wǒ"], ["要", "yào"], ["一", "yì"], ["杯", "bēi"], ["茶", "chá"], ["。", ""]],
+          "meaning": { "en": "I'd like a cup of tea.", "ar": "أريد كوبًا من الشاي." }
+        },
+        {
+          "id": "p_restaurant_11",
+          "tokens": [["请", "qǐng"], ["给", "gěi"], ["我", "wǒ"], ["一", "yì"], ["瓶", "píng"], ["水", "shuǐ"], ["。", ""]],
+          "meaning": { "en": "A bottle of water, please.", "ar": "زجاجة ماء من فضلك." }
+        },
+        {
+          "id": "p_restaurant_12",
+          "tokens": [["真", "zhēn"], ["好吃", "hǎo chī"], ["！", ""]],
+          "meaning": { "en": "It's really delicious!", "ar": "لذيذ جدًّا!" }
+        },
+        {
+          "id": "p_restaurant_13",
+          "tokens": [["买单", "mǎi dān"], ["，", ""], ["谢谢", "xiè xie"], ["。", ""]],
+          "meaning": { "en": "The bill, please.", "ar": "الحساب من فضلك." }
+        },
+        {
+          "id": "p_restaurant_14",
+          "tokens": [["可以", "kě yǐ"], ["用", "yòng"], ["微信", "Wēi xìn"], ["付钱", "fù qián"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I pay with WeChat?", "ar": "هل يمكنني الدفع عبر وي تشات؟" }
+        },
+        {
+          "id": "p_restaurant_15",
+          "tokens": [["可以", "kě yǐ"], ["用", "yòng"], ["支付宝", "Zhī fù bǎo"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I use Alipay?", "ar": "هل يمكنني الدفع عبر أليباي؟" },
+          "note": { "en": "Mobile payment is everywhere in China; visitors can link a foreign bank card to Alipay or WeChat Pay.", "ar": "الدفع بالهاتف منتشر في كل مكان في الصين، ويمكن للزوار ربط بطاقة بنكية أجنبية بتطبيق أليباي أو وي تشات." }
+        },
+        {
+          "id": "p_restaurant_16",
+          "tokens": [["可以", "kě yǐ"], ["刷卡", "shuā kǎ"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I pay by card?", "ar": "هل يمكنني الدفع بالبطاقة؟" }
+        },
+        {
+          "id": "p_restaurant_17",
+          "tokens": [["我", "wǒ"], ["吃饱", "chī bǎo"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I'm full.", "ar": "شبعت." }
+        },
+        {
+          "id": "p_restaurant_18",
+          "tokens": [["请", "qǐng"], ["再", "zài"], ["来", "lái"], ["一", "yì"], ["碗", "wǎn"], ["米饭", "mǐ fàn"], ["。", ""]],
+          "meaning": { "en": "Another bowl of rice, please.", "ar": "وعاء أرز آخر من فضلك." }
+        },
+        {
+          "id": "p_restaurant_19",
+          "tokens": [["可以", "kě yǐ"], ["打包", "dǎ bāo"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can you pack this to take away?", "ar": "هل يمكنك تغليف هذا لآخذه معي؟" },
+          "note": { "en": "Taking leftovers home is common and not impolite.", "ar": "أخذ بقايا الطعام إلى البيت أمر شائع وليس فيه قلة أدب." }
+        },
+        {
+          "id": "p_restaurant_20",
+          "tokens": [["洗手间", "xǐ shǒu jiān"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the restroom?", "ar": "أين دورة المياه؟" }
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": { "en": "Shopping", "ar": "التسوّق", "zh": "购物" },
+      "icon": "buy",
+      "color": "rose",
+      "items": [
+        {
+          "id": "p_shopping_01",
+          "tokens": [["这个", "zhè ge"], ["多少", "duō shao"], ["钱", "qián"], ["？", ""]],
+          "meaning": { "en": "How much is this?", "ar": "بكم هذا؟" }
+        },
+        {
+          "id": "p_shopping_02",
+          "tokens": [["太", "tài"], ["贵", "guì"], ["了", "le"], ["！", ""]],
+          "meaning": { "en": "That's too expensive!", "ar": "هذا غالٍ جدًّا!" }
+        },
+        {
+          "id": "p_shopping_03",
+          "tokens": [["可以", "kě yǐ"], ["便宜", "pián yi"], ["一点", "yì diǎn"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can you make it a bit cheaper?", "ar": "هل يمكن أن تخفّض السعر قليلًا؟" },
+          "note": { "en": "Bargaining is normal at markets and small shops, but not in malls or supermarkets.", "ar": "المساومة أمر عادي في الأسواق والمحلات الصغيرة، لكن ليس في المراكز التجارية والسوبرماركت." }
+        },
+        {
+          "id": "p_shopping_04",
+          "tokens": [["就", "jiù"], ["要", "yào"], ["这个", "zhè ge"], ["吧", "ba"], ["。", ""]],
+          "meaning": { "en": "I'll take this one.", "ar": "سآخذ هذا." }
+        },
+        {
+          "id": "p_shopping_05",
+          "tokens": [["有", "yǒu"], ["大", "dà"], ["一点", "yì diǎn"], ["的", "de"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you have a bigger one?", "ar": "هل عندكم واحد أكبر؟" }
+        },
+        {
+          "id": "p_shopping_06",
+          "tokens": [["有", "yǒu"], ["小", "xiǎo"], ["一点", "yì diǎn"], ["的", "de"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you have a smaller one?", "ar": "هل عندكم واحد أصغر؟" }
+        },
+        {
+          "id": "p_shopping_07",
+          "tokens": [["我", "wǒ"], ["可以", "kě yǐ"], ["试试", "shì shi"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I try it on?", "ar": "هل يمكنني تجربته؟" },
+          "note": { "en": "Doubling a verb (试试, 看看) makes it sound light, like 'have a try'.", "ar": "تكرار الفعل (试试، 看看) يجعله أخفّ، بمعنى «أجرّب قليلًا»." }
+        },
+        {
+          "id": "p_shopping_08",
+          "tokens": [["试衣间", "shì yī jiān"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the fitting room?", "ar": "أين غرفة القياس؟" }
+        },
+        {
+          "id": "p_shopping_09",
+          "tokens": [["我", "wǒ"], ["只是", "zhǐ shì"], ["看看", "kàn kan"], ["。", ""]],
+          "meaning": { "en": "I'm just looking.", "ar": "أنا أتفرّج فقط." }
+        },
+        {
+          "id": "p_shopping_10",
+          "tokens": [["我", "wǒ"], ["再", "zài"], ["看看", "kàn kan"], ["。", ""]],
+          "meaning": { "en": "I'll keep looking.", "ar": "سأواصل البحث قليلًا." },
+          "note": { "en": "A polite way to leave a shop without buying anything.", "ar": "طريقة مهذبة لمغادرة المتجر دون شراء شيء." }
+        },
+        {
+          "id": "p_shopping_11",
+          "tokens": [["有", "yǒu"], ["别的", "bié de"], ["颜色", "yán sè"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you have other colors?", "ar": "هل عندكم ألوان أخرى؟" }
+        },
+        {
+          "id": "p_shopping_12",
+          "tokens": [["这", "zhè"], ["件", "jiàn"], ["太", "tài"], ["小", "xiǎo"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "This one is too small.", "ar": "هذا صغير جدًّا." }
+        },
+        {
+          "id": "p_shopping_13",
+          "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["买", "mǎi"], ["一些", "yì xiē"], ["礼物", "lǐ wù"], ["。", ""]],
+          "meaning": { "en": "I want to buy some gifts.", "ar": "أريد شراء بعض الهدايا." }
+        },
+        {
+          "id": "p_shopping_14",
+          "tokens": [["一共", "yí gòng"], ["多少", "duō shao"], ["钱", "qián"], ["？", ""]],
+          "meaning": { "en": "How much is it altogether?", "ar": "كم المجموع؟" }
+        },
+        {
+          "id": "p_shopping_15",
+          "tokens": [["请", "qǐng"], ["给", "gěi"], ["我", "wǒ"], ["一", "yí"], ["个", "ge"], ["袋子", "dài zi"], ["。", ""]],
+          "meaning": { "en": "A bag, please.", "ar": "أعطني كيسًا من فضلك." },
+          "note": { "en": "Shops in China usually charge a small fee for plastic bags.", "ar": "عادةً ما تتقاضى المتاجر في الصين مبلغًا صغيرًا مقابل الأكياس البلاستيكية." }
+        },
+        {
+          "id": "p_shopping_16",
+          "tokens": [["可以", "kě yǐ"], ["退货", "tuì huò"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I return it?", "ar": "هل يمكنني إرجاعه؟" }
+        },
+        {
+          "id": "p_shopping_17",
+          "tokens": [["有", "yǒu"], ["新", "xīn"], ["的", "de"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you have a new one?", "ar": "هل عندكم واحد جديد؟" }
+        },
+        {
+          "id": "p_shopping_18",
+          "tokens": [["你们", "nǐ men"], ["几点", "jǐ diǎn"], ["关门", "guān mén"], ["？", ""]],
+          "meaning": { "en": "What time do you close?", "ar": "متى تغلقون؟" }
+        }
+      ]
+    },
+    {
+      "id": "directions",
+      "title": { "en": "Directions", "ar": "الاتجاهات", "zh": "问路" },
+      "icon": "map",
+      "color": "teal",
+      "items": [
+        {
+          "id": "p_directions_01",
+          "tokens": [["银行", "yín háng"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the bank?", "ar": "أين البنك؟" }
+        },
+        {
+          "id": "p_directions_02",
+          "tokens": [["请问", "qǐng wèn"], ["，", ""], ["去", "qù"], ["火车站", "huǒ chē zhàn"], ["怎么", "zěn me"], ["走", "zǒu"], ["？", ""]],
+          "meaning": { "en": "Excuse me, how do I get to the train station?", "ar": "عفوًا، كيف أصل إلى محطة القطار؟" },
+          "note": { "en": "去 + place + 怎么走？ is the standard way to ask for directions.", "ar": "صيغة 去 + المكان + 怎么走？ هي الطريقة المعتادة للسؤال عن الطريق." }
+        },
+        {
+          "id": "p_directions_03",
+          "tokens": [["往", "wǎng"], ["左", "zuǒ"], ["拐", "guǎi"], ["。", ""]],
+          "meaning": { "en": "Turn left.", "ar": "انعطف يسارًا." },
+          "note": { "en": "You will also hear 左转 (zuǒ zhuǎn), which means the same.", "ar": "ستسمع أيضًا 左转 (zuǒ zhuǎn) بالمعنى نفسه." }
+        },
+        {
+          "id": "p_directions_04",
+          "tokens": [["往", "wǎng"], ["右", "yòu"], ["拐", "guǎi"], ["。", ""]],
+          "meaning": { "en": "Turn right.", "ar": "انعطف يمينًا." }
+        },
+        {
+          "id": "p_directions_05",
+          "tokens": [["一直", "yì zhí"], ["往", "wǎng"], ["前", "qián"], ["走", "zǒu"], ["。", ""]],
+          "meaning": { "en": "Go straight ahead.", "ar": "امشِ إلى الأمام مباشرة." }
+        },
+        {
+          "id": "p_directions_06",
+          "tokens": [["离", "lí"], ["这里", "zhè lǐ"], ["远", "yuǎn"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Is it far from here?", "ar": "هل هو بعيد من هنا؟" },
+          "note": { "en": "离 means 'from' when talking about distance.", "ar": "تعني 离 «عن» أو «من» عند الحديث عن المسافة." }
+        },
+        {
+          "id": "p_directions_07",
+          "tokens": [["不", "bù"], ["远", "yuǎn"], ["，", ""], ["很", "hěn"], ["近", "jìn"], ["。", ""]],
+          "meaning": { "en": "Not far, it's very close.", "ar": "ليس بعيدًا، إنه قريب جدًّا." }
+        },
+        {
+          "id": "p_directions_08",
+          "tokens": [["在", "zài"], ["左边", "zuǒ bian"], ["。", ""]],
+          "meaning": { "en": "It's on the left.", "ar": "إنه على اليسار." }
+        },
+        {
+          "id": "p_directions_09",
+          "tokens": [["在", "zài"], ["右边", "yòu bian"], ["。", ""]],
+          "meaning": { "en": "It's on the right.", "ar": "إنه على اليمين." }
+        },
+        {
+          "id": "p_directions_10",
+          "tokens": [["我", "wǒ"], ["在", "zài"], ["找", "zhǎo"], ["地铁站", "dì tiě zhàn"], ["。", ""]],
+          "meaning": { "en": "I'm looking for the subway station.", "ar": "أبحث عن محطة المترو." }
+        },
+        {
+          "id": "p_directions_11",
+          "tokens": [["走路", "zǒu lù"], ["要", "yào"], ["多", "duō"], ["长", "cháng"], ["时间", "shí jiān"], ["？", ""]],
+          "meaning": { "en": "How long does it take on foot?", "ar": "كم يستغرق الطريق مشيًا؟" }
+        },
+        {
+          "id": "p_directions_12",
+          "tokens": [["在", "zài"], ["对面", "duì miàn"], ["。", ""]],
+          "meaning": { "en": "It's across the street.", "ar": "إنه في الجهة المقابلة." }
+        },
+        {
+          "id": "p_directions_13",
+          "tokens": [["就", "jiù"], ["在", "zài"], ["前面", "qián mian"], ["。", ""]],
+          "meaning": { "en": "It's just ahead.", "ar": "إنه أمامك مباشرة." }
+        },
+        {
+          "id": "p_directions_14",
+          "tokens": [["请", "qǐng"], ["在", "zài"], ["地图", "dì tú"], ["上", "shang"], ["指", "zhǐ"], ["给", "gěi"], ["我", "wǒ"], ["看", "kàn"], ["。", ""]],
+          "meaning": { "en": "Please show me on the map.", "ar": "أرني على الخريطة من فضلك." },
+          "note": { "en": "Showing a map on your phone is often the quickest way to ask.", "ar": "عرض الخريطة على هاتفك غالبًا أسرع طريقة للسؤال." }
+        },
+        {
+          "id": "p_directions_15",
+          "tokens": [["这", "zhè"], ["是", "shì"], ["什么", "shén me"], ["地方", "dì fang"], ["？", ""]],
+          "meaning": { "en": "What is this place?", "ar": "ما هذا المكان؟" }
+        },
+        {
+          "id": "p_directions_16",
+          "tokens": [["附近", "fù jìn"], ["有", "yǒu"], ["超市", "chāo shì"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Is there a supermarket nearby?", "ar": "هل يوجد سوبرماركت قريب من هنا؟" }
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": { "en": "Transport", "ar": "المواصلات", "zh": "交通" },
+      "icon": "taxi",
+      "color": "sun",
+      "items": [
+        {
+          "id": "p_transport_01",
+          "tokens": [["师傅", "shī fu"], ["，", ""], ["去", "qù"], ["机场", "jī chǎng"], ["。", ""]],
+          "meaning": { "en": "To the airport, please.", "ar": "إلى المطار من فضلك." },
+          "note": { "en": "师傅 is a friendly, respectful way to address taxi drivers.", "ar": "كلمة 师傅 طريقة ودية ومحترمة لمخاطبة سائق سيارة الأجرة." }
+        },
+        {
+          "id": "p_transport_02",
+          "tokens": [["到", "dào"], ["火车站", "huǒ chē zhàn"], ["多少", "duō shao"], ["钱", "qián"], ["？", ""]],
+          "meaning": { "en": "How much is it to the train station?", "ar": "كم الأجرة إلى محطة القطار؟" }
+        },
+        {
+          "id": "p_transport_03",
+          "tokens": [["请", "qǐng"], ["在", "zài"], ["这里", "zhè lǐ"], ["停车", "tíng chē"], ["。", ""]],
+          "meaning": { "en": "Please stop here.", "ar": "توقف هنا من فضلك." }
+        },
+        {
+          "id": "p_transport_04",
+          "tokens": [["火车", "huǒ chē"], ["几点", "jǐ diǎn"], ["开", "kāi"], ["？", ""]],
+          "meaning": { "en": "What time does the train leave?", "ar": "متى يغادر القطار؟" }
+        },
+        {
+          "id": "p_transport_05",
+          "tokens": [["我", "wǒ"], ["要", "yào"], ["一", "yì"], ["张", "zhāng"], ["去", "qù"], ["北京", "Běi jīng"], ["的", "de"], ["票", "piào"], ["。", ""]],
+          "meaning": { "en": "One ticket to Beijing, please.", "ar": "أريد تذكرة واحدة إلى بكين." }
+        },
+        {
+          "id": "p_transport_06",
+          "tokens": [["公交车", "gōng jiāo chē"], ["站", "zhàn"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the bus stop?", "ar": "أين موقف الحافلات؟" }
+        },
+        {
+          "id": "p_transport_07",
+          "tokens": [["这个", "zhè ge"], ["座位", "zuò wèi"], ["有", "yǒu"], ["人", "rén"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Is this seat taken?", "ar": "هل هذا المقعد مشغول؟" }
+        },
+        {
+          "id": "p_transport_08",
+          "tokens": [["这", "zhè"], ["辆", "liàng"], ["车", "chē"], ["去", "qù"], ["天安门", "Tiān ān mén"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Does this bus go to Tiananmen?", "ar": "هل تذهب هذه الحافلة إلى ساحة تيان آن من؟" }
+        },
+        {
+          "id": "p_transport_09",
+          "tokens": [["下", "xià"], ["一", "yí"], ["站", "zhàn"], ["是", "shì"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "What's the next stop?", "ar": "ما المحطة التالية؟" }
+        },
+        {
+          "id": "p_transport_10",
+          "tokens": [["在", "zài"], ["哪里", "nǎ lǐ"], ["换车", "huàn chē"], ["？", ""]],
+          "meaning": { "en": "Where do I change?", "ar": "أين أغيّر الخط؟" },
+          "note": { "en": "On subway signs, 'transfer' is written 换乘 (huàn chéng).", "ar": "على لافتات المترو تُكتب كلمة «تبديل الخط» هكذا: 换乘 (huàn chéng)." }
+        },
+        {
+          "id": "p_transport_11",
+          "tokens": [["我", "wǒ"], ["要", "yào"], ["下车", "xià chē"], ["。", ""]],
+          "meaning": { "en": "I want to get off.", "ar": "أريد النزول." }
+        },
+        {
+          "id": "p_transport_12",
+          "tokens": [["请", "qǐng"], ["打表", "dǎ biǎo"], ["。", ""]],
+          "meaning": { "en": "Please use the meter.", "ar": "شغّل العدّاد من فضلك." },
+          "note": { "en": "Official taxis use a meter; ask for it if the driver offers a fixed price.", "ar": "سيارات الأجرة الرسمية تعمل بالعدّاد، فاطلب تشغيله إذا عرض عليك السائق سعرًا ثابتًا." }
+        },
+        {
+          "id": "p_transport_13",
+          "tokens": [["去", "qù"], ["这个", "zhè ge"], ["地址", "dì zhǐ"], ["。", ""]],
+          "meaning": { "en": "To this address, please.", "ar": "إلى هذا العنوان من فضلك." },
+          "note": { "en": "Keep your hotel address written in Chinese to show the driver.", "ar": "احتفظ بعنوان فندقك مكتوبًا بالصينية لتريه للسائق." }
+        },
+        {
+          "id": "p_transport_14",
+          "tokens": [["坐", "zuò"], ["地铁", "dì tiě"], ["去", "qù"], ["比较", "bǐ jiào"], ["快", "kuài"], ["。", ""]],
+          "meaning": { "en": "It's faster to take the subway.", "ar": "الذهاب بالمترو أسرع." }
+        },
+        {
+          "id": "p_transport_15",
+          "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["租", "zū"], ["一", "yí"], ["辆", "liàng"], ["自行车", "zì xíng chē"], ["。", ""]],
+          "meaning": { "en": "I want to rent a bike.", "ar": "أريد استئجار دراجة." }
+        },
+        {
+          "id": "p_transport_16",
+          "tokens": [["飞机", "fēi jī"], ["几点", "jǐ diǎn"], ["起飞", "qǐ fēi"], ["？", ""]],
+          "meaning": { "en": "What time does the plane take off?", "ar": "متى تقلع الطائرة؟" }
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": { "en": "At the hotel", "ar": "في الفندق", "zh": "在酒店" },
+      "icon": "hotel",
+      "color": "earth",
+      "items": [
+        {
+          "id": "p_hotel_01",
+          "tokens": [["我", "wǒ"], ["预订", "yù dìng"], ["了", "le"], ["房间", "fáng jiān"], ["。", ""]],
+          "meaning": { "en": "I have a reservation.", "ar": "لديّ حجز." },
+          "note": { "en": "Hotels must register your passport, so keep it at hand when you check in.", "ar": "يجب على الفنادق تسجيل جواز سفرك، فأبقه في متناول يدك عند تسجيل الدخول." }
+        },
+        {
+          "id": "p_hotel_02",
+          "tokens": [["我", "wǒ"], ["要", "yào"], ["一", "yí"], ["个", "ge"], ["房间", "fáng jiān"], ["，", ""], ["住", "zhù"], ["两", "liǎng"], ["晚", "wǎn"], ["。", ""]],
+          "meaning": { "en": "A room for two nights, please.", "ar": "أريد غرفة لليلتين." }
+        },
+        {
+          "id": "p_hotel_03",
+          "tokens": [["有", "yǒu"], ["空", "kòng"], ["房间", "fáng jiān"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you have any rooms available?", "ar": "هل لديكم غرف شاغرة؟" }
+        },
+        {
+          "id": "p_hotel_04",
+          "tokens": [["WiFi", ""], ["密码", "mì mǎ"], ["是", "shì"], ["多少", "duō shao"], ["？", ""]],
+          "meaning": { "en": "What's the Wi-Fi password?", "ar": "ما كلمة مرور الواي فاي؟" },
+          "note": { "en": "Use 是多少？ to ask for numbers, such as passwords or phone numbers.", "ar": "استخدم 是多少？ للسؤال عن الأرقام، مثل كلمات المرور وأرقام الهواتف." }
+        },
+        {
+          "id": "p_hotel_05",
+          "tokens": [["早饭", "zǎo fàn"], ["几点", "jǐ diǎn"], ["开始", "kāi shǐ"], ["？", ""]],
+          "meaning": { "en": "What time does breakfast start?", "ar": "متى يبدأ الفطور؟" }
+        },
+        {
+          "id": "p_hotel_06",
+          "tokens": [["我", "wǒ"], ["要", "yào"], ["退房", "tuì fáng"], ["。", ""]],
+          "meaning": { "en": "I'd like to check out.", "ar": "أريد تسجيل المغادرة." },
+          "note": { "en": "退房 literally means 'return the room'; checking in is 入住 (rù zhù).", "ar": "معنى 退房 حرفيًّا «إعادة الغرفة»، أما تسجيل الدخول فهو 入住 (rù zhù)." }
+        },
+        {
+          "id": "p_hotel_07",
+          "tokens": [["空调", "kōng tiáo"], ["坏", "huài"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "The air conditioner is broken.", "ar": "المكيّف معطّل." }
+        },
+        {
+          "id": "p_hotel_08",
+          "tokens": [["我", "wǒ"], ["可以", "kě yǐ"], ["把", "bǎ"], ["行李", "xíng li"], ["放", "fàng"], ["在", "zài"], ["这里", "zhè lǐ"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I leave my luggage here?", "ar": "هل يمكنني ترك أمتعتي هنا؟" }
+        },
+        {
+          "id": "p_hotel_09",
+          "tokens": [["我", "wǒ"], ["的", "de"], ["房间", "fáng jiān"], ["是", "shì"], ["三零五", "sān líng wǔ"], ["。", ""]],
+          "meaning": { "en": "My room is 305.", "ar": "غرفتي رقم 305." },
+          "note": { "en": "Room numbers are read digit by digit; in numbers like these, 1 is often said yāo.", "ar": "تُقرأ أرقام الغرف رقمًا رقمًا، وغالبًا ما يُنطق الرقم 1 فيها «yāo»." }
+        },
+        {
+          "id": "p_hotel_10",
+          "tokens": [["没有", "méi yǒu"], ["热水", "rè shuǐ"], ["。", ""]],
+          "meaning": { "en": "There's no hot water.", "ar": "لا يوجد ماء ساخن." }
+        },
+        {
+          "id": "p_hotel_11",
+          "tokens": [["可以", "kě yǐ"], ["给", "gěi"], ["我", "wǒ"], ["一", "yì"], ["条", "tiáo"], ["毛巾", "máo jīn"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Could I have a towel?", "ar": "هل يمكنني الحصول على منشفة؟" }
+        },
+        {
+          "id": "p_hotel_12",
+          "tokens": [["退房", "tuì fáng"], ["时间", "shí jiān"], ["是", "shì"], ["几点", "jǐ diǎn"], ["？", ""]],
+          "meaning": { "en": "What time is check-out?", "ar": "متى موعد المغادرة؟" }
+        },
+        {
+          "id": "p_hotel_13",
+          "tokens": [["请", "qǐng"], ["明天", "míng tiān"], ["早上", "zǎo shang"], ["七", "qī"], ["点", "diǎn"], ["叫醒", "jiào xǐng"], ["我", "wǒ"], ["。", ""]],
+          "meaning": { "en": "Please wake me at 7 tomorrow morning.", "ar": "أيقظني غدًا في السابعة صباحًا من فضلك." }
+        },
+        {
+          "id": "p_hotel_14",
+          "tokens": [["我", "wǒ"], ["可以", "kě yǐ"], ["看", "kàn"], ["一下", "yí xià"], ["房间", "fáng jiān"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Can I see the room?", "ar": "هل يمكنني رؤية الغرفة؟" }
+        }
+      ]
+    },
+    {
+      "id": "time_dates",
+      "title": { "en": "Time & dates", "ar": "الوقت والتاريخ", "zh": "时间和日期" },
+      "icon": "clock",
+      "color": "plum",
+      "items": [
+        {
+          "id": "p_time_dates_01",
+          "tokens": [["现在", "xiàn zài"], ["几点", "jǐ diǎn"], ["？", ""]],
+          "meaning": { "en": "What time is it now?", "ar": "كم الساعة الآن؟" },
+          "note": { "en": "In casual speech people also just ask 几点了？", "ar": "وبأسلوب غير رسمي يُقال أيضًا: 几点了？" }
+        },
+        {
+          "id": "p_time_dates_02",
+          "tokens": [["现在", "xiàn zài"], ["三", "sān"], ["点", "diǎn"], ["。", ""]],
+          "meaning": { "en": "It's 3 o'clock.", "ar": "الساعة الآن الثالثة." }
+        },
+        {
+          "id": "p_time_dates_03",
+          "tokens": [["两", "liǎng"], ["点", "diǎn"], ["半", "bàn"], ["。", ""]],
+          "meaning": { "en": "Half past two.", "ar": "الثانية والنصف." },
+          "note": { "en": "For 2 o'clock say 两点, not 二点.", "ar": "للساعة الثانية قل 两点 وليس 二点." }
+        },
+        {
+          "id": "p_time_dates_04",
+          "tokens": [["今天", "jīn tiān"], ["星期一", "xīng qī yī"], ["。", ""]],
+          "meaning": { "en": "Today is Monday.", "ar": "اليوم هو الاثنين." },
+          "note": { "en": "Days are numbered from Monday (星期一) to Saturday (星期六); Sunday is 星期天 or 星期日.", "ar": "تُرقَّم أيام الأسبوع من الاثنين (星期一) إلى السبت (星期六)، أما الأحد فهو 星期天 أو 星期日." }
+        },
+        {
+          "id": "p_time_dates_05",
+          "tokens": [["今天", "jīn tiān"], ["星期几", "xīng qī jǐ"], ["？", ""]],
+          "meaning": { "en": "What day is it today?", "ar": "أيّ يوم هو اليوم؟" }
+        },
+        {
+          "id": "p_time_dates_06",
+          "tokens": [["今天", "jīn tiān"], ["几", "jǐ"], ["月", "yuè"], ["几", "jǐ"], ["号", "hào"], ["？", ""]],
+          "meaning": { "en": "What's the date today?", "ar": "ما تاريخ اليوم؟" }
+        },
+        {
+          "id": "p_time_dates_07",
+          "tokens": [["今天", "jīn tiān"], ["是", "shì"], ["十二月", "shí èr yuè"], ["三", "sān"], ["号", "hào"], ["。", ""]],
+          "meaning": { "en": "Today is December 3rd.", "ar": "اليوم هو الثالث من ديسمبر." },
+          "note": { "en": "Dates go from big to small: year, month, day (2026年12月3号).", "ar": "يُكتب التاريخ من الأكبر إلى الأصغر: السنة ثم الشهر ثم اليوم (2026年12月3号)." }
+        },
+        {
+          "id": "p_time_dates_08",
+          "tokens": [["我们", "wǒ men"], ["八", "bā"], ["点", "diǎn"], ["见", "jiàn"], ["。", ""]],
+          "meaning": { "en": "See you at eight.", "ar": "نلتقي في الثامنة." }
+        },
+        {
+          "id": "p_time_dates_09",
+          "tokens": [["你", "nǐ"], ["什么", "shén me"], ["时候", "shí hou"], ["有空", "yǒu kòng"], ["？", ""]],
+          "meaning": { "en": "When are you free?", "ar": "متى يكون لديك وقت فراغ؟" }
+        },
+        {
+          "id": "p_time_dates_10",
+          "tokens": [["明天", "míng tiān"], ["上午", "shàng wǔ"], ["怎么样", "zěn me yàng"], ["？", ""]],
+          "meaning": { "en": "How about tomorrow morning?", "ar": "ما رأيك في صباح الغد؟" }
+        },
+        {
+          "id": "p_time_dates_11",
+          "tokens": [["我们", "wǒ men"], ["还有", "hái yǒu"], ["十", "shí"], ["分钟", "fēn zhōng"], ["。", ""]],
+          "meaning": { "en": "We have ten minutes left.", "ar": "بقيت لدينا عشر دقائق." }
+        },
+        {
+          "id": "p_time_dates_12",
+          "tokens": [["你", "nǐ"], ["的", "de"], ["生日", "shēng rì"], ["是", "shì"], ["几", "jǐ"], ["月", "yuè"], ["几", "jǐ"], ["号", "hào"], ["？", ""]],
+          "meaning": { "en": "When is your birthday?", "ar": "متى عيد ميلادك؟" }
+        },
+        {
+          "id": "p_time_dates_13",
+          "tokens": [["对不起", "duì bu qǐ"], ["，", ""], ["我", "wǒ"], ["来", "lái"], ["晚", "wǎn"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "Sorry, I'm late.", "ar": "أعتذر، لقد تأخرت." }
+        },
+        {
+          "id": "p_time_dates_14",
+          "tokens": [["已经", "yǐ jīng"], ["很", "hěn"], ["晚", "wǎn"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "It's already late.", "ar": "لقد تأخر الوقت." }
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": { "en": "Health", "ar": "الصحة", "zh": "健康" },
+      "icon": "sick",
+      "color": "teal",
+      "items": [
+        {
+          "id": "p_health_01",
+          "tokens": [["我", "wǒ"], ["生病", "shēng bìng"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I'm sick.", "ar": "لقد مرضت." }
+        },
+        {
+          "id": "p_health_02",
+          "tokens": [["我", "wǒ"], ["头疼", "tóu téng"], ["。", ""]],
+          "meaning": { "en": "I have a headache.", "ar": "عندي صداع." }
+        },
+        {
+          "id": "p_health_03",
+          "tokens": [["我", "wǒ"], ["肚子", "dù zi"], ["疼", "téng"], ["。", ""]],
+          "meaning": { "en": "I have a stomach ache.", "ar": "عندي ألم في بطني." }
+        },
+        {
+          "id": "p_health_04",
+          "tokens": [["我", "wǒ"], ["发烧", "fā shāo"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I have a fever.", "ar": "عندي حمّى." }
+        },
+        {
+          "id": "p_health_05",
+          "tokens": [["我", "wǒ"], ["感冒", "gǎn mào"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I have a cold.", "ar": "أُصبت بالزكام." }
+        },
+        {
+          "id": "p_health_06",
+          "tokens": [["我", "wǒ"], ["对", "duì"], ["花生", "huā shēng"], ["过敏", "guò mǐn"], ["。", ""]],
+          "meaning": { "en": "I'm allergic to peanuts.", "ar": "عندي حساسية من الفول السوداني." },
+          "note": { "en": "Pattern: 我对 + thing + 过敏. Swap in 海鲜 (seafood) or 青霉素 (penicillin).", "ar": "النمط: 我对 + الشيء + 过敏، ويمكنك أن تضع مكانه 海鲜 (المأكولات البحرية) أو 青霉素 (البنسلين)." }
+        },
+        {
+          "id": "p_health_07",
+          "tokens": [["药店", "yào diàn"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+          "meaning": { "en": "Where is the pharmacy?", "ar": "أين الصيدلية؟" },
+          "note": { "en": "Pharmacies are marked with a green cross and the character 药.", "ar": "تُعرف الصيدليات بصليب أخضر وبالحرف 药." }
+        },
+        {
+          "id": "p_health_08",
+          "tokens": [["我", "wǒ"], ["需要", "xū yào"], ["买", "mǎi"], ["药", "yào"], ["。", ""]],
+          "meaning": { "en": "I need to buy some medicine.", "ar": "أحتاج إلى شراء دواء." }
+        },
+        {
+          "id": "p_health_09",
+          "tokens": [["我", "wǒ"], ["不", "bù"], ["舒服", "shū fu"], ["。", ""]],
+          "meaning": { "en": "I don't feel well.", "ar": "لا أشعر أنني بخير." }
+        },
+        {
+          "id": "p_health_10",
+          "tokens": [["我", "wǒ"], ["一直", "yì zhí"], ["咳嗽", "ké sou"], ["。", ""]],
+          "meaning": { "en": "I keep coughing.", "ar": "لا أتوقف عن السعال." }
+        },
+        {
+          "id": "p_health_11",
+          "tokens": [["我", "wǒ"], ["有点", "yǒu diǎn"], ["头晕", "tóu yūn"], ["。", ""]],
+          "meaning": { "en": "I feel a bit dizzy.", "ar": "أشعر بدوار خفيف." }
+        },
+        {
+          "id": "p_health_12",
+          "tokens": [["这个", "zhè ge"], ["药", "yào"], ["一", "yì"], ["天", "tiān"], ["吃", "chī"], ["几", "jǐ"], ["次", "cì"], ["？", ""]],
+          "meaning": { "en": "How many times a day do I take this medicine?", "ar": "كم مرة في اليوم آخذ هذا الدواء؟" },
+          "note": { "en": "In Chinese you 'eat' medicine: 吃药.", "ar": "في الصينية «تأكل» الدواء: 吃药." }
+        },
+        {
+          "id": "p_health_13",
+          "tokens": [["你", "nǐ"], ["哪里", "nǎ lǐ"], ["不", "bù"], ["舒服", "shū fu"], ["？", ""]],
+          "meaning": { "en": "What's bothering you?", "ar": "ممَّ تشكو؟" },
+          "note": { "en": "A doctor's usual first question.", "ar": "سؤال الطبيب المعتاد في البداية." }
+        },
+        {
+          "id": "p_health_14",
+          "tokens": [["我", "wǒ"], ["好", "hǎo"], ["多", "duō"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "I feel much better.", "ar": "أشعر بتحسّن كبير." }
+        }
+      ]
+    },
+    {
+      "id": "making_friends",
+      "title": { "en": "Making friends", "ar": "تكوين صداقات", "zh": "交朋友" },
+      "icon": "friends",
+      "color": "rose",
+      "items": [
+        {
+          "id": "p_making_friends_01",
+          "tokens": [["你", "nǐ"], ["喜欢", "xǐ huan"], ["运动", "yùn dòng"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you like sports?", "ar": "هل تحب الرياضة؟" }
+        },
+        {
+          "id": "p_making_friends_02",
+          "tokens": [["你", "nǐ"], ["有", "yǒu"], ["什么", "shén me"], ["爱好", "ài hào"], ["？", ""]],
+          "meaning": { "en": "What are your hobbies?", "ar": "ما هواياتك؟" }
+        },
+        {
+          "id": "p_making_friends_03",
+          "tokens": [["我", "wǒ"], ["喜欢", "xǐ huan"], ["听", "tīng"], ["音乐", "yīn yuè"], ["。", ""]],
+          "meaning": { "en": "I like listening to music.", "ar": "أحب الاستماع إلى الموسيقى." }
+        },
+        {
+          "id": "p_making_friends_04",
+          "tokens": [["我们", "wǒ men"], ["一起", "yì qǐ"], ["去", "qù"], ["吧", "ba"], ["！", ""]],
+          "meaning": { "en": "Let's go together!", "ar": "لنذهب معًا!" }
+        },
+        {
+          "id": "p_making_friends_05",
+          "tokens": [["加", "jiā"], ["我", "wǒ"], ["微信", "Wēi xìn"], ["吧", "ba"], ["。", ""]],
+          "meaning": { "en": "Add me on WeChat.", "ar": "أضفني على وي تشات." },
+          "note": { "en": "In China people swap WeChat contacts rather than phone numbers.", "ar": "في الصين يتبادل الناس حسابات وي تشات بدلًا من أرقام الهواتف." }
+        },
+        {
+          "id": "p_making_friends_06",
+          "tokens": [["我", "wǒ"], ["扫", "sǎo"], ["你", "nǐ"], ["还是", "hái shi"], ["你", "nǐ"], ["扫", "sǎo"], ["我", "wǒ"], ["？", ""]],
+          "meaning": { "en": "Shall I scan your code, or will you scan mine?", "ar": "هل أمسح رمزك أم تمسح رمزي؟" },
+          "note": { "en": "WeChat contacts are added by scanning a QR code, so this question is very common.", "ar": "تُضاف جهات الاتصال في وي تشات بمسح رمز QR، لذلك هذا السؤال شائع جدًّا." }
+        },
+        {
+          "id": "p_making_friends_07",
+          "tokens": [["你", "nǐ"], ["的", "de"], ["电话", "diàn huà"], ["号码", "hào mǎ"], ["是", "shì"], ["多少", "duō shao"], ["？", ""]],
+          "meaning": { "en": "What's your phone number?", "ar": "ما رقم هاتفك؟" }
+        },
+        {
+          "id": "p_making_friends_08",
+          "tokens": [["我们", "wǒ men"], ["做", "zuò"], ["朋友", "péng you"], ["吧", "ba"], ["！", ""]],
+          "meaning": { "en": "Let's be friends!", "ar": "لنكن أصدقاء!" }
+        },
+        {
+          "id": "p_making_friends_09",
+          "tokens": [["周末", "zhōu mò"], ["你", "nǐ"], ["有空", "yǒu kòng"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Are you free this weekend?", "ar": "هل لديك وقت فراغ في عطلة نهاية الأسبوع؟" }
+        },
+        {
+          "id": "p_making_friends_10",
+          "tokens": [["我", "wǒ"], ["请", "qǐng"], ["你", "nǐ"], ["喝", "hē"], ["咖啡", "kā fēi"], ["。", ""]],
+          "meaning": { "en": "Let me buy you a coffee.", "ar": "دعني أدعوك إلى فنجان قهوة." },
+          "note": { "en": "请 here means 'to treat': the person who invites usually pays.", "ar": "تعني 请 هنا «يدعو على حسابه»، فمن يوجّه الدعوة يدفع عادةً." }
+        },
+        {
+          "id": "p_making_friends_11",
+          "tokens": [["你", "nǐ"], ["平时", "píng shí"], ["喜欢", "xǐ huan"], ["做", "zuò"], ["什么", "shén me"], ["？", ""]],
+          "meaning": { "en": "What do you like to do in your free time?", "ar": "ماذا تحب أن تفعل في وقت فراغك؟" }
+        },
+        {
+          "id": "p_making_friends_12",
+          "tokens": [["我", "wǒ"], ["也", "yě"], ["是", "shì"], ["！", ""]],
+          "meaning": { "en": "Me too!", "ar": "وأنا أيضًا!" }
+        },
+        {
+          "id": "p_making_friends_13",
+          "tokens": [["和", "hé"], ["你", "nǐ"], ["聊天", "liáo tiān"], ["很", "hěn"], ["开心", "kāi xīn"], ["。", ""]],
+          "meaning": { "en": "It's fun chatting with you.", "ar": "الحديث معك ممتع." }
+        },
+        {
+          "id": "p_making_friends_14",
+          "tokens": [["我们", "wǒ men"], ["保持", "bǎo chí"], ["联系", "lián xì"], ["吧", "ba"], ["。", ""]],
+          "meaning": { "en": "Let's keep in touch.", "ar": "لنبقَ على تواصل." }
+        },
+        {
+          "id": "p_making_friends_15",
+          "tokens": [["你", "nǐ"], ["想", "xiǎng"], ["去", "qù"], ["看", "kàn"], ["电影", "diàn yǐng"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Do you want to go and see a movie?", "ar": "هل تريد الذهاب لمشاهدة فيلم؟" }
+        },
+        {
+          "id": "p_making_friends_16",
+          "tokens": [["欢迎", "huān yíng"], ["你", "nǐ"], ["来", "lái"], ["我", "wǒ"], ["家", "jiā"], ["玩", "wán"], ["！", ""]],
+          "meaning": { "en": "You're welcome to visit my home!", "ar": "أهلًا بك في بيتي في أي وقت!" },
+          "note": { "en": "玩 here simply means 'to visit and hang out', not 'to play'.", "ar": "كلمة 玩 هنا تعني ببساطة «الزيارة وقضاء الوقت»، لا «اللعب»." }
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": { "en": "Weather", "ar": "الطقس", "zh": "天气" },
+      "icon": "weather",
+      "color": "sky",
+      "items": [
+        {
+          "id": "p_weather_01",
+          "tokens": [["今天", "jīn tiān"], ["天气", "tiān qì"], ["怎么样", "zěn me yàng"], ["？", ""]],
+          "meaning": { "en": "How's the weather today?", "ar": "كيف الطقس اليوم؟" }
+        },
+        {
+          "id": "p_weather_02",
+          "tokens": [["今天", "jīn tiān"], ["很", "hěn"], ["热", "rè"], ["。", ""]],
+          "meaning": { "en": "It's hot today.", "ar": "الجو حار اليوم." }
+        },
+        {
+          "id": "p_weather_03",
+          "tokens": [["今天", "jīn tiān"], ["太", "tài"], ["冷", "lěng"], ["了", "le"], ["！", ""]],
+          "meaning": { "en": "It's so cold today!", "ar": "الجو بارد جدًّا اليوم!" }
+        },
+        {
+          "id": "p_weather_04",
+          "tokens": [["下雨", "xià yǔ"], ["了", "le"], ["。", ""]],
+          "meaning": { "en": "It's raining.", "ar": "إنها تمطر." },
+          "note": { "en": "了 here shows a change: it has started to rain.", "ar": "تدل 了 هنا على تغيّر الحال، أي أن المطر بدأ." }
+        },
+        {
+          "id": "p_weather_05",
+          "tokens": [["明天", "míng tiān"], ["会", "huì"], ["下雪", "xià xuě"], ["。", ""]],
+          "meaning": { "en": "It will snow tomorrow.", "ar": "ستتساقط الثلوج غدًا." }
+        },
+        {
+          "id": "p_weather_06",
+          "tokens": [["今天", "jīn tiān"], ["风", "fēng"], ["很", "hěn"], ["大", "dà"], ["。", ""]],
+          "meaning": { "en": "It's very windy today.", "ar": "الرياح شديدة اليوم." },
+          "note": { "en": "Literally 'the wind is big': Chinese uses 大 for strong wind and heavy rain.", "ar": "حرفيًّا «الريح كبيرة»، فالصينية تستخدم 大 للريح القوية والمطر الغزير." }
+        },
+        {
+          "id": "p_weather_07",
+          "tokens": [["今天", "jīn tiān"], ["天气", "tiān qì"], ["真", "zhēn"], ["好", "hǎo"], ["！", ""]],
+          "meaning": { "en": "What a nice day!", "ar": "ما أجمل الطقس اليوم!" }
+        },
+        {
+          "id": "p_weather_08",
+          "tokens": [["明天", "míng tiān"], ["会", "huì"], ["下雨", "xià yǔ"], ["吗", "ma"], ["？", ""]],
+          "meaning": { "en": "Will it rain tomorrow?", "ar": "هل ستمطر غدًا؟" }
+        },
+        {
+          "id": "p_weather_09",
+          "tokens": [["别", "bié"], ["忘", "wàng"], ["了", "le"], ["带", "dài"], ["伞", "sǎn"], ["。", ""]],
+          "meaning": { "en": "Don't forget your umbrella.", "ar": "لا تنسَ المظلة." }
+        },
+        {
+          "id": "p_weather_10",
+          "tokens": [["今天", "jīn tiān"], ["多少", "duō shao"], ["度", "dù"], ["？", ""]],
+          "meaning": { "en": "What's the temperature today?", "ar": "كم درجة الحرارة اليوم؟" },
+          "note": { "en": "China uses degrees Celsius.", "ar": "تُستخدم في الصين الدرجات المئوية." }
+        },
+        {
+          "id": "p_weather_11",
+          "tokens": [["今天", "jīn tiān"], ["三十", "sān shí"], ["度", "dù"], ["。", ""]],
+          "meaning": { "en": "It's 30 degrees today.", "ar": "درجة الحرارة اليوم ثلاثون." }
+        },
+        {
+          "id": "p_weather_12",
+          "tokens": [["今天", "jīn tiān"], ["阴天", "yīn tiān"], ["，", ""], ["可能", "kě néng"], ["会", "huì"], ["下雨", "xià yǔ"], ["。", ""]],
+          "meaning": { "en": "It's cloudy today; it might rain.", "ar": "الجو غائم اليوم، وقد تمطر." }
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "title": { "en": "Work & study", "ar": "العمل والدراسة", "zh": "工作和学习" },
+      "icon": "study",
+      "color": "grass",
+      "items": [
+        {
+          "id": "p_work_study_01",
+          "tokens": [["你", "nǐ"], ["做", "zuò"], ["什么", "shén me"], ["工作", "gōng zuò"], ["？", ""]],
+          "meaning": { "en": "What do you do?", "ar": "ما عملك؟" }
+        },
+        {
+          "id": "p_work_study_02",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["学生", "xué sheng"], ["。", ""]],
+          "meaning": { "en": "I'm a student.", "ar": "أنا طالب." }
+        },
+        {
+          "id": "p_work_study_03",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["老师", "lǎo shī"], ["。", ""]],
+          "meaning": { "en": "I'm a teacher.", "ar": "أنا معلّم." }
+        },
+        {
+          "id": "p_work_study_04",
+          "tokens": [["我", "wǒ"], ["是", "shì"], ["工程师", "gōng chéng shī"], ["。", ""]],
+          "meaning": { "en": "I'm an engineer.", "ar": "أنا مهندس." }
+        },
+        {
+          "id": "p_work_study_05",
+          "tokens": [["我", "wǒ"], ["在", "zài"], ["一", "yì"], ["家", "jiā"], ["公司", "gōng sī"], ["工作", "gōng zuò"], ["。", ""]],
+          "meaning": { "en": "I work at a company.", "ar": "أعمل في شركة." },
+          "note": { "en": "家 is the measure word for companies, shops and restaurants.", "ar": "家 هي كلمة العدّ للشركات والمتاجر والمطاعم." }
+        },
+        {
+          "id": "p_work_study_06",
+          "tokens": [["我", "wǒ"], ["在", "zài"], ["大学", "dà xué"], ["学习", "xué xí"], ["。", ""]],
+          "meaning": { "en": "I study at a university.", "ar": "أدرس في الجامعة." }
+        },
+        {
+          "id": "p_work_study_07",
+          "tokens": [["我", "wǒ"], ["最近", "zuì jìn"], ["很", "hěn"], ["忙", "máng"], ["。", ""]],
+          "meaning": { "en": "I've been busy lately.", "ar": "أنا مشغول هذه الأيام." }
+        },
+        {
+          "id": "p_work_study_08",
+          "tokens": [["我", "wǒ"], ["下午", "xià wǔ"], ["有", "yǒu"], ["个", "ge"], ["会", "huì"], ["。", ""]],
+          "meaning": { "en": "I have a meeting this afternoon.", "ar": "لديّ اجتماع بعد الظهر." },
+          "note": { "en": "Here 会 is a noun, 'a meeting'; 开会 means 'to have a meeting'.", "ar": "会 هنا اسم بمعنى «اجتماع»، و开会 تعني «يعقد اجتماعًا»." }
+        },
+        {
+          "id": "p_work_study_09",
+          "tokens": [["我", "wǒ"], ["在", "zài"], ["休假", "xiū jià"], ["。", ""]],
+          "meaning": { "en": "I'm on vacation.", "ar": "أنا في إجازة." },
+          "note": { "en": "Students say 放假 (fàng jià) for school holidays.", "ar": "يقول الطلاب 放假 (fàng jià) عن العطلة الدراسية." }
+        },
+        {
+          "id": "p_work_study_10",
+          "tokens": [["你", "nǐ"], ["学", "xué"], ["什么", "shén me"], ["专业", "zhuān yè"], ["？", ""]],
+          "meaning": { "en": "What's your major?", "ar": "ما تخصصك؟" }
+        },
+        {
+          "id": "p_work_study_11",
+          "tokens": [["我", "wǒ"], ["学", "xué"], ["计算机", "jì suàn jī"], ["。", ""]],
+          "meaning": { "en": "I study computer science.", "ar": "أدرس علوم الحاسوب." }
+        },
+        {
+          "id": "p_work_study_12",
+          "tokens": [["你", "nǐ"], ["几点", "jǐ diǎn"], ["下班", "xià bān"], ["？", ""]],
+          "meaning": { "en": "What time do you finish work?", "ar": "متى تنتهي من العمل؟" },
+          "note": { "en": "上班 = start work, 下班 = finish work; classes follow the same pattern: 上课 / 下课.", "ar": "上班 = بدء العمل و下班 = انتهاؤه، وعلى النمط نفسه 上课 / 下课 للدروس." }
+        },
+        {
+          "id": "p_work_study_13",
+          "tokens": [["我", "wǒ"], ["每天", "měi tiān"], ["八", "bā"], ["点", "diǎn"], ["上班", "shàng bān"], ["。", ""]],
+          "meaning": { "en": "I start work at eight every day.", "ar": "أبدأ العمل في الثامنة كل يوم." }
+        },
+        {
+          "id": "p_work_study_14",
+          "tokens": [["我", "wǒ"], ["在", "zài"], ["找", "zhǎo"], ["工作", "gōng zuò"], ["。", ""]],
+          "meaning": { "en": "I'm looking for a job.", "ar": "أبحث عن عمل." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M24,91Q26,66 43,53Q60,40 100,36Q140,32 158,43Q176,54 177,90Q178,126 167,143Q156,160 128,163Q100,166 71,162Q42,158 32,137Q22,116 24,91Z" fill="#A8E6B8"/>
+<path d="M44,64Q42,50 56,50L144,44Q158,44 156,58L150,132Q148,148 134,148L66,150Q52,150 50,136Z" fill="#F1D9B5"/>
+<polygon points="64,74 91,71 91,92 66,95" fill="#4CC06E" stroke="#4CC06E" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="104,68 140,62 138,88 104,91" fill="#FFC93C" stroke="#FFC93C" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="67,106 91,103 91,123 68,126" fill="#FFC93C" stroke="#FFC93C" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="104,101 136,98 134,121 104,123" fill="#4CC06E" stroke="#4CC06E" stroke-width="4" stroke-linejoin="round"/>
+<path d="M68.5,79a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M77.5,79a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M86.5,79a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M68.5,88a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M77.5,88a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M86.5,88a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" fill="#2E9B50"/>
+<path d="M111,76L111,71M118,76L118,71M125,76L125,71M132,76L132,71M111,85L111,80M118,85L118,80M125,85L125,80M132,85L132,80" fill="none" stroke="#F2A900" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73,114L73,109M80,114L80,109M87,114L87,109M73,123L73,118M80,123L80,118M87,123L87,118" fill="none" stroke="#F2A900" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108.5,106a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M117.5,106a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M126.5,106a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M108.5,115a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M117.5,115a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0M126.5,115a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" fill="#2E9B50"/>
+<path d="M30,150L34,138L38,150Z" fill="#4CC06E"/>
+<path d="M162,146L166,134L170,146Z" fill="#4CC06E"/>
+<path d="M170,17Q170,24 177,24Q170,24 170,31Q170,24 163,24Q170,24 170,17Z" fill="#FFC93C"/>
+</svg>

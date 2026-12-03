@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<path d="M46 24V19M46 68V73M24 46H19M68 46H73M30.4 30.4L26.9 26.9M61.6 61.6L65.1 65.1M30.4 61.6L26.9 65.1M61.6 30.4L65.1 26.9" fill="none" stroke="#F2A900" stroke-width="6" stroke-linecap="round"/>
+<circle cx="46" cy="46" r="16" fill="#FFC93C"/>
+<path d="M16 182C30 152 170 150 184 182Z" fill="#F1D9B5"/>
+<path d="M16 182C26 166 60 160 96 160C64 166 44 172 38 182Z" fill="#A9744F" opacity="0.25"/>
+<g transform="rotate(12 100 168)">
+<path d="M100 44V170" fill="none" stroke="#7A4E31" stroke-width="6" stroke-linecap="round"/>
+<path d="M30 104A70 62 0 0 1 170 104A14 10 0 0 1 142 104A14 10 0 0 1 114 104A14 10 0 0 1 86 104A14 10 0 0 1 58 104A14 10 0 0 1 30 104Z" fill="#FF5A5F"/>
+<path d="M100 42Q70 58 58 104A14 10 0 0 0 86 104Q90 64 100 42ZM100 42Q110 64 114 104A14 10 0 0 0 142 104Q130 58 100 42Z" fill="#FFFFFF"/>
+<circle cx="100" cy="40" r="6" fill="#FF5A5F"/>
+</g>
+<circle cx="46" cy="166" r="13" fill="#33B5E5"/>
+<path d="M46 153A13 13 0 0 1 46 179A6 13 0 0 0 46 153Z" fill="#FFC93C"/>
+<path d="M46 153A13 13 0 0 0 46 179A6 13 0 0 1 46 153Z" fill="#FFFFFF"/>
+</svg>

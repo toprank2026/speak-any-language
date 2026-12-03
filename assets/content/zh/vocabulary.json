@@ -1,0 +1,3105 @@
+{
+  "language": "zh",
+  "categories": [
+    {
+      "id": "numbers",
+      "title": { "en": "Numbers", "ar": "الأرقام", "zh": "数字" },
+      "icon": "pic_three",
+      "color": "sky",
+      "items": [
+        {
+          "id": "v_numbers_01",
+          "text": "零",
+          "pinyin": "líng",
+          "meaning": { "en": "zero", "ar": "صفر" },
+          "art": { "type": "number", "value": 0 },
+          "hsk": 2
+        },
+        {
+          "id": "v_numbers_02",
+          "text": "一",
+          "pinyin": "yī",
+          "meaning": { "en": "one", "ar": "واحد" },
+          "art": { "type": "number", "value": 1 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["有", "yǒu"], ["一", "yí"], ["个", "ge"], ["苹果", "píng guǒ"], ["。", ""]],
+            "meaning": { "en": "I have one apple.", "ar": "عندي تفاحة واحدة." }
+          }
+        },
+        {
+          "id": "v_numbers_03",
+          "text": "二",
+          "pinyin": "èr",
+          "meaning": { "en": "two", "ar": "اثنان" },
+          "art": { "type": "number", "value": 2 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_04",
+          "text": "三",
+          "pinyin": "sān",
+          "meaning": { "en": "three", "ar": "ثلاثة" },
+          "art": { "type": "number", "value": 3 },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["我", "wǒ"],
+              ["家", "jiā"],
+              ["有", "yǒu"],
+              ["三", "sān"],
+              ["个", "ge"],
+              ["人", "rén"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "There are three people in my family.", "ar": "في عائلتي ثلاثة أشخاص." }
+          }
+        },
+        {
+          "id": "v_numbers_05",
+          "text": "四",
+          "pinyin": "sì",
+          "meaning": { "en": "four", "ar": "أربعة" },
+          "art": { "type": "number", "value": 4 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_06",
+          "text": "五",
+          "pinyin": "wǔ",
+          "meaning": { "en": "five", "ar": "خمسة" },
+          "art": { "type": "number", "value": 5 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_07",
+          "text": "六",
+          "pinyin": "liù",
+          "meaning": { "en": "six", "ar": "ستة" },
+          "art": { "type": "number", "value": 6 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_08",
+          "text": "七",
+          "pinyin": "qī",
+          "meaning": { "en": "seven", "ar": "سبعة" },
+          "art": { "type": "number", "value": 7 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_09",
+          "text": "八",
+          "pinyin": "bā",
+          "meaning": { "en": "eight", "ar": "ثمانية" },
+          "art": { "type": "number", "value": 8 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_10",
+          "text": "九",
+          "pinyin": "jiǔ",
+          "meaning": { "en": "nine", "ar": "تسعة" },
+          "art": { "type": "number", "value": 9 },
+          "hsk": 1
+        },
+        {
+          "id": "v_numbers_11",
+          "text": "十",
+          "pinyin": "shí",
+          "meaning": { "en": "ten", "ar": "عشرة" },
+          "art": { "type": "number", "value": 10 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["今年", "jīn nián"], ["十", "shí"], ["岁", "suì"], ["。", ""]],
+            "meaning": { "en": "I am ten years old.", "ar": "عمري عشر سنوات." }
+          }
+        },
+        {
+          "id": "v_numbers_12",
+          "text": "百",
+          "pinyin": "bǎi",
+          "meaning": { "en": "hundred", "ar": "مئة" },
+          "art": { "type": "number", "value": 100 },
+          "hsk": 2,
+          "example": {
+            "tokens": [["这个", "zhè ge"], ["一", "yì"], ["百", "bǎi"], ["块", "kuài"], ["。", ""]],
+            "meaning": { "en": "This one costs 100 yuan.", "ar": "هذا بمئة يوان." }
+          }
+        },
+        {
+          "id": "v_numbers_13",
+          "text": "千",
+          "pinyin": "qiān",
+          "meaning": { "en": "thousand", "ar": "ألف" },
+          "art": { "type": "number", "value": 1000 },
+          "hsk": 2
+        },
+        {
+          "id": "v_numbers_14",
+          "text": "万",
+          "pinyin": "wàn",
+          "meaning": { "en": "ten thousand", "ar": "عشرة آلاف" },
+          "art": { "type": "number", "value": 10000 },
+          "hsk": 3
+        },
+        {
+          "id": "v_numbers_15",
+          "text": "两",
+          "pinyin": "liǎng",
+          "meaning": { "en": "two (before a measure word)", "ar": "اثنان (قبل كلمات العدّ)" },
+          "art": { "type": "number", "value": 2 },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["有", "yǒu"], ["两", "liǎng"], ["本", "běn"], ["书", "shū"], ["。", ""]],
+            "meaning": { "en": "I have two books.", "ar": "عندي كتابان." }
+          }
+        },
+        {
+          "id": "v_numbers_16",
+          "text": "半",
+          "pinyin": "bàn",
+          "meaning": { "en": "half", "ar": "نصف" },
+          "art": { "type": "glyph" },
+          "hsk": 3
+        },
+        {
+          "id": "v_numbers_17",
+          "text": "第一",
+          "pinyin": "dì yī",
+          "meaning": { "en": "first", "ar": "الأول" },
+          "art": { "type": "number", "value": 1 },
+          "hsk": 2
+        },
+        {
+          "id": "v_numbers_18",
+          "text": "几",
+          "pinyin": "jǐ",
+          "meaning": { "en": "how many (small numbers)", "ar": "كم (للأعداد الصغيرة)" },
+          "art": { "type": "illustration", "key": "question" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["你", "nǐ"], ["有", "yǒu"], ["几", "jǐ"], ["个", "ge"], ["孩子", "hái zi"], ["？", ""]],
+            "meaning": { "en": "How many children do you have?", "ar": "كم طفلًا عندك؟" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": { "en": "Colors", "ar": "الألوان", "zh": "颜色" },
+      "icon": "rainbow",
+      "color": "plum",
+      "items": [
+        {
+          "id": "v_colors_01",
+          "text": "颜色",
+          "pinyin": "yán sè",
+          "meaning": { "en": "color", "ar": "لون" },
+          "art": { "type": "illustration", "key": "rainbow" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["你", "nǐ"], ["喜欢", "xǐ huan"], ["什么", "shén me"], ["颜色", "yán sè"], ["？", ""]],
+            "meaning": { "en": "What color do you like?", "ar": "ما اللون الذي تحبه؟" }
+          }
+        },
+        {
+          "id": "v_colors_02",
+          "text": "红色",
+          "pinyin": "hóng sè",
+          "meaning": { "en": "red", "ar": "أحمر" },
+          "art": { "type": "color", "value": "#E53935" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["喜欢", "xǐ huan"], ["红色", "hóng sè"], ["。", ""]],
+            "meaning": { "en": "I like red.", "ar": "أحب اللون الأحمر." }
+          }
+        },
+        {
+          "id": "v_colors_03",
+          "text": "橙色",
+          "pinyin": "chéng sè",
+          "meaning": { "en": "orange", "ar": "برتقالي" },
+          "art": { "type": "color", "value": "#FB8C00" }
+        },
+        {
+          "id": "v_colors_04",
+          "text": "黄色",
+          "pinyin": "huáng sè",
+          "meaning": { "en": "yellow", "ar": "أصفر" },
+          "art": { "type": "color", "value": "#FDD835" }
+        },
+        {
+          "id": "v_colors_05",
+          "text": "绿色",
+          "pinyin": "lǜ sè",
+          "meaning": { "en": "green", "ar": "أخضر" },
+          "art": { "type": "color", "value": "#43A047" },
+          "hsk": 3,
+          "example": {
+            "tokens": [
+              ["这个", "zhè ge"],
+              ["苹果", "píng guǒ"],
+              ["是", "shì"],
+              ["绿色", "lǜ sè"],
+              ["的", "de"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "This apple is green.", "ar": "هذه التفاحة خضراء." }
+          }
+        },
+        {
+          "id": "v_colors_06",
+          "text": "蓝色",
+          "pinyin": "lán sè",
+          "meaning": { "en": "blue", "ar": "أزرق" },
+          "art": { "type": "color", "value": "#1E88E5" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["天", "tiān"], ["是", "shì"], ["蓝色", "lán sè"], ["的", "de"], ["。", ""]],
+            "meaning": { "en": "The sky is blue.", "ar": "السماء زرقاء." }
+          }
+        },
+        {
+          "id": "v_colors_07",
+          "text": "紫色",
+          "pinyin": "zǐ sè",
+          "meaning": { "en": "purple", "ar": "بنفسجي" },
+          "art": { "type": "color", "value": "#8E24AA" }
+        },
+        {
+          "id": "v_colors_08",
+          "text": "粉色",
+          "pinyin": "fěn sè",
+          "meaning": { "en": "pink", "ar": "وردي" },
+          "art": { "type": "color", "value": "#F48FB1" }
+        },
+        {
+          "id": "v_colors_09",
+          "text": "白色",
+          "pinyin": "bái sè",
+          "meaning": { "en": "white", "ar": "أبيض" },
+          "art": { "type": "color", "value": "#FFFFFF" },
+          "hsk": 2,
+          "example": {
+            "tokens": [
+              ["我", "wǒ"],
+              ["的", "de"],
+              ["猫", "māo"],
+              ["是", "shì"],
+              ["白色", "bái sè"],
+              ["的", "de"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "My cat is white.", "ar": "قطتي بيضاء." }
+          }
+        },
+        {
+          "id": "v_colors_10",
+          "text": "黑色",
+          "pinyin": "hēi sè",
+          "meaning": { "en": "black", "ar": "أسود" },
+          "art": { "type": "color", "value": "#212121" },
+          "hsk": 2
+        },
+        {
+          "id": "v_colors_11",
+          "text": "灰色",
+          "pinyin": "huī sè",
+          "meaning": { "en": "gray", "ar": "رمادي" },
+          "art": { "type": "color", "value": "#9E9E9E" }
+        },
+        {
+          "id": "v_colors_12",
+          "text": "棕色",
+          "pinyin": "zōng sè",
+          "meaning": { "en": "brown", "ar": "بني" },
+          "art": { "type": "color", "value": "#795548" }
+        },
+        {
+          "id": "v_colors_13",
+          "text": "金色",
+          "pinyin": "jīn sè",
+          "meaning": { "en": "gold", "ar": "ذهبي" },
+          "art": { "type": "color", "value": "#D4AF37" }
+        },
+        {
+          "id": "v_colors_14",
+          "text": "银色",
+          "pinyin": "yín sè",
+          "meaning": { "en": "silver", "ar": "فضي" },
+          "art": { "type": "color", "value": "#C0C0C0" }
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": { "en": "Time", "ar": "الوقت", "zh": "时间" },
+      "icon": "clock",
+      "color": "teal",
+      "items": [
+        {
+          "id": "v_time_01",
+          "text": "现在",
+          "pinyin": "xiàn zài",
+          "meaning": { "en": "now", "ar": "الآن" },
+          "art": { "type": "illustration", "key": "now" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["现在", "xiàn zài"], ["很", "hěn"], ["忙", "máng"], ["。", ""]],
+            "meaning": { "en": "I'm busy now.", "ar": "أنا مشغول الآن." }
+          }
+        },
+        {
+          "id": "v_time_02",
+          "text": "今天",
+          "pinyin": "jīn tiān",
+          "meaning": { "en": "today", "ar": "اليوم" },
+          "art": { "type": "illustration", "key": "today" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["今天", "jīn tiān"], ["很", "hěn"], ["热", "rè"], ["。", ""]],
+            "meaning": { "en": "It's hot today.", "ar": "الجو حار اليوم." }
+          }
+        },
+        {
+          "id": "v_time_03",
+          "text": "明天",
+          "pinyin": "míng tiān",
+          "meaning": { "en": "tomorrow", "ar": "غدًا" },
+          "art": { "type": "illustration", "key": "tomorrow" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["明天", "míng tiān"], ["见", "jiàn"], ["！", ""]],
+            "meaning": { "en": "See you tomorrow!", "ar": "أراك غدًا!" }
+          }
+        },
+        {
+          "id": "v_time_04",
+          "text": "昨天",
+          "pinyin": "zuó tiān",
+          "meaning": { "en": "yesterday", "ar": "أمس" },
+          "art": { "type": "illustration", "key": "yesterday" },
+          "hsk": 1
+        },
+        {
+          "id": "v_time_05",
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "meaning": { "en": "morning", "ar": "الصباح" },
+          "art": { "type": "illustration", "key": "morning" },
+          "hsk": 2
+        },
+        {
+          "id": "v_time_06",
+          "text": "上午",
+          "pinyin": "shàng wǔ",
+          "meaning": { "en": "morning (before noon)", "ar": "قبل الظهر" },
+          "art": { "type": "clock", "h": 10, "m": 0 },
+          "hsk": 1
+        },
+        {
+          "id": "v_time_07",
+          "text": "中午",
+          "pinyin": "zhōng wǔ",
+          "meaning": { "en": "noon", "ar": "الظهر" },
+          "art": { "type": "illustration", "key": "noon" },
+          "hsk": 1
+        },
+        {
+          "id": "v_time_08",
+          "text": "下午",
+          "pinyin": "xià wǔ",
+          "meaning": { "en": "afternoon", "ar": "بعد الظهر" },
+          "art": { "type": "clock", "h": 15, "m": 0 },
+          "hsk": 1
+        },
+        {
+          "id": "v_time_09",
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "meaning": { "en": "evening", "ar": "المساء" },
+          "art": { "type": "illustration", "key": "evening" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["晚上", "wǎn shang"], ["看", "kàn"], ["电视", "diàn shì"], ["。", ""]],
+            "meaning": { "en": "I watch TV in the evening.", "ar": "أشاهد التلفاز في المساء." }
+          }
+        },
+        {
+          "id": "v_time_10",
+          "text": "时间",
+          "pinyin": "shí jiān",
+          "meaning": { "en": "time", "ar": "الوقت" },
+          "art": { "type": "illustration", "key": "time" },
+          "hsk": 2
+        },
+        {
+          "id": "v_time_11",
+          "text": "小时",
+          "pinyin": "xiǎo shí",
+          "meaning": { "en": "hour", "ar": "ساعة" },
+          "art": { "type": "illustration", "key": "clock" },
+          "hsk": 2,
+          "example": {
+            "tokens": [
+              ["我", "wǒ"],
+              ["工作", "gōng zuò"],
+              ["八", "bā"],
+              ["个", "ge"],
+              ["小时", "xiǎo shí"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "I work eight hours.", "ar": "أعمل ثماني ساعات." }
+          }
+        },
+        {
+          "id": "v_time_12",
+          "text": "分钟",
+          "pinyin": "fēn zhōng",
+          "meaning": { "en": "minute", "ar": "دقيقة" },
+          "art": { "type": "illustration", "key": "watch" },
+          "hsk": 1
+        },
+        {
+          "id": "v_time_13",
+          "text": "点",
+          "pinyin": "diǎn",
+          "meaning": { "en": "o'clock", "ar": "الساعة (في ذكر الوقت)" },
+          "art": { "type": "clock", "h": 3, "m": 0 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["现在", "xiàn zài"], ["几", "jǐ"], ["点", "diǎn"], ["？", ""]],
+            "meaning": { "en": "What time is it now?", "ar": "كم الساعة الآن؟" }
+          }
+        },
+        {
+          "id": "v_time_14",
+          "text": "星期",
+          "pinyin": "xīng qī",
+          "meaning": { "en": "week", "ar": "أسبوع" },
+          "art": { "type": "illustration", "key": "week" },
+          "hsk": 1
+        },
+        {
+          "id": "v_time_15",
+          "text": "周末",
+          "pinyin": "zhōu mò",
+          "meaning": { "en": "weekend", "ar": "عطلة نهاية الأسبوع" },
+          "art": { "type": "weekday", "value": 6 },
+          "hsk": 3
+        },
+        {
+          "id": "v_time_16",
+          "text": "年",
+          "pinyin": "nián",
+          "meaning": { "en": "year", "ar": "سنة" },
+          "art": { "type": "illustration", "key": "year" },
+          "hsk": 1
+        }
+      ]
+    },
+    {
+      "id": "days_months",
+      "title": { "en": "Days & months", "ar": "الأيام والشهور", "zh": "星期和月份" },
+      "icon": "week",
+      "color": "sun",
+      "items": [
+        {
+          "id": "v_days_months_01",
+          "text": "星期一",
+          "pinyin": "xīng qī yī",
+          "meaning": { "en": "Monday", "ar": "الاثنين" },
+          "art": { "type": "weekday", "value": 1 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["今天", "jīn tiān"], ["星期一", "xīng qī yī"], ["。", ""]],
+            "meaning": { "en": "Today is Monday.", "ar": "اليوم هو الاثنين." }
+          }
+        },
+        {
+          "id": "v_days_months_02",
+          "text": "星期二",
+          "pinyin": "xīng qī èr",
+          "meaning": { "en": "Tuesday", "ar": "الثلاثاء" },
+          "art": { "type": "weekday", "value": 2 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_03",
+          "text": "星期三",
+          "pinyin": "xīng qī sān",
+          "meaning": { "en": "Wednesday", "ar": "الأربعاء" },
+          "art": { "type": "weekday", "value": 3 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_04",
+          "text": "星期四",
+          "pinyin": "xīng qī sì",
+          "meaning": { "en": "Thursday", "ar": "الخميس" },
+          "art": { "type": "weekday", "value": 4 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_05",
+          "text": "星期五",
+          "pinyin": "xīng qī wǔ",
+          "meaning": { "en": "Friday", "ar": "الجمعة" },
+          "art": { "type": "weekday", "value": 5 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["星期五", "xīng qī wǔ"], ["我", "wǒ"], ["去", "qù"], ["北京", "Běi jīng"], ["。", ""]],
+            "meaning": { "en": "On Friday I'm going to Beijing.", "ar": "سأذهب إلى بكين يوم الجمعة." }
+          }
+        },
+        {
+          "id": "v_days_months_06",
+          "text": "星期六",
+          "pinyin": "xīng qī liù",
+          "meaning": { "en": "Saturday", "ar": "السبت" },
+          "art": { "type": "weekday", "value": 6 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_07",
+          "text": "星期天",
+          "pinyin": "xīng qī tiān",
+          "meaning": { "en": "Sunday", "ar": "الأحد" },
+          "art": { "type": "weekday", "value": 7 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["星期天", "xīng qī tiān"], ["我", "wǒ"], ["不", "bù"], ["工作", "gōng zuò"], ["。", ""]],
+            "meaning": { "en": "I don't work on Sundays.", "ar": "لا أعمل يوم الأحد." }
+          }
+        },
+        {
+          "id": "v_days_months_08",
+          "text": "一月",
+          "pinyin": "yī yuè",
+          "meaning": { "en": "January", "ar": "يناير" },
+          "art": { "type": "month", "value": 1 },
+          "hsk": 1,
+          "example": {
+            "tokens": [["一月", "yī yuè"], ["很", "hěn"], ["冷", "lěng"], ["。", ""]],
+            "meaning": { "en": "January is cold.", "ar": "يناير بارد." }
+          }
+        },
+        {
+          "id": "v_days_months_09",
+          "text": "二月",
+          "pinyin": "èr yuè",
+          "meaning": { "en": "February", "ar": "فبراير" },
+          "art": { "type": "month", "value": 2 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_10",
+          "text": "三月",
+          "pinyin": "sān yuè",
+          "meaning": { "en": "March", "ar": "مارس" },
+          "art": { "type": "month", "value": 3 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_11",
+          "text": "四月",
+          "pinyin": "sì yuè",
+          "meaning": { "en": "April", "ar": "أبريل" },
+          "art": { "type": "month", "value": 4 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_12",
+          "text": "五月",
+          "pinyin": "wǔ yuè",
+          "meaning": { "en": "May", "ar": "مايو" },
+          "art": { "type": "month", "value": 5 },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["我", "wǒ"],
+              ["的", "de"],
+              ["生日", "shēng rì"],
+              ["在", "zài"],
+              ["五月", "wǔ yuè"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "My birthday is in May.", "ar": "عيد ميلادي في مايو." }
+          }
+        },
+        {
+          "id": "v_days_months_13",
+          "text": "六月",
+          "pinyin": "liù yuè",
+          "meaning": { "en": "June", "ar": "يونيو" },
+          "art": { "type": "month", "value": 6 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_14",
+          "text": "七月",
+          "pinyin": "qī yuè",
+          "meaning": { "en": "July", "ar": "يوليو" },
+          "art": { "type": "month", "value": 7 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_15",
+          "text": "八月",
+          "pinyin": "bā yuè",
+          "meaning": { "en": "August", "ar": "أغسطس" },
+          "art": { "type": "month", "value": 8 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_16",
+          "text": "九月",
+          "pinyin": "jiǔ yuè",
+          "meaning": { "en": "September", "ar": "سبتمبر" },
+          "art": { "type": "month", "value": 9 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_17",
+          "text": "十月",
+          "pinyin": "shí yuè",
+          "meaning": { "en": "October", "ar": "أكتوبر" },
+          "art": { "type": "month", "value": 10 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_18",
+          "text": "十一月",
+          "pinyin": "shí yī yuè",
+          "meaning": { "en": "November", "ar": "نوفمبر" },
+          "art": { "type": "month", "value": 11 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_19",
+          "text": "十二月",
+          "pinyin": "shí èr yuè",
+          "meaning": { "en": "December", "ar": "ديسمبر" },
+          "art": { "type": "month", "value": 12 },
+          "hsk": 1
+        },
+        {
+          "id": "v_days_months_20",
+          "text": "春天",
+          "pinyin": "chūn tiān",
+          "meaning": { "en": "spring", "ar": "الربيع" },
+          "art": { "type": "illustration", "key": "spring" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["春天", "chūn tiān"], ["很", "hěn"], ["漂亮", "piào liang"], ["。", ""]],
+            "meaning": { "en": "Spring is beautiful.", "ar": "الربيع جميل." }
+          }
+        },
+        {
+          "id": "v_days_months_21",
+          "text": "夏天",
+          "pinyin": "xià tiān",
+          "meaning": { "en": "summer", "ar": "الصيف" },
+          "art": { "type": "illustration", "key": "summer" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["夏天", "xià tiān"], ["很", "hěn"], ["热", "rè"], ["。", ""]],
+            "meaning": { "en": "Summer is hot.", "ar": "الصيف حار." }
+          }
+        },
+        {
+          "id": "v_days_months_22",
+          "text": "秋天",
+          "pinyin": "qiū tiān",
+          "meaning": { "en": "autumn", "ar": "الخريف" },
+          "art": { "type": "illustration", "key": "autumn" },
+          "hsk": 3
+        },
+        {
+          "id": "v_days_months_23",
+          "text": "冬天",
+          "pinyin": "dōng tiān",
+          "meaning": { "en": "winter", "ar": "الشتاء" },
+          "art": { "type": "illustration", "key": "winter" },
+          "hsk": 3
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": { "en": "Family", "ar": "العائلة", "zh": "家人" },
+      "icon": "family",
+      "color": "rose",
+      "items": [
+        {
+          "id": "v_family_01",
+          "text": "家人",
+          "pinyin": "jiā rén",
+          "meaning": { "en": "family", "ar": "العائلة" },
+          "art": { "type": "illustration", "key": "family" },
+          "example": {
+            "tokens": [["我", "wǒ"], ["爱", "ài"], ["我", "wǒ"], ["的", "de"], ["家人", "jiā rén"], ["。", ""]],
+            "meaning": { "en": "I love my family.", "ar": "أحب عائلتي." }
+          }
+        },
+        {
+          "id": "v_family_02",
+          "text": "爸爸",
+          "pinyin": "bà ba",
+          "meaning": { "en": "dad", "ar": "أبي" },
+          "art": { "type": "illustration", "key": "father" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["爸爸", "bà ba"], ["是", "shì"], ["医生", "yī shēng"], ["。", ""]],
+            "meaning": { "en": "My dad is a doctor.", "ar": "أبي طبيب." }
+          }
+        },
+        {
+          "id": "v_family_03",
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "meaning": { "en": "mom", "ar": "أمي" },
+          "art": { "type": "illustration", "key": "mother" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["妈妈", "mā ma"], ["在", "zài"], ["家", "jiā"], ["。", ""]],
+            "meaning": { "en": "Mom is at home.", "ar": "أمي في البيت." }
+          }
+        },
+        {
+          "id": "v_family_04",
+          "text": "父母",
+          "pinyin": "fù mǔ",
+          "meaning": { "en": "parents", "ar": "الوالدان" },
+          "art": { "type": "glyph" }
+        },
+        {
+          "id": "v_family_05",
+          "text": "哥哥",
+          "pinyin": "gē ge",
+          "meaning": { "en": "older brother", "ar": "أخ أكبر" },
+          "art": { "type": "illustration", "key": "older_brother" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["有", "yǒu"], ["一", "yí"], ["个", "ge"], ["哥哥", "gē ge"], ["。", ""]],
+            "meaning": { "en": "I have an older brother.", "ar": "لدي أخ أكبر." }
+          }
+        },
+        {
+          "id": "v_family_06",
+          "text": "姐姐",
+          "pinyin": "jiě jie",
+          "meaning": { "en": "older sister", "ar": "أخت كبرى" },
+          "art": { "type": "illustration", "key": "older_sister" },
+          "hsk": 2
+        },
+        {
+          "id": "v_family_07",
+          "text": "弟弟",
+          "pinyin": "dì di",
+          "meaning": { "en": "younger brother", "ar": "أخ أصغر" },
+          "art": { "type": "illustration", "key": "younger_brother" },
+          "hsk": 2
+        },
+        {
+          "id": "v_family_08",
+          "text": "妹妹",
+          "pinyin": "mèi mei",
+          "meaning": { "en": "younger sister", "ar": "أخت صغرى" },
+          "art": { "type": "illustration", "key": "younger_sister" },
+          "hsk": 2
+        },
+        {
+          "id": "v_family_09",
+          "text": "儿子",
+          "pinyin": "ér zi",
+          "meaning": { "en": "son", "ar": "ابن" },
+          "art": { "type": "illustration", "key": "son" },
+          "hsk": 1
+        },
+        {
+          "id": "v_family_10",
+          "text": "女儿",
+          "pinyin": "nǚ ér",
+          "meaning": { "en": "daughter", "ar": "ابنة" },
+          "art": { "type": "illustration", "key": "daughter" },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["她", "tā"],
+              ["的", "de"],
+              ["女儿", "nǚ ér"],
+              ["很", "hěn"],
+              ["漂亮", "piào liang"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "Her daughter is very pretty.", "ar": "ابنتها جميلة جدًا." }
+          }
+        },
+        {
+          "id": "v_family_11",
+          "text": "爷爷",
+          "pinyin": "yé ye",
+          "meaning": { "en": "grandpa (father's father)", "ar": "جد (والد الأب)" },
+          "art": { "type": "illustration", "key": "grandpa" },
+          "hsk": 3
+        },
+        {
+          "id": "v_family_12",
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "meaning": { "en": "grandma (father's mother)", "ar": "جدة (والدة الأب)" },
+          "art": { "type": "illustration", "key": "grandma" },
+          "hsk": 3
+        },
+        {
+          "id": "v_family_13",
+          "text": "丈夫",
+          "pinyin": "zhàng fu",
+          "meaning": { "en": "husband", "ar": "زوج" },
+          "art": { "type": "illustration", "key": "man" },
+          "hsk": 2
+        },
+        {
+          "id": "v_family_14",
+          "text": "妻子",
+          "pinyin": "qī zi",
+          "meaning": { "en": "wife", "ar": "زوجة" },
+          "art": { "type": "illustration", "key": "woman" },
+          "hsk": 2
+        },
+        {
+          "id": "v_family_15",
+          "text": "孩子",
+          "pinyin": "hái zi",
+          "meaning": { "en": "child", "ar": "طفل" },
+          "art": { "type": "illustration", "key": "pic_child" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["孩子", "hái zi"], ["在", "zài"], ["睡觉", "shuì jiào"], ["。", ""]],
+            "meaning": { "en": "The child is sleeping.", "ar": "الطفل نائم." }
+          }
+        },
+        {
+          "id": "v_family_16",
+          "text": "宝宝",
+          "pinyin": "bǎo bao",
+          "meaning": { "en": "baby", "ar": "طفل رضيع" },
+          "art": { "type": "illustration", "key": "baby" }
+        }
+      ]
+    },
+    {
+      "id": "people_jobs",
+      "title": { "en": "People & jobs", "ar": "الناس والمهن", "zh": "人和职业" },
+      "icon": "worker",
+      "color": "earth",
+      "items": [
+        {
+          "id": "v_people_jobs_01",
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": { "en": "person", "ar": "شخص" },
+          "art": { "type": "illustration", "key": "pic_person" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["这里", "zhè lǐ"], ["有", "yǒu"], ["很", "hěn"], ["多", "duō"], ["人", "rén"], ["。", ""]],
+            "meaning": { "en": "There are a lot of people here.", "ar": "يوجد هنا كثير من الناس." }
+          }
+        },
+        {
+          "id": "v_people_jobs_02",
+          "text": "男人",
+          "pinyin": "nán rén",
+          "meaning": { "en": "man", "ar": "رجل" },
+          "art": { "type": "illustration", "key": "man" }
+        },
+        {
+          "id": "v_people_jobs_03",
+          "text": "女人",
+          "pinyin": "nǚ rén",
+          "meaning": { "en": "woman", "ar": "امرأة" },
+          "art": { "type": "illustration", "key": "woman" }
+        },
+        {
+          "id": "v_people_jobs_04",
+          "text": "男孩",
+          "pinyin": "nán hái",
+          "meaning": { "en": "boy", "ar": "ولد" },
+          "art": { "type": "illustration", "key": "boy" }
+        },
+        {
+          "id": "v_people_jobs_05",
+          "text": "女孩",
+          "pinyin": "nǚ hái",
+          "meaning": { "en": "girl", "ar": "بنت" },
+          "art": { "type": "illustration", "key": "girl" }
+        },
+        {
+          "id": "v_people_jobs_06",
+          "text": "朋友",
+          "pinyin": "péng you",
+          "meaning": { "en": "friend", "ar": "صديق" },
+          "art": { "type": "illustration", "key": "friends" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["他", "tā"], ["是", "shì"], ["我", "wǒ"], ["的", "de"], ["朋友", "péng you"], ["。", ""]],
+            "meaning": { "en": "He is my friend.", "ar": "هو صديقي." }
+          }
+        },
+        {
+          "id": "v_people_jobs_07",
+          "text": "老师",
+          "pinyin": "lǎo shī",
+          "meaning": { "en": "teacher", "ar": "معلّم" },
+          "art": { "type": "illustration", "key": "teacher" },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["我", "wǒ"],
+              ["的", "de"],
+              ["老师", "lǎo shī"],
+              ["是", "shì"],
+              ["中国人", "Zhōng guó rén"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "My teacher is Chinese.", "ar": "معلمي صيني." }
+          }
+        },
+        {
+          "id": "v_people_jobs_08",
+          "text": "学生",
+          "pinyin": "xué sheng",
+          "meaning": { "en": "student", "ar": "طالب" },
+          "art": { "type": "illustration", "key": "student" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["是", "shì"], ["学生", "xué sheng"], ["。", ""]],
+            "meaning": { "en": "I am a student.", "ar": "أنا طالب." }
+          }
+        },
+        {
+          "id": "v_people_jobs_09",
+          "text": "医生",
+          "pinyin": "yī shēng",
+          "meaning": { "en": "doctor", "ar": "طبيب" },
+          "art": { "type": "illustration", "key": "doctor" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["要", "yào"], ["去", "qù"], ["看", "kàn"], ["医生", "yī shēng"], ["。", ""]],
+            "meaning": { "en": "I need to see a doctor.", "ar": "يجب أن أذهب إلى الطبيب." }
+          }
+        },
+        {
+          "id": "v_people_jobs_10",
+          "text": "护士",
+          "pinyin": "hù shi",
+          "meaning": { "en": "nurse", "ar": "ممرض" },
+          "art": { "type": "illustration", "key": "nurse" }
+        },
+        {
+          "id": "v_people_jobs_11",
+          "text": "警察",
+          "pinyin": "jǐng chá",
+          "meaning": { "en": "police officer", "ar": "شرطي" },
+          "art": { "type": "illustration", "key": "police" }
+        },
+        {
+          "id": "v_people_jobs_12",
+          "text": "厨师",
+          "pinyin": "chú shī",
+          "meaning": { "en": "chef", "ar": "طاهٍ" },
+          "art": { "type": "illustration", "key": "chef" }
+        },
+        {
+          "id": "v_people_jobs_13",
+          "text": "司机",
+          "pinyin": "sī jī",
+          "meaning": { "en": "driver", "ar": "سائق" },
+          "art": { "type": "illustration", "key": "driver" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["司机", "sī jī"], ["开车", "kāi chē"], ["很", "hěn"], ["快", "kuài"], ["。", ""]],
+            "meaning": { "en": "The driver drives fast.", "ar": "السائق يقود بسرعة." }
+          }
+        },
+        {
+          "id": "v_people_jobs_14",
+          "text": "农民",
+          "pinyin": "nóng mín",
+          "meaning": { "en": "farmer", "ar": "مزارع" },
+          "art": { "type": "illustration", "key": "farmer" }
+        },
+        {
+          "id": "v_people_jobs_15",
+          "text": "工人",
+          "pinyin": "gōng rén",
+          "meaning": { "en": "worker", "ar": "عامل" },
+          "art": { "type": "illustration", "key": "worker" }
+        },
+        {
+          "id": "v_people_jobs_16",
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "meaning": { "en": "waiter", "ar": "نادل" },
+          "art": { "type": "illustration", "key": "waiter" },
+          "hsk": 2
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": { "en": "Body", "ar": "الجسم", "zh": "身体" },
+      "icon": "body",
+      "color": "coral",
+      "items": [
+        {
+          "id": "v_body_01",
+          "text": "身体",
+          "pinyin": "shēn tǐ",
+          "meaning": { "en": "body", "ar": "جسم" },
+          "art": { "type": "illustration", "key": "body" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["身体", "shēn tǐ"], ["很", "hěn"], ["好", "hǎo"], ["。", ""]],
+            "meaning": { "en": "I'm in good health.", "ar": "صحتي جيدة." }
+          }
+        },
+        {
+          "id": "v_body_02",
+          "text": "头",
+          "pinyin": "tóu",
+          "meaning": { "en": "head", "ar": "رأس" },
+          "art": { "type": "illustration", "key": "head" }
+        },
+        {
+          "id": "v_body_03",
+          "text": "头发",
+          "pinyin": "tóu fa",
+          "meaning": { "en": "hair", "ar": "شعر" },
+          "art": { "type": "illustration", "key": "hair" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["她", "tā"], ["的", "de"], ["头发", "tóu fa"], ["很", "hěn"], ["长", "cháng"], ["。", ""]],
+            "meaning": { "en": "Her hair is long.", "ar": "شعرها طويل." }
+          }
+        },
+        {
+          "id": "v_body_04",
+          "text": "眼睛",
+          "pinyin": "yǎn jing",
+          "meaning": { "en": "eye", "ar": "عين" },
+          "art": { "type": "illustration", "key": "pic_eye" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["她", "tā"], ["的", "de"], ["眼睛", "yǎn jing"], ["很", "hěn"], ["大", "dà"], ["。", ""]],
+            "meaning": { "en": "Her eyes are big.", "ar": "عيناها كبيرتان." }
+          }
+        },
+        {
+          "id": "v_body_05",
+          "text": "耳朵",
+          "pinyin": "ěr duo",
+          "meaning": { "en": "ear", "ar": "أذن" },
+          "art": { "type": "illustration", "key": "pic_ear" },
+          "hsk": 3
+        },
+        {
+          "id": "v_body_06",
+          "text": "鼻子",
+          "pinyin": "bí zi",
+          "meaning": { "en": "nose", "ar": "أنف" },
+          "art": { "type": "illustration", "key": "nose" },
+          "hsk": 3
+        },
+        {
+          "id": "v_body_07",
+          "text": "嘴",
+          "pinyin": "zuǐ",
+          "meaning": { "en": "mouth", "ar": "فم" },
+          "art": { "type": "illustration", "key": "pic_mouth" },
+          "hsk": 3
+        },
+        {
+          "id": "v_body_08",
+          "text": "牙",
+          "pinyin": "yá",
+          "meaning": { "en": "tooth", "ar": "سن" },
+          "art": { "type": "illustration", "key": "tooth" }
+        },
+        {
+          "id": "v_body_09",
+          "text": "手",
+          "pinyin": "shǒu",
+          "meaning": { "en": "hand", "ar": "يد" },
+          "art": { "type": "illustration", "key": "pic_hand" },
+          "example": {
+            "tokens": [["请", "qǐng"], ["洗", "xǐ"], ["手", "shǒu"], ["。", ""]],
+            "meaning": { "en": "Please wash your hands.", "ar": "اغسل يديك من فضلك." }
+          }
+        },
+        {
+          "id": "v_body_10",
+          "text": "胳膊",
+          "pinyin": "gē bo",
+          "meaning": { "en": "arm", "ar": "ذراع" },
+          "art": { "type": "illustration", "key": "arm" }
+        },
+        {
+          "id": "v_body_11",
+          "text": "腿",
+          "pinyin": "tuǐ",
+          "meaning": { "en": "leg", "ar": "ساق" },
+          "art": { "type": "illustration", "key": "leg" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["我", "wǒ"], ["的", "de"], ["腿", "tuǐ"], ["很", "hěn"], ["累", "lèi"], ["。", ""]],
+            "meaning": { "en": "My legs are tired.", "ar": "ساقاي متعبتان." }
+          }
+        },
+        {
+          "id": "v_body_12",
+          "text": "脚",
+          "pinyin": "jiǎo",
+          "meaning": { "en": "foot", "ar": "قدم" },
+          "art": { "type": "illustration", "key": "foot" },
+          "hsk": 3
+        },
+        {
+          "id": "v_body_13",
+          "text": "肚子",
+          "pinyin": "dù zi",
+          "meaning": { "en": "belly", "ar": "بطن" },
+          "art": { "type": "illustration", "key": "belly" }
+        },
+        {
+          "id": "v_body_14",
+          "text": "心",
+          "pinyin": "xīn",
+          "meaning": { "en": "heart", "ar": "قلب" },
+          "art": { "type": "illustration", "key": "pic_heart" }
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": { "en": "Feelings", "ar": "المشاعر", "zh": "感觉" },
+      "icon": "happy",
+      "color": "sun",
+      "items": [
+        {
+          "id": "v_feelings_01",
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "meaning": { "en": "happy", "ar": "سعيد" },
+          "art": { "type": "illustration", "key": "happy" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["认识", "rèn shi"], ["你", "nǐ"], ["很", "hěn"], ["高兴", "gāo xìng"], ["。", ""]],
+            "meaning": { "en": "Nice to meet you.", "ar": "سعيد بالتعرف إليك." }
+          }
+        },
+        {
+          "id": "v_feelings_02",
+          "text": "难过",
+          "pinyin": "nán guò",
+          "meaning": { "en": "sad", "ar": "حزين" },
+          "art": { "type": "illustration", "key": "sad" },
+          "hsk": 3
+        },
+        {
+          "id": "v_feelings_03",
+          "text": "生气",
+          "pinyin": "shēng qì",
+          "meaning": { "en": "angry", "ar": "غاضب" },
+          "art": { "type": "illustration", "key": "angry" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["妈妈", "mā ma"], ["生气", "shēng qì"], ["了", "le"], ["。", ""]],
+            "meaning": { "en": "Mom is angry.", "ar": "أمي غاضبة." }
+          }
+        },
+        {
+          "id": "v_feelings_04",
+          "text": "累",
+          "pinyin": "lèi",
+          "meaning": { "en": "tired", "ar": "متعب" },
+          "art": { "type": "illustration", "key": "tired" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["今天", "jīn tiān"], ["很", "hěn"], ["累", "lèi"], ["。", ""]],
+            "meaning": { "en": "I'm very tired today.", "ar": "أنا متعب جدًا اليوم." }
+          }
+        },
+        {
+          "id": "v_feelings_05",
+          "text": "饿",
+          "pinyin": "è",
+          "meaning": { "en": "hungry", "ar": "جائع" },
+          "art": { "type": "illustration", "key": "hungry" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["我", "wǒ"], ["饿", "è"], ["了", "le"], ["。", ""]],
+            "meaning": { "en": "I'm hungry.", "ar": "أنا جائع." }
+          }
+        },
+        {
+          "id": "v_feelings_06",
+          "text": "渴",
+          "pinyin": "kě",
+          "meaning": { "en": "thirsty", "ar": "عطشان" },
+          "art": { "type": "illustration", "key": "thirsty" },
+          "hsk": 3
+        },
+        {
+          "id": "v_feelings_07",
+          "text": "害怕",
+          "pinyin": "hài pà",
+          "meaning": { "en": "afraid", "ar": "خائف" },
+          "art": { "type": "illustration", "key": "scared" },
+          "hsk": 3
+        },
+        {
+          "id": "v_feelings_08",
+          "text": "生病",
+          "pinyin": "shēng bìng",
+          "meaning": { "en": "sick, ill", "ar": "مريض" },
+          "art": { "type": "illustration", "key": "sick" },
+          "hsk": 2
+        },
+        {
+          "id": "v_feelings_09",
+          "text": "爱",
+          "pinyin": "ài",
+          "meaning": { "en": "love", "ar": "يحبّ؛ حبّ" },
+          "art": { "type": "illustration", "key": "love" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["爱", "ài"], ["你", "nǐ"], ["。", ""]],
+            "meaning": { "en": "I love you.", "ar": "أحبك." }
+          }
+        },
+        {
+          "id": "v_feelings_10",
+          "text": "喜欢",
+          "pinyin": "xǐ huan",
+          "meaning": { "en": "like", "ar": "يُعجَب بـ" },
+          "art": { "type": "illustration", "key": "good" },
+          "hsk": 1
+        },
+        {
+          "id": "v_feelings_11",
+          "text": "吃惊",
+          "pinyin": "chī jīng",
+          "meaning": { "en": "surprised", "ar": "مندهش" },
+          "art": { "type": "illustration", "key": "surprised" }
+        },
+        {
+          "id": "v_feelings_12",
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "meaning": { "en": "worried", "ar": "قلق" },
+          "art": { "type": "illustration", "key": "sorry" },
+          "hsk": 3
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": { "en": "Food", "ar": "الطعام", "zh": "食物" },
+      "icon": "noodles",
+      "color": "flame",
+      "items": [
+        {
+          "id": "v_food_01",
+          "text": "米饭",
+          "pinyin": "mǐ fàn",
+          "meaning": { "en": "cooked rice", "ar": "أرز مطبوخ" },
+          "art": { "type": "illustration", "key": "rice" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["吃", "chī"], ["米饭", "mǐ fàn"], ["。", ""]],
+            "meaning": { "en": "I eat rice.", "ar": "أنا آكل الأرز." }
+          }
+        },
+        {
+          "id": "v_food_02",
+          "text": "面条",
+          "pinyin": "miàn tiáo",
+          "meaning": { "en": "noodles", "ar": "نودلز" },
+          "art": { "type": "illustration", "key": "noodles" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["喜欢", "xǐ huan"], ["吃", "chī"], ["面条", "miàn tiáo"], ["。", ""]],
+            "meaning": { "en": "I like eating noodles.", "ar": "أحب أكل النودلز." }
+          }
+        },
+        {
+          "id": "v_food_03",
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "meaning": { "en": "dumplings", "ar": "فطائر صينية محشوة (جياوزي)" },
+          "art": { "type": "illustration", "key": "dumplings" },
+          "example": {
+            "tokens": [["我们", "wǒ men"], ["吃", "chī"], ["饺子", "jiǎo zi"], ["吧", "ba"], ["！", ""]],
+            "meaning": { "en": "Let's eat dumplings!", "ar": "هيا نأكل الجياوزي!" }
+          }
+        },
+        {
+          "id": "v_food_04",
+          "text": "包子",
+          "pinyin": "bāo zi",
+          "meaning": { "en": "steamed bun", "ar": "خبز محشو مطهو على البخار" },
+          "art": { "type": "illustration", "key": "baozi" }
+        },
+        {
+          "id": "v_food_05",
+          "text": "面包",
+          "pinyin": "miàn bāo",
+          "meaning": { "en": "bread", "ar": "خبز" },
+          "art": { "type": "illustration", "key": "bread" },
+          "hsk": 3
+        },
+        {
+          "id": "v_food_06",
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "meaning": { "en": "egg", "ar": "بيضة" },
+          "art": { "type": "illustration", "key": "egg" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["早上", "zǎo shang"], ["吃", "chī"], ["鸡蛋", "jī dàn"], ["。", ""]],
+            "meaning": { "en": "I eat eggs in the morning.", "ar": "آكل البيض في الصباح." }
+          }
+        },
+        {
+          "id": "v_food_07",
+          "text": "肉",
+          "pinyin": "ròu",
+          "meaning": { "en": "meat", "ar": "لحم" },
+          "art": { "type": "illustration", "key": "meat" }
+        },
+        {
+          "id": "v_food_08",
+          "text": "鸡肉",
+          "pinyin": "jī ròu",
+          "meaning": { "en": "chicken (meat)", "ar": "لحم دجاج" },
+          "art": { "type": "illustration", "key": "chicken_meat" }
+        },
+        {
+          "id": "v_food_09",
+          "text": "汤",
+          "pinyin": "tāng",
+          "meaning": { "en": "soup", "ar": "حساء" },
+          "art": { "type": "illustration", "key": "soup" }
+        },
+        {
+          "id": "v_food_10",
+          "text": "豆腐",
+          "pinyin": "dòu fu",
+          "meaning": { "en": "tofu", "ar": "توفو" },
+          "art": { "type": "illustration", "key": "tofu" }
+        },
+        {
+          "id": "v_food_11",
+          "text": "菜",
+          "pinyin": "cài",
+          "meaning": { "en": "dish; vegetables", "ar": "طبق (طعام)؛ خضار" },
+          "art": { "type": "glyph" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["中国", "Zhōng guó"], ["菜", "cài"], ["很", "hěn"], ["好吃", "hǎo chī"], ["。", ""]],
+            "meaning": { "en": "Chinese food is delicious.", "ar": "الطعام الصيني لذيذ." }
+          }
+        },
+        {
+          "id": "v_food_12",
+          "text": "饭",
+          "pinyin": "fàn",
+          "meaning": { "en": "meal; food", "ar": "وجبة؛ طعام" },
+          "art": { "type": "illustration", "key": "eat" }
+        },
+        {
+          "id": "v_food_13",
+          "text": "蛋糕",
+          "pinyin": "dàn gāo",
+          "meaning": { "en": "cake", "ar": "كعكة" },
+          "art": { "type": "illustration", "key": "cake" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["吃", "chī"], ["蛋糕", "dàn gāo"], ["。", ""]],
+            "meaning": { "en": "I want to eat cake.", "ar": "أريد أن آكل كعكة." }
+          }
+        },
+        {
+          "id": "v_food_14",
+          "text": "冰淇淋",
+          "pinyin": "bīng qí lín",
+          "meaning": { "en": "ice cream", "ar": "آيس كريم" },
+          "art": { "type": "illustration", "key": "ice_cream" }
+        },
+        {
+          "id": "v_food_15",
+          "text": "糖",
+          "pinyin": "táng",
+          "meaning": { "en": "candy; sugar", "ar": "حلوى؛ سكر" },
+          "art": { "type": "illustration", "key": "candy" }
+        },
+        {
+          "id": "v_food_16",
+          "text": "月饼",
+          "pinyin": "yuè bing",
+          "meaning": { "en": "mooncake", "ar": "كعكة القمر" },
+          "art": { "type": "illustration", "key": "mooncake" }
+        },
+        {
+          "id": "v_food_17",
+          "text": "火锅",
+          "pinyin": "huǒ guō",
+          "meaning": { "en": "hotpot", "ar": "القِدر الساخن (هوت بوت)" },
+          "art": { "type": "illustration", "key": "hotpot" }
+        },
+        {
+          "id": "v_food_18",
+          "text": "筷子",
+          "pinyin": "kuài zi",
+          "meaning": { "en": "chopsticks", "ar": "عيدان الأكل" },
+          "art": { "type": "illustration", "key": "chopsticks" },
+          "hsk": 3
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": { "en": "Drinks", "ar": "المشروبات", "zh": "饮料" },
+      "icon": "bubble_tea",
+      "color": "sky",
+      "items": [
+        {
+          "id": "v_drinks_01",
+          "text": "饮料",
+          "pinyin": "yǐn liào",
+          "meaning": { "en": "drink, beverage", "ar": "مشروب" },
+          "art": { "type": "illustration", "key": "drink" },
+          "hsk": 3
+        },
+        {
+          "id": "v_drinks_02",
+          "text": "矿泉水",
+          "pinyin": "kuàng quán shuǐ",
+          "meaning": { "en": "mineral water", "ar": "مياه معدنية" },
+          "art": { "type": "illustration", "key": "water_glass" }
+        },
+        {
+          "id": "v_drinks_03",
+          "text": "热水",
+          "pinyin": "rè shuǐ",
+          "meaning": { "en": "hot water", "ar": "ماء ساخن" },
+          "art": { "type": "glyph" },
+          "example": {
+            "tokens": [
+              ["请", "qǐng"],
+              ["给", "gěi"],
+              ["我", "wǒ"],
+              ["一", "yì"],
+              ["杯", "bēi"],
+              ["热水", "rè shuǐ"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "A glass of hot water, please.", "ar": "أعطني كوب ماء ساخن من فضلك." }
+          }
+        },
+        {
+          "id": "v_drinks_04",
+          "text": "茶",
+          "pinyin": "chá",
+          "meaning": { "en": "tea", "ar": "شاي" },
+          "art": { "type": "illustration", "key": "tea" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["喝", "hē"], ["茶", "chá"], ["。", ""]],
+            "meaning": { "en": "I'd like to drink tea.", "ar": "أريد أن أشرب الشاي." }
+          }
+        },
+        {
+          "id": "v_drinks_05",
+          "text": "咖啡",
+          "pinyin": "kā fēi",
+          "meaning": { "en": "coffee", "ar": "قهوة" },
+          "art": { "type": "illustration", "key": "coffee" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["你", "nǐ"], ["喝", "hē"], ["咖啡", "kā fēi"], ["吗", "ma"], ["？", ""]],
+            "meaning": { "en": "Do you drink coffee?", "ar": "هل تشرب القهوة؟" }
+          }
+        },
+        {
+          "id": "v_drinks_06",
+          "text": "牛奶",
+          "pinyin": "niú nǎi",
+          "meaning": { "en": "milk", "ar": "حليب" },
+          "art": { "type": "illustration", "key": "milk" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["孩子", "hái zi"], ["每天", "měi tiān"], ["喝", "hē"], ["牛奶", "niú nǎi"], ["。", ""]],
+            "meaning": { "en": "The child drinks milk every day.", "ar": "يشرب الطفل الحليب كل يوم." }
+          }
+        },
+        {
+          "id": "v_drinks_07",
+          "text": "酸奶",
+          "pinyin": "suān nǎi",
+          "meaning": { "en": "yogurt", "ar": "زبادي" },
+          "art": { "type": "glyph" }
+        },
+        {
+          "id": "v_drinks_08",
+          "text": "果汁",
+          "pinyin": "guǒ zhī",
+          "meaning": { "en": "juice", "ar": "عصير" },
+          "art": { "type": "illustration", "key": "juice" }
+        },
+        {
+          "id": "v_drinks_09",
+          "text": "奶茶",
+          "pinyin": "nǎi chá",
+          "meaning": { "en": "milk tea (bubble tea)", "ar": "شاي بالحليب" },
+          "art": { "type": "illustration", "key": "bubble_tea" }
+        },
+        {
+          "id": "v_drinks_10",
+          "text": "可乐",
+          "pinyin": "kě lè",
+          "meaning": { "en": "cola", "ar": "كولا" },
+          "art": { "type": "illustration", "key": "cola" }
+        },
+        {
+          "id": "v_drinks_11",
+          "text": "啤酒",
+          "pinyin": "pí jiǔ",
+          "meaning": { "en": "beer", "ar": "بيرة" },
+          "art": { "type": "illustration", "key": "beer" },
+          "hsk": 3
+        }
+      ]
+    },
+    {
+      "id": "fruits_vegetables",
+      "title": { "en": "Fruits & vegetables", "ar": "الفواكه والخضروات", "zh": "水果和蔬菜" },
+      "icon": "fruit",
+      "color": "grass",
+      "items": [
+        {
+          "id": "v_fruits_vegetables_01",
+          "text": "水果",
+          "pinyin": "shuǐ guǒ",
+          "meaning": { "en": "fruit", "ar": "فاكهة" },
+          "art": { "type": "illustration", "key": "fruit" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["每天", "měi tiān"], ["吃", "chī"], ["水果", "shuǐ guǒ"], ["。", ""]],
+            "meaning": { "en": "I eat fruit every day.", "ar": "آكل الفاكهة كل يوم." }
+          }
+        },
+        {
+          "id": "v_fruits_vegetables_02",
+          "text": "苹果",
+          "pinyin": "píng guǒ",
+          "meaning": { "en": "apple", "ar": "تفاحة" },
+          "art": { "type": "illustration", "key": "apple" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["这个", "zhè ge"], ["苹果", "píng guǒ"], ["很", "hěn"], ["大", "dà"], ["。", ""]],
+            "meaning": { "en": "This apple is big.", "ar": "هذه التفاحة كبيرة." }
+          }
+        },
+        {
+          "id": "v_fruits_vegetables_03",
+          "text": "香蕉",
+          "pinyin": "xiāng jiāo",
+          "meaning": { "en": "banana", "ar": "موزة" },
+          "art": { "type": "illustration", "key": "banana" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["香蕉", "xiāng jiāo"], ["多少", "duō shao"], ["钱", "qián"], ["？", ""]],
+            "meaning": { "en": "How much are the bananas?", "ar": "بكم الموز؟" }
+          }
+        },
+        {
+          "id": "v_fruits_vegetables_04",
+          "text": "橙子",
+          "pinyin": "chéng zi",
+          "meaning": { "en": "orange", "ar": "برتقالة" },
+          "art": { "type": "illustration", "key": "orange" }
+        },
+        {
+          "id": "v_fruits_vegetables_05",
+          "text": "西瓜",
+          "pinyin": "xī guā",
+          "meaning": { "en": "watermelon", "ar": "بطيخ" },
+          "art": { "type": "illustration", "key": "watermelon" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["爱", "ài"], ["吃", "chī"], ["西瓜", "xī guā"], ["。", ""]],
+            "meaning": { "en": "I love eating watermelon.", "ar": "أحب أكل البطيخ كثيرًا." }
+          }
+        },
+        {
+          "id": "v_fruits_vegetables_06",
+          "text": "葡萄",
+          "pinyin": "pú tao",
+          "meaning": { "en": "grapes", "ar": "عنب" },
+          "art": { "type": "illustration", "key": "grapes" }
+        },
+        {
+          "id": "v_fruits_vegetables_07",
+          "text": "草莓",
+          "pinyin": "cǎo méi",
+          "meaning": { "en": "strawberry", "ar": "فراولة" },
+          "art": { "type": "illustration", "key": "strawberry" }
+        },
+        {
+          "id": "v_fruits_vegetables_08",
+          "text": "梨",
+          "pinyin": "lí",
+          "meaning": { "en": "pear", "ar": "كمثرى" },
+          "art": { "type": "illustration", "key": "pear" }
+        },
+        {
+          "id": "v_fruits_vegetables_09",
+          "text": "蔬菜",
+          "pinyin": "shū cài",
+          "meaning": { "en": "vegetables", "ar": "خضروات" },
+          "art": { "type": "illustration", "key": "vegetables" },
+          "example": {
+            "tokens": [["蔬菜", "shū cài"], ["很", "hěn"], ["便宜", "pián yi"], ["。", ""]],
+            "meaning": { "en": "Vegetables are cheap.", "ar": "الخضروات رخيصة." }
+          }
+        },
+        {
+          "id": "v_fruits_vegetables_10",
+          "text": "西红柿",
+          "pinyin": "xī hóng shì",
+          "meaning": { "en": "tomato", "ar": "طماطم" },
+          "art": { "type": "illustration", "key": "tomato" }
+        },
+        {
+          "id": "v_fruits_vegetables_11",
+          "text": "土豆",
+          "pinyin": "tǔ dòu",
+          "meaning": { "en": "potato", "ar": "بطاطس" },
+          "art": { "type": "illustration", "key": "potato" }
+        },
+        {
+          "id": "v_fruits_vegetables_12",
+          "text": "胡萝卜",
+          "pinyin": "hú luó bo",
+          "meaning": { "en": "carrot", "ar": "جزر" },
+          "art": { "type": "illustration", "key": "carrot" }
+        },
+        {
+          "id": "v_fruits_vegetables_13",
+          "text": "白菜",
+          "pinyin": "bái cài",
+          "meaning": { "en": "Chinese cabbage", "ar": "ملفوف صيني" },
+          "art": { "type": "illustration", "key": "cabbage" }
+        },
+        {
+          "id": "v_fruits_vegetables_14",
+          "text": "黄瓜",
+          "pinyin": "huáng guā",
+          "meaning": { "en": "cucumber", "ar": "خيار" },
+          "art": { "type": "glyph" }
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "title": { "en": "Animals", "ar": "الحيوانات", "zh": "动物" },
+      "icon": "panda",
+      "color": "earth",
+      "items": [
+        {
+          "id": "v_animals_01",
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": { "en": "dog", "ar": "كلب" },
+          "art": { "type": "illustration", "key": "dog" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["喜欢", "xǐ huan"], ["狗", "gǒu"], ["。", ""]],
+            "meaning": { "en": "I like dogs.", "ar": "أحب الكلاب." }
+          }
+        },
+        {
+          "id": "v_animals_02",
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": { "en": "cat", "ar": "قطة" },
+          "art": { "type": "illustration", "key": "cat" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["猫", "māo"], ["在", "zài"], ["睡觉", "shuì jiào"], ["。", ""]],
+            "meaning": { "en": "The cat is sleeping.", "ar": "القطة نائمة." }
+          }
+        },
+        {
+          "id": "v_animals_03",
+          "text": "熊猫",
+          "pinyin": "xióng māo",
+          "meaning": { "en": "panda", "ar": "باندا" },
+          "art": { "type": "illustration", "key": "panda" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["看", "kàn"], ["熊猫", "xióng māo"], ["。", ""]],
+            "meaning": { "en": "I want to see the pandas.", "ar": "أريد أن أرى الباندا." }
+          }
+        },
+        {
+          "id": "v_animals_04",
+          "text": "鸟",
+          "pinyin": "niǎo",
+          "meaning": { "en": "bird", "ar": "طائر" },
+          "art": { "type": "illustration", "key": "pic_bird" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["鸟", "niǎo"], ["在", "zài"], ["天上", "tiān shàng"], ["飞", "fēi"], ["。", ""]],
+            "meaning": { "en": "Birds fly in the sky.", "ar": "الطيور تطير في السماء." }
+          }
+        },
+        {
+          "id": "v_animals_05",
+          "text": "鱼",
+          "pinyin": "yú",
+          "meaning": { "en": "fish", "ar": "سمكة" },
+          "art": { "type": "illustration", "key": "pic_fish" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["鱼", "yú"], ["在", "zài"], ["水", "shuǐ"], ["里", "lǐ"], ["。", ""]],
+            "meaning": { "en": "The fish is in the water.", "ar": "السمكة في الماء." }
+          }
+        },
+        {
+          "id": "v_animals_06",
+          "text": "马",
+          "pinyin": "mǎ",
+          "meaning": { "en": "horse", "ar": "حصان" },
+          "art": { "type": "illustration", "key": "pic_horse" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["马", "mǎ"], ["跑", "pǎo"], ["得", "de"], ["很", "hěn"], ["快", "kuài"], ["。", ""]],
+            "meaning": { "en": "Horses run fast.", "ar": "الخيول تجري بسرعة." }
+          }
+        },
+        {
+          "id": "v_animals_07",
+          "text": "牛",
+          "pinyin": "niú",
+          "meaning": { "en": "ox; cow", "ar": "ثور؛ بقرة" },
+          "art": { "type": "illustration", "key": "pic_ox" }
+        },
+        {
+          "id": "v_animals_08",
+          "text": "羊",
+          "pinyin": "yáng",
+          "meaning": { "en": "sheep; goat", "ar": "خروف؛ ماعز" },
+          "art": { "type": "illustration", "key": "pic_sheep" }
+        },
+        {
+          "id": "v_animals_09",
+          "text": "猪",
+          "pinyin": "zhū",
+          "meaning": { "en": "pig", "ar": "خنزير" },
+          "art": { "type": "illustration", "key": "pig" }
+        },
+        {
+          "id": "v_animals_10",
+          "text": "鸡",
+          "pinyin": "jī",
+          "meaning": { "en": "chicken", "ar": "دجاجة" },
+          "art": { "type": "illustration", "key": "hen" }
+        },
+        {
+          "id": "v_animals_11",
+          "text": "鸭子",
+          "pinyin": "yā zi",
+          "meaning": { "en": "duck", "ar": "بطة" },
+          "art": { "type": "illustration", "key": "duck" }
+        },
+        {
+          "id": "v_animals_12",
+          "text": "兔子",
+          "pinyin": "tù zi",
+          "meaning": { "en": "rabbit", "ar": "أرنب" },
+          "art": { "type": "illustration", "key": "rabbit" }
+        },
+        {
+          "id": "v_animals_13",
+          "text": "老鼠",
+          "pinyin": "lǎo shǔ",
+          "meaning": { "en": "mouse; rat", "ar": "فأر" },
+          "art": { "type": "illustration", "key": "mouse" }
+        },
+        {
+          "id": "v_animals_14",
+          "text": "老虎",
+          "pinyin": "lǎo hǔ",
+          "meaning": { "en": "tiger", "ar": "نمر" },
+          "art": { "type": "illustration", "key": "tiger" }
+        },
+        {
+          "id": "v_animals_15",
+          "text": "猴子",
+          "pinyin": "hóu zi",
+          "meaning": { "en": "monkey", "ar": "قرد" },
+          "art": { "type": "illustration", "key": "monkey" }
+        },
+        {
+          "id": "v_animals_16",
+          "text": "大象",
+          "pinyin": "dà xiàng",
+          "meaning": { "en": "elephant", "ar": "فيل" },
+          "art": { "type": "illustration", "key": "elephant" }
+        },
+        {
+          "id": "v_animals_17",
+          "text": "蛇",
+          "pinyin": "shé",
+          "meaning": { "en": "snake", "ar": "ثعبان" },
+          "art": { "type": "illustration", "key": "snake" }
+        },
+        {
+          "id": "v_animals_18",
+          "text": "龙",
+          "pinyin": "lóng",
+          "meaning": { "en": "dragon", "ar": "تنين" },
+          "art": { "type": "illustration", "key": "dragon" }
+        }
+      ]
+    },
+    {
+      "id": "nature_weather",
+      "title": { "en": "Nature & weather", "ar": "الطبيعة والطقس", "zh": "自然和天气" },
+      "icon": "weather",
+      "color": "teal",
+      "items": [
+        {
+          "id": "v_nature_weather_01",
+          "text": "天气",
+          "pinyin": "tiān qì",
+          "meaning": { "en": "weather", "ar": "الطقس" },
+          "art": { "type": "illustration", "key": "weather" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["今天", "jīn tiān"], ["天气", "tiān qì"], ["很", "hěn"], ["好", "hǎo"], ["。", ""]],
+            "meaning": { "en": "The weather is nice today.", "ar": "الطقس جميل اليوم." }
+          }
+        },
+        {
+          "id": "v_nature_weather_02",
+          "text": "太阳",
+          "pinyin": "tài yáng",
+          "meaning": { "en": "sun", "ar": "الشمس" },
+          "art": { "type": "illustration", "key": "pic_sun" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["太阳", "tài yáng"], ["出来", "chū lái"], ["了", "le"], ["。", ""]],
+            "meaning": { "en": "The sun has come out.", "ar": "طلعت الشمس." }
+          }
+        },
+        {
+          "id": "v_nature_weather_03",
+          "text": "月亮",
+          "pinyin": "yuè liang",
+          "meaning": { "en": "moon", "ar": "القمر" },
+          "art": { "type": "illustration", "key": "pic_moon" },
+          "hsk": 3
+        },
+        {
+          "id": "v_nature_weather_04",
+          "text": "星星",
+          "pinyin": "xīng xing",
+          "meaning": { "en": "star", "ar": "نجمة" },
+          "art": { "type": "illustration", "key": "star" }
+        },
+        {
+          "id": "v_nature_weather_05",
+          "text": "山",
+          "pinyin": "shān",
+          "meaning": { "en": "mountain", "ar": "جبل" },
+          "art": { "type": "illustration", "key": "pic_mountain" },
+          "example": {
+            "tokens": [["山", "shān"], ["很", "hěn"], ["高", "gāo"], ["。", ""]],
+            "meaning": { "en": "The mountain is high.", "ar": "الجبل عالٍ." }
+          }
+        },
+        {
+          "id": "v_nature_weather_06",
+          "text": "水",
+          "pinyin": "shuǐ",
+          "meaning": { "en": "water", "ar": "ماء" },
+          "art": { "type": "illustration", "key": "pic_water" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["喝", "hē"], ["水", "shuǐ"], ["。", ""]],
+            "meaning": { "en": "I want to drink water.", "ar": "أريد أن أشرب الماء." }
+          }
+        },
+        {
+          "id": "v_nature_weather_07",
+          "text": "树",
+          "pinyin": "shù",
+          "meaning": { "en": "tree", "ar": "شجرة" },
+          "art": { "type": "illustration", "key": "pic_tree" },
+          "hsk": 3
+        },
+        {
+          "id": "v_nature_weather_08",
+          "text": "森林",
+          "pinyin": "sēn lín",
+          "meaning": { "en": "forest", "ar": "غابة" },
+          "art": { "type": "illustration", "key": "pic_forest" }
+        },
+        {
+          "id": "v_nature_weather_09",
+          "text": "花",
+          "pinyin": "huā",
+          "meaning": { "en": "flower", "ar": "زهرة" },
+          "art": { "type": "illustration", "key": "flower" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["这些", "zhè xiē"], ["花", "huā"], ["很", "hěn"], ["漂亮", "piào liang"], ["。", ""]],
+            "meaning": { "en": "These flowers are beautiful.", "ar": "هذه الأزهار جميلة." }
+          }
+        },
+        {
+          "id": "v_nature_weather_10",
+          "text": "草",
+          "pinyin": "cǎo",
+          "meaning": { "en": "grass", "ar": "عشب" },
+          "art": { "type": "illustration", "key": "grass" },
+          "hsk": 3
+        },
+        {
+          "id": "v_nature_weather_11",
+          "text": "海",
+          "pinyin": "hǎi",
+          "meaning": { "en": "sea", "ar": "بحر" },
+          "art": { "type": "illustration", "key": "sea" }
+        },
+        {
+          "id": "v_nature_weather_12",
+          "text": "河",
+          "pinyin": "hé",
+          "meaning": { "en": "river", "ar": "نهر" },
+          "art": { "type": "illustration", "key": "river" }
+        },
+        {
+          "id": "v_nature_weather_13",
+          "text": "雨",
+          "pinyin": "yǔ",
+          "meaning": { "en": "rain", "ar": "مطر" },
+          "art": { "type": "illustration", "key": "pic_rain" },
+          "example": {
+            "tokens": [["明天", "míng tiān"], ["会", "huì"], ["下雨", "xià yǔ"], ["。", ""]],
+            "meaning": { "en": "It will rain tomorrow.", "ar": "ستمطر غدًا." }
+          }
+        },
+        {
+          "id": "v_nature_weather_14",
+          "text": "雪",
+          "pinyin": "xuě",
+          "meaning": { "en": "snow", "ar": "ثلج" },
+          "art": { "type": "illustration", "key": "snow" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["下雪", "xià xuě"], ["了", "le"], ["！", ""]],
+            "meaning": { "en": "It's snowing!", "ar": "الثلج يتساقط!" }
+          }
+        },
+        {
+          "id": "v_nature_weather_15",
+          "text": "云",
+          "pinyin": "yún",
+          "meaning": { "en": "cloud", "ar": "سحابة" },
+          "art": { "type": "illustration", "key": "pic_cloud" }
+        },
+        {
+          "id": "v_nature_weather_16",
+          "text": "风",
+          "pinyin": "fēng",
+          "meaning": { "en": "wind", "ar": "ريح" },
+          "art": { "type": "illustration", "key": "windy" }
+        },
+        {
+          "id": "v_nature_weather_17",
+          "text": "彩虹",
+          "pinyin": "cǎi hóng",
+          "meaning": { "en": "rainbow", "ar": "قوس قزح" },
+          "art": { "type": "illustration", "key": "rainbow" }
+        },
+        {
+          "id": "v_nature_weather_18",
+          "text": "晴天",
+          "pinyin": "qíng tiān",
+          "meaning": { "en": "sunny day", "ar": "يوم مشمس" },
+          "art": { "type": "illustration", "key": "sunny" }
+        },
+        {
+          "id": "v_nature_weather_19",
+          "text": "阴天",
+          "pinyin": "yīn tiān",
+          "meaning": { "en": "cloudy day", "ar": "يوم غائم" },
+          "art": { "type": "illustration", "key": "cloudy" }
+        },
+        {
+          "id": "v_nature_weather_20",
+          "text": "打雷",
+          "pinyin": "dǎ léi",
+          "meaning": { "en": "thunder", "ar": "رعد" },
+          "art": { "type": "illustration", "key": "thunder" }
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": { "en": "Places", "ar": "الأماكن", "zh": "地方" },
+      "icon": "city",
+      "color": "plum",
+      "items": [
+        {
+          "id": "v_places_01",
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": { "en": "home", "ar": "بيت" },
+          "art": { "type": "illustration", "key": "house" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["回", "huí"], ["家", "jiā"], ["。", ""]],
+            "meaning": { "en": "I'm going home.", "ar": "أنا عائد إلى البيت." }
+          }
+        },
+        {
+          "id": "v_places_02",
+          "text": "学校",
+          "pinyin": "xué xiào",
+          "meaning": { "en": "school", "ar": "مدرسة" },
+          "art": { "type": "illustration", "key": "school" },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["我们", "wǒ men"],
+              ["的", "de"],
+              ["学校", "xué xiào"],
+              ["很", "hěn"],
+              ["大", "dà"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "Our school is big.", "ar": "مدرستنا كبيرة." }
+          }
+        },
+        {
+          "id": "v_places_03",
+          "text": "医院",
+          "pinyin": "yī yuàn",
+          "meaning": { "en": "hospital", "ar": "مستشفى" },
+          "art": { "type": "illustration", "key": "hospital" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["他", "tā"], ["在", "zài"], ["医院", "yī yuàn"], ["工作", "gōng zuò"], ["。", ""]],
+            "meaning": { "en": "He works at a hospital.", "ar": "هو يعمل في مستشفى." }
+          }
+        },
+        {
+          "id": "v_places_04",
+          "text": "商店",
+          "pinyin": "shāng diàn",
+          "meaning": { "en": "shop", "ar": "متجر" },
+          "art": { "type": "illustration", "key": "shop" },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["商店", "shāng diàn"],
+              ["几", "jǐ"],
+              ["点", "diǎn"],
+              ["开", "kāi"],
+              ["门", "mén"],
+              ["？", ""]
+            ],
+            "meaning": { "en": "What time does the shop open?", "ar": "متى يفتح المتجر؟" }
+          }
+        },
+        {
+          "id": "v_places_05",
+          "text": "超市",
+          "pinyin": "chāo shì",
+          "meaning": { "en": "supermarket", "ar": "سوبرماركت" },
+          "art": { "type": "illustration", "key": "supermarket" },
+          "hsk": 3
+        },
+        {
+          "id": "v_places_06",
+          "text": "饭店",
+          "pinyin": "fàn diàn",
+          "meaning": { "en": "restaurant", "ar": "مطعم" },
+          "art": { "type": "illustration", "key": "restaurant" },
+          "hsk": 1
+        },
+        {
+          "id": "v_places_07",
+          "text": "宾馆",
+          "pinyin": "bīn guǎn",
+          "meaning": { "en": "hotel", "ar": "فندق" },
+          "art": { "type": "illustration", "key": "hotel" }
+        },
+        {
+          "id": "v_places_08",
+          "text": "银行",
+          "pinyin": "yín háng",
+          "meaning": { "en": "bank", "ar": "بنك" },
+          "art": { "type": "illustration", "key": "bank" },
+          "hsk": 3
+        },
+        {
+          "id": "v_places_09",
+          "text": "火车站",
+          "pinyin": "huǒ chē zhàn",
+          "meaning": { "en": "train station", "ar": "محطة القطار" },
+          "art": { "type": "illustration", "key": "train_station" },
+          "hsk": 2
+        },
+        {
+          "id": "v_places_10",
+          "text": "机场",
+          "pinyin": "jī chǎng",
+          "meaning": { "en": "airport", "ar": "مطار" },
+          "art": { "type": "illustration", "key": "airport" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["去", "qù"], ["机场", "jī chǎng"], ["。", ""]],
+            "meaning": { "en": "I'm going to the airport.", "ar": "أنا ذاهب إلى المطار." }
+          }
+        },
+        {
+          "id": "v_places_11",
+          "text": "公园",
+          "pinyin": "gōng yuán",
+          "meaning": { "en": "park", "ar": "حديقة عامة" },
+          "art": { "type": "illustration", "key": "park" },
+          "hsk": 3
+        },
+        {
+          "id": "v_places_12",
+          "text": "洗手间",
+          "pinyin": "xǐ shǒu jiān",
+          "meaning": { "en": "restroom", "ar": "دورة المياه" },
+          "art": { "type": "illustration", "key": "toilet" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["洗手间", "xǐ shǒu jiān"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+            "meaning": { "en": "Where is the restroom?", "ar": "أين دورة المياه؟" }
+          }
+        },
+        {
+          "id": "v_places_13",
+          "text": "图书馆",
+          "pinyin": "tú shū guǎn",
+          "meaning": { "en": "library", "ar": "مكتبة" },
+          "art": { "type": "illustration", "key": "library" },
+          "hsk": 3
+        },
+        {
+          "id": "v_places_14",
+          "text": "电影院",
+          "pinyin": "diàn yǐng yuàn",
+          "meaning": { "en": "cinema", "ar": "سينما" },
+          "art": { "type": "illustration", "key": "cinema" }
+        },
+        {
+          "id": "v_places_15",
+          "text": "中国",
+          "pinyin": "Zhōng guó",
+          "meaning": { "en": "China", "ar": "الصين" },
+          "art": { "type": "illustration", "key": "china" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["去", "qù"], ["中国", "Zhōng guó"], ["。", ""]],
+            "meaning": { "en": "I want to go to China.", "ar": "أريد أن أذهب إلى الصين." }
+          }
+        },
+        {
+          "id": "v_places_16",
+          "text": "城市",
+          "pinyin": "chéng shì",
+          "meaning": { "en": "city", "ar": "مدينة" },
+          "art": { "type": "illustration", "key": "city" },
+          "hsk": 3
+        },
+        {
+          "id": "v_places_17",
+          "text": "办公室",
+          "pinyin": "bàn gōng shì",
+          "meaning": { "en": "office", "ar": "مكتب" },
+          "art": { "type": "illustration", "key": "office" },
+          "hsk": 3
+        },
+        {
+          "id": "v_places_18",
+          "text": "世界",
+          "pinyin": "shì jiè",
+          "meaning": { "en": "world", "ar": "العالم" },
+          "art": { "type": "illustration", "key": "world" },
+          "hsk": 3
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": { "en": "Transport", "ar": "المواصلات", "zh": "交通" },
+      "icon": "bus",
+      "color": "coral",
+      "items": [
+        {
+          "id": "v_transport_01",
+          "text": "车",
+          "pinyin": "chē",
+          "meaning": { "en": "vehicle; car", "ar": "مركبة؛ سيارة" },
+          "art": { "type": "illustration", "key": "pic_vehicle" }
+        },
+        {
+          "id": "v_transport_02",
+          "text": "汽车",
+          "pinyin": "qì chē",
+          "meaning": { "en": "car", "ar": "سيارة" },
+          "art": { "type": "illustration", "key": "car" }
+        },
+        {
+          "id": "v_transport_03",
+          "text": "出租车",
+          "pinyin": "chū zū chē",
+          "meaning": { "en": "taxi", "ar": "سيارة أجرة" },
+          "art": { "type": "illustration", "key": "taxi" },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["我们", "wǒ men"],
+              ["坐", "zuò"],
+              ["出租车", "chū zū chē"],
+              ["去", "qù"],
+              ["吧", "ba"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "Let's take a taxi.", "ar": "لنذهب بسيارة أجرة." }
+          }
+        },
+        {
+          "id": "v_transport_04",
+          "text": "公共汽车",
+          "pinyin": "gōng gòng qì chē",
+          "meaning": { "en": "bus", "ar": "حافلة" },
+          "art": { "type": "illustration", "key": "bus" },
+          "hsk": 2
+        },
+        {
+          "id": "v_transport_05",
+          "text": "火车",
+          "pinyin": "huǒ chē",
+          "meaning": { "en": "train", "ar": "قطار" },
+          "art": { "type": "illustration", "key": "train" }
+        },
+        {
+          "id": "v_transport_06",
+          "text": "飞机",
+          "pinyin": "fēi jī",
+          "meaning": { "en": "plane", "ar": "طائرة" },
+          "art": { "type": "illustration", "key": "plane" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["飞机", "fēi jī"], ["几", "jǐ"], ["点", "diǎn"], ["到", "dào"], ["？", ""]],
+            "meaning": { "en": "What time does the plane arrive?", "ar": "متى تصل الطائرة؟" }
+          }
+        },
+        {
+          "id": "v_transport_07",
+          "text": "自行车",
+          "pinyin": "zì xíng chē",
+          "meaning": { "en": "bicycle", "ar": "دراجة هوائية" },
+          "art": { "type": "illustration", "key": "bicycle" },
+          "hsk": 3,
+          "example": {
+            "tokens": [
+              ["这", "zhè"],
+              ["是", "shì"],
+              ["我", "wǒ"],
+              ["的", "de"],
+              ["自行车", "zì xíng chē"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "This is my bicycle.", "ar": "هذه دراجتي." }
+          }
+        },
+        {
+          "id": "v_transport_08",
+          "text": "船",
+          "pinyin": "chuán",
+          "meaning": { "en": "boat; ship", "ar": "قارب؛ سفينة" },
+          "art": { "type": "illustration", "key": "boat" },
+          "hsk": 3
+        },
+        {
+          "id": "v_transport_09",
+          "text": "地铁",
+          "pinyin": "dì tiě",
+          "meaning": { "en": "subway", "ar": "مترو الأنفاق" },
+          "art": { "type": "illustration", "key": "subway" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["我", "wǒ"], ["坐", "zuò"], ["地铁", "dì tiě"], ["上班", "shàng bān"], ["。", ""]],
+            "meaning": { "en": "I take the subway to work.", "ar": "أذهب إلى العمل بالمترو." }
+          }
+        },
+        {
+          "id": "v_transport_10",
+          "text": "摩托车",
+          "pinyin": "mó tuō chē",
+          "meaning": { "en": "motorcycle", "ar": "دراجة نارية" },
+          "art": { "type": "illustration", "key": "motorcycle" }
+        }
+      ]
+    },
+    {
+      "id": "home_objects",
+      "title": { "en": "Everyday things", "ar": "أشياء يومية", "zh": "日常用品" },
+      "icon": "lamp",
+      "color": "rose",
+      "items": [
+        {
+          "id": "v_home_objects_01",
+          "text": "东西",
+          "pinyin": "dōng xi",
+          "meaning": { "en": "thing; stuff", "ar": "شيء؛ أغراض" },
+          "art": { "type": "illustration", "key": "pic_goods" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["去", "qù"], ["买", "mǎi"], ["东西", "dōng xi"], ["。", ""]],
+            "meaning": { "en": "I'm going shopping.", "ar": "سأذهب للتسوق." }
+          }
+        },
+        {
+          "id": "v_home_objects_02",
+          "text": "桌子",
+          "pinyin": "zhuō zi",
+          "meaning": { "en": "table", "ar": "طاولة" },
+          "art": { "type": "illustration", "key": "table" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["书", "shū"], ["在", "zài"], ["桌子", "zhuō zi"], ["上", "shàng"], ["。", ""]],
+            "meaning": { "en": "The book is on the table.", "ar": "الكتاب على الطاولة." }
+          }
+        },
+        {
+          "id": "v_home_objects_03",
+          "text": "椅子",
+          "pinyin": "yǐ zi",
+          "meaning": { "en": "chair", "ar": "كرسي" },
+          "art": { "type": "illustration", "key": "chair" },
+          "hsk": 1
+        },
+        {
+          "id": "v_home_objects_04",
+          "text": "床",
+          "pinyin": "chuáng",
+          "meaning": { "en": "bed", "ar": "سرير" },
+          "art": { "type": "illustration", "key": "bed" }
+        },
+        {
+          "id": "v_home_objects_05",
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": { "en": "door", "ar": "باب" },
+          "art": { "type": "illustration", "key": "pic_door" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["请", "qǐng"], ["开", "kāi"], ["门", "mén"], ["。", ""]],
+            "meaning": { "en": "Please open the door.", "ar": "افتح الباب من فضلك." }
+          }
+        },
+        {
+          "id": "v_home_objects_06",
+          "text": "窗户",
+          "pinyin": "chuāng hu",
+          "meaning": { "en": "window", "ar": "نافذة" },
+          "art": { "type": "illustration", "key": "window" }
+        },
+        {
+          "id": "v_home_objects_07",
+          "text": "灯",
+          "pinyin": "dēng",
+          "meaning": { "en": "lamp; light", "ar": "مصباح؛ ضوء" },
+          "art": { "type": "illustration", "key": "lamp" },
+          "hsk": 3
+        },
+        {
+          "id": "v_home_objects_08",
+          "text": "电视",
+          "pinyin": "diàn shì",
+          "meaning": { "en": "TV", "ar": "تلفاز" },
+          "art": { "type": "illustration", "key": "tv" },
+          "hsk": 1
+        },
+        {
+          "id": "v_home_objects_09",
+          "text": "电脑",
+          "pinyin": "diàn nǎo",
+          "meaning": { "en": "computer", "ar": "حاسوب" },
+          "art": { "type": "illustration", "key": "computer" },
+          "hsk": 1
+        },
+        {
+          "id": "v_home_objects_10",
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "meaning": { "en": "mobile phone", "ar": "هاتف محمول" },
+          "art": { "type": "illustration", "key": "phone" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["我", "wǒ"], ["的", "de"], ["手机", "shǒu jī"], ["在", "zài"], ["哪里", "nǎ lǐ"], ["？", ""]],
+            "meaning": { "en": "Where is my phone?", "ar": "أين هاتفي؟" }
+          }
+        },
+        {
+          "id": "v_home_objects_11",
+          "text": "书",
+          "pinyin": "shū",
+          "meaning": { "en": "book", "ar": "كتاب" },
+          "art": { "type": "illustration", "key": "book" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["这", "zhè"], ["本", "běn"], ["书", "shū"], ["很", "hěn"], ["好", "hǎo"], ["。", ""]],
+            "meaning": { "en": "This book is good.", "ar": "هذا الكتاب جيد." }
+          }
+        },
+        {
+          "id": "v_home_objects_12",
+          "text": "笔",
+          "pinyin": "bǐ",
+          "meaning": { "en": "pen", "ar": "قلم" },
+          "art": { "type": "illustration", "key": "pen" }
+        },
+        {
+          "id": "v_home_objects_13",
+          "text": "杯子",
+          "pinyin": "bēi zi",
+          "meaning": { "en": "cup; glass", "ar": "كوب" },
+          "art": { "type": "illustration", "key": "cup" },
+          "hsk": 1
+        },
+        {
+          "id": "v_home_objects_14",
+          "text": "钥匙",
+          "pinyin": "yào shi",
+          "meaning": { "en": "key", "ar": "مفتاح" },
+          "art": { "type": "illustration", "key": "key" }
+        },
+        {
+          "id": "v_home_objects_15",
+          "text": "钱",
+          "pinyin": "qián",
+          "meaning": { "en": "money", "ar": "مال؛ نقود" },
+          "art": { "type": "illustration", "key": "money" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["没有", "méi yǒu"], ["钱", "qián"], ["。", ""]],
+            "meaning": { "en": "I don't have any money.", "ar": "ليس معي مال." }
+          }
+        },
+        {
+          "id": "v_home_objects_16",
+          "text": "手表",
+          "pinyin": "shǒu biǎo",
+          "meaning": { "en": "wristwatch", "ar": "ساعة يد" },
+          "art": { "type": "illustration", "key": "watch" },
+          "hsk": 2
+        },
+        {
+          "id": "v_home_objects_17",
+          "text": "雨伞",
+          "pinyin": "yǔ sǎn",
+          "meaning": { "en": "umbrella", "ar": "مظلة" },
+          "art": { "type": "illustration", "key": "umbrella" }
+        },
+        {
+          "id": "v_home_objects_18",
+          "text": "包",
+          "pinyin": "bāo",
+          "meaning": { "en": "bag", "ar": "حقيبة" },
+          "art": { "type": "illustration", "key": "bag" },
+          "hsk": 3
+        },
+        {
+          "id": "v_home_objects_19",
+          "text": "礼物",
+          "pinyin": "lǐ wù",
+          "meaning": { "en": "gift", "ar": "هدية" },
+          "art": { "type": "illustration", "key": "gift" },
+          "hsk": 3,
+          "example": {
+            "tokens": [
+              ["这", "zhè"],
+              ["是", "shì"],
+              ["给", "gěi"],
+              ["你", "nǐ"],
+              ["的", "de"],
+              ["礼物", "lǐ wù"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "This is a gift for you.", "ar": "هذه هدية لك." }
+          }
+        },
+        {
+          "id": "v_home_objects_20",
+          "text": "照相机",
+          "pinyin": "zhào xiàng jī",
+          "meaning": { "en": "camera", "ar": "كاميرا" },
+          "art": { "type": "illustration", "key": "camera" },
+          "hsk": 3
+        },
+        {
+          "id": "v_home_objects_21",
+          "text": "票",
+          "pinyin": "piào",
+          "meaning": { "en": "ticket", "ar": "تذكرة" },
+          "art": { "type": "illustration", "key": "ticket" },
+          "hsk": 2
+        },
+        {
+          "id": "v_home_objects_22",
+          "text": "地图",
+          "pinyin": "dì tú",
+          "meaning": { "en": "map", "ar": "خريطة" },
+          "art": { "type": "illustration", "key": "map" },
+          "hsk": 3
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "title": { "en": "Clothes", "ar": "الملابس", "zh": "衣服" },
+      "icon": "shirt",
+      "color": "plum",
+      "items": [
+        {
+          "id": "v_clothes_01",
+          "text": "衣服",
+          "pinyin": "yī fu",
+          "meaning": { "en": "clothes", "ar": "ملابس" },
+          "art": { "type": "glyph" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["买", "mǎi"], ["衣服", "yī fu"], ["。", ""]],
+            "meaning": { "en": "I want to buy clothes.", "ar": "أريد أن أشتري ملابس." }
+          }
+        },
+        {
+          "id": "v_clothes_02",
+          "text": "衬衫",
+          "pinyin": "chèn shān",
+          "meaning": { "en": "shirt", "ar": "قميص" },
+          "art": { "type": "illustration", "key": "shirt" },
+          "hsk": 3
+        },
+        {
+          "id": "v_clothes_03",
+          "text": "裤子",
+          "pinyin": "kù zi",
+          "meaning": { "en": "trousers", "ar": "بنطال" },
+          "art": { "type": "illustration", "key": "pants" },
+          "hsk": 3
+        },
+        {
+          "id": "v_clothes_04",
+          "text": "裙子",
+          "pinyin": "qún zi",
+          "meaning": { "en": "skirt; dress", "ar": "تنورة؛ فستان" },
+          "art": { "type": "illustration", "key": "dress" },
+          "hsk": 3
+        },
+        {
+          "id": "v_clothes_05",
+          "text": "大衣",
+          "pinyin": "dà yī",
+          "meaning": { "en": "coat", "ar": "معطف" },
+          "art": { "type": "illustration", "key": "coat" },
+          "example": {
+            "tokens": [
+              ["今天", "jīn tiān"],
+              ["很", "hěn"],
+              ["冷", "lěng"],
+              ["，", ""],
+              ["穿", "chuān"],
+              ["大衣", "dà yī"],
+              ["吧", "ba"],
+              ["！", ""]
+            ],
+            "meaning": { "en": "It's cold today, wear a coat!", "ar": "الجو بارد اليوم، البس معطفًا!" }
+          }
+        },
+        {
+          "id": "v_clothes_06",
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": { "en": "shoes", "ar": "حذاء" },
+          "art": { "type": "illustration", "key": "shoes" }
+        },
+        {
+          "id": "v_clothes_07",
+          "text": "袜子",
+          "pinyin": "wà zi",
+          "meaning": { "en": "socks", "ar": "جوارب" },
+          "art": { "type": "illustration", "key": "socks" }
+        },
+        {
+          "id": "v_clothes_08",
+          "text": "帽子",
+          "pinyin": "mào zi",
+          "meaning": { "en": "hat", "ar": "قبعة" },
+          "art": { "type": "illustration", "key": "hat" },
+          "hsk": 3,
+          "example": {
+            "tokens": [["这个", "zhè ge"], ["帽子", "mào zi"], ["很", "hěn"], ["漂亮", "piào liang"], ["。", ""]],
+            "meaning": { "en": "This hat is beautiful.", "ar": "هذه القبعة جميلة." }
+          }
+        },
+        {
+          "id": "v_clothes_09",
+          "text": "眼镜",
+          "pinyin": "yǎn jìng",
+          "meaning": { "en": "glasses", "ar": "نظارة" },
+          "art": { "type": "illustration", "key": "glasses" }
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": { "en": "Actions", "ar": "الأفعال", "zh": "动作" },
+      "icon": "run",
+      "color": "grass",
+      "items": [
+        {
+          "id": "v_verbs_01",
+          "text": "吃",
+          "pinyin": "chī",
+          "meaning": { "en": "eat", "ar": "يأكل" },
+          "art": { "type": "illustration", "key": "eat" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["你", "nǐ"], ["吃", "chī"], ["饭", "fàn"], ["了", "le"], ["吗", "ma"], ["？", ""]],
+            "meaning": { "en": "Have you eaten?", "ar": "هل أكلت؟" }
+          }
+        },
+        {
+          "id": "v_verbs_02",
+          "text": "喝",
+          "pinyin": "hē",
+          "meaning": { "en": "drink", "ar": "يشرب" },
+          "art": { "type": "illustration", "key": "drink" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["你", "nǐ"], ["想", "xiǎng"], ["喝", "hē"], ["什么", "shén me"], ["？", ""]],
+            "meaning": { "en": "What would you like to drink?", "ar": "ماذا تريد أن تشرب؟" }
+          }
+        },
+        {
+          "id": "v_verbs_03",
+          "text": "睡觉",
+          "pinyin": "shuì jiào",
+          "meaning": { "en": "sleep", "ar": "ينام" },
+          "art": { "type": "illustration", "key": "sleep" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["十", "shí"], ["点", "diǎn"], ["睡觉", "shuì jiào"], ["。", ""]],
+            "meaning": { "en": "I go to bed at ten.", "ar": "أنام في الساعة العاشرة." }
+          }
+        },
+        {
+          "id": "v_verbs_04",
+          "text": "走",
+          "pinyin": "zǒu",
+          "meaning": { "en": "walk", "ar": "يمشي" },
+          "art": { "type": "illustration", "key": "walk" },
+          "hsk": 2
+        },
+        {
+          "id": "v_verbs_05",
+          "text": "跑",
+          "pinyin": "pǎo",
+          "meaning": { "en": "run", "ar": "يركض" },
+          "art": { "type": "illustration", "key": "run" }
+        },
+        {
+          "id": "v_verbs_06",
+          "text": "看",
+          "pinyin": "kàn",
+          "meaning": { "en": "look; watch", "ar": "ينظر؛ يشاهد" },
+          "art": { "type": "illustration", "key": "look" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["喜欢", "xǐ huan"], ["看", "kàn"], ["书", "shū"], ["。", ""]],
+            "meaning": { "en": "I like reading books.", "ar": "أحب قراءة الكتب." }
+          }
+        },
+        {
+          "id": "v_verbs_07",
+          "text": "听",
+          "pinyin": "tīng",
+          "meaning": { "en": "listen", "ar": "يستمع" },
+          "art": { "type": "illustration", "key": "listen" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_08",
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": { "en": "speak; say", "ar": "يتكلم؛ يقول" },
+          "art": { "type": "illustration", "key": "speak" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["你", "nǐ"], ["说", "shuō"], ["什么", "shén me"], ["？", ""]],
+            "meaning": { "en": "What did you say?", "ar": "ماذا قلت؟" }
+          }
+        },
+        {
+          "id": "v_verbs_09",
+          "text": "读",
+          "pinyin": "dú",
+          "meaning": { "en": "read", "ar": "يقرأ" },
+          "art": { "type": "illustration", "key": "read" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_10",
+          "text": "写",
+          "pinyin": "xiě",
+          "meaning": { "en": "write", "ar": "يكتب" },
+          "art": { "type": "illustration", "key": "write" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_11",
+          "text": "唱歌",
+          "pinyin": "chàng gē",
+          "meaning": { "en": "sing", "ar": "يغني" },
+          "art": { "type": "illustration", "key": "sing" },
+          "hsk": 2
+        },
+        {
+          "id": "v_verbs_12",
+          "text": "跳舞",
+          "pinyin": "tiào wǔ",
+          "meaning": { "en": "dance", "ar": "يرقص" },
+          "art": { "type": "illustration", "key": "dance" },
+          "hsk": 2
+        },
+        {
+          "id": "v_verbs_13",
+          "text": "游泳",
+          "pinyin": "yóu yǒng",
+          "meaning": { "en": "swim", "ar": "يسبح" },
+          "art": { "type": "illustration", "key": "swim" },
+          "hsk": 2
+        },
+        {
+          "id": "v_verbs_14",
+          "text": "做饭",
+          "pinyin": "zuò fàn",
+          "meaning": { "en": "cook", "ar": "يطبخ" },
+          "art": { "type": "illustration", "key": "cook" }
+        },
+        {
+          "id": "v_verbs_15",
+          "text": "工作",
+          "pinyin": "gōng zuò",
+          "meaning": { "en": "work", "ar": "يعمل" },
+          "art": { "type": "illustration", "key": "work" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_16",
+          "text": "学习",
+          "pinyin": "xué xí",
+          "meaning": { "en": "study", "ar": "يدرس؛ يتعلم" },
+          "art": { "type": "illustration", "key": "study" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["在", "zài"], ["学习", "xué xí"], ["汉语", "Hàn yǔ"], ["。", ""]],
+            "meaning": { "en": "I'm studying Chinese.", "ar": "أنا أدرس اللغة الصينية." }
+          }
+        },
+        {
+          "id": "v_verbs_17",
+          "text": "玩",
+          "pinyin": "wán",
+          "meaning": { "en": "play", "ar": "يلعب" },
+          "art": { "type": "illustration", "key": "play" },
+          "hsk": 2
+        },
+        {
+          "id": "v_verbs_18",
+          "text": "买",
+          "pinyin": "mǎi",
+          "meaning": { "en": "buy", "ar": "يشتري" },
+          "art": { "type": "illustration", "key": "buy" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["想", "xiǎng"], ["买", "mǎi"], ["这个", "zhè ge"], ["。", ""]],
+            "meaning": { "en": "I want to buy this.", "ar": "أريد أن أشتري هذا." }
+          }
+        },
+        {
+          "id": "v_verbs_19",
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": { "en": "think; want", "ar": "يفكر؛ يريد" },
+          "art": { "type": "illustration", "key": "think" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_20",
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": { "en": "go", "ar": "يذهب" },
+          "art": { "type": "illustration", "key": "go" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["你", "nǐ"], ["去", "qù"], ["哪里", "nǎ lǐ"], ["？", ""]],
+            "meaning": { "en": "Where are you going?", "ar": "إلى أين تذهب؟" }
+          }
+        },
+        {
+          "id": "v_verbs_21",
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": { "en": "come", "ar": "يأتي" },
+          "art": { "type": "illustration", "key": "come" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_22",
+          "text": "坐",
+          "pinyin": "zuò",
+          "meaning": { "en": "sit; take (a bus, train…)", "ar": "يجلس؛ يركب (وسيلة نقل)" },
+          "art": { "type": "illustration", "key": "sit" },
+          "hsk": 1
+        },
+        {
+          "id": "v_verbs_23",
+          "text": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "meaning": { "en": "make a phone call", "ar": "يتصل هاتفيًا" },
+          "art": { "type": "illustration", "key": "call" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["给", "gěi"], ["妈妈", "mā ma"], ["打", "dǎ"], ["电话", "diàn huà"], ["。", ""]],
+            "meaning": { "en": "I'm calling my mom.", "ar": "أنا أتصل بأمي." }
+          }
+        },
+        {
+          "id": "v_verbs_24",
+          "text": "休息",
+          "pinyin": "xiū xi",
+          "meaning": { "en": "rest", "ar": "يرتاح" },
+          "art": { "type": "illustration", "key": "pic_rest" },
+          "hsk": 2
+        }
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": { "en": "Adjectives", "ar": "الصفات", "zh": "形容词" },
+      "icon": "beautiful",
+      "color": "flame",
+      "items": [
+        {
+          "id": "v_adjectives_01",
+          "text": "大",
+          "pinyin": "dà",
+          "meaning": { "en": "big", "ar": "كبير" },
+          "art": { "type": "illustration", "key": "pic_big" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["这个", "zhè ge"], ["房间", "fáng jiān"], ["很", "hěn"], ["大", "dà"], ["。", ""]],
+            "meaning": { "en": "This room is big.", "ar": "هذه الغرفة كبيرة." }
+          }
+        },
+        {
+          "id": "v_adjectives_02",
+          "text": "小",
+          "pinyin": "xiǎo",
+          "meaning": { "en": "small", "ar": "صغير" },
+          "art": { "type": "illustration", "key": "pic_small" },
+          "hsk": 1
+        },
+        {
+          "id": "v_adjectives_03",
+          "text": "多",
+          "pinyin": "duō",
+          "meaning": { "en": "many; much", "ar": "كثير" },
+          "art": { "type": "illustration", "key": "many" },
+          "hsk": 1
+        },
+        {
+          "id": "v_adjectives_04",
+          "text": "少",
+          "pinyin": "shǎo",
+          "meaning": { "en": "few; little", "ar": "قليل" },
+          "art": { "type": "illustration", "key": "few" },
+          "hsk": 1
+        },
+        {
+          "id": "v_adjectives_05",
+          "text": "好",
+          "pinyin": "hǎo",
+          "meaning": { "en": "good", "ar": "جيد" },
+          "art": { "type": "illustration", "key": "good" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["他", "tā"], ["是", "shì"], ["好", "hǎo"], ["人", "rén"], ["。", ""]],
+            "meaning": { "en": "He is a good person.", "ar": "إنه شخص طيب." }
+          }
+        },
+        {
+          "id": "v_adjectives_06",
+          "text": "坏",
+          "pinyin": "huài",
+          "meaning": { "en": "bad; broken", "ar": "سيئ؛ معطّل" },
+          "art": { "type": "illustration", "key": "bad" },
+          "hsk": 3
+        },
+        {
+          "id": "v_adjectives_07",
+          "text": "新",
+          "pinyin": "xīn",
+          "meaning": { "en": "new", "ar": "جديد" },
+          "art": { "type": "illustration", "key": "new" },
+          "hsk": 2
+        },
+        {
+          "id": "v_adjectives_08",
+          "text": "旧",
+          "pinyin": "jiù",
+          "meaning": { "en": "old (not new)", "ar": "قديم" },
+          "art": { "type": "illustration", "key": "old" },
+          "hsk": 3
+        },
+        {
+          "id": "v_adjectives_09",
+          "text": "贵",
+          "pinyin": "guì",
+          "meaning": { "en": "expensive", "ar": "غالٍ" },
+          "art": { "type": "illustration", "key": "expensive" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["这个", "zhè ge"], ["太", "tài"], ["贵", "guì"], ["了", "le"], ["！", ""]],
+            "meaning": { "en": "This is too expensive!", "ar": "هذا غالٍ جدًا!" }
+          }
+        },
+        {
+          "id": "v_adjectives_10",
+          "text": "便宜",
+          "pinyin": "pián yi",
+          "meaning": { "en": "cheap", "ar": "رخيص" },
+          "art": { "type": "illustration", "key": "cheap" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["能", "néng"], ["便宜", "pián yi"], ["一点", "yì diǎn"], ["吗", "ma"], ["？", ""]],
+            "meaning": { "en": "Can you make it a bit cheaper?", "ar": "هل يمكن أن يكون أرخص قليلًا؟" }
+          }
+        },
+        {
+          "id": "v_adjectives_11",
+          "text": "快",
+          "pinyin": "kuài",
+          "meaning": { "en": "fast", "ar": "سريع" },
+          "art": { "type": "illustration", "key": "fast" },
+          "hsk": 2,
+          "example": {
+            "tokens": [["快", "kuài"], ["来", "lái"], ["！", ""]],
+            "meaning": { "en": "Come quickly!", "ar": "تعال بسرعة!" }
+          }
+        },
+        {
+          "id": "v_adjectives_12",
+          "text": "慢",
+          "pinyin": "màn",
+          "meaning": { "en": "slow", "ar": "بطيء" },
+          "art": { "type": "illustration", "key": "slow" },
+          "hsk": 2
+        },
+        {
+          "id": "v_adjectives_13",
+          "text": "漂亮",
+          "pinyin": "piào liang",
+          "meaning": { "en": "pretty, beautiful", "ar": "جميل" },
+          "art": { "type": "illustration", "key": "beautiful" },
+          "hsk": 1,
+          "example": {
+            "tokens": [
+              ["你", "nǐ"],
+              ["的", "de"],
+              ["衣服", "yī fu"],
+              ["很", "hěn"],
+              ["漂亮", "piào liang"],
+              ["。", ""]
+            ],
+            "meaning": { "en": "Your clothes are beautiful.", "ar": "ملابسك جميلة." }
+          }
+        },
+        {
+          "id": "v_adjectives_14",
+          "text": "高",
+          "pinyin": "gāo",
+          "meaning": { "en": "tall; high", "ar": "طويل؛ مرتفع" },
+          "art": { "type": "glyph" },
+          "hsk": 2
+        },
+        {
+          "id": "v_adjectives_15",
+          "text": "长",
+          "pinyin": "cháng",
+          "meaning": { "en": "long", "ar": "طويل" },
+          "art": { "type": "glyph" },
+          "hsk": 2
+        },
+        {
+          "id": "v_adjectives_16",
+          "text": "短",
+          "pinyin": "duǎn",
+          "meaning": { "en": "short", "ar": "قصير" },
+          "art": { "type": "glyph" },
+          "hsk": 3
+        },
+        {
+          "id": "v_adjectives_17",
+          "text": "热",
+          "pinyin": "rè",
+          "meaning": { "en": "hot", "ar": "حار" },
+          "art": { "type": "illustration", "key": "hot" },
+          "hsk": 1
+        },
+        {
+          "id": "v_adjectives_18",
+          "text": "冷",
+          "pinyin": "lěng",
+          "meaning": { "en": "cold", "ar": "بارد" },
+          "art": { "type": "illustration", "key": "cold" },
+          "hsk": 1,
+          "example": {
+            "tokens": [["我", "wǒ"], ["很", "hěn"], ["冷", "lěng"], ["。", ""]],
+            "meaning": { "en": "I'm cold.", "ar": "أشعر بالبرد." }
+          }
+        }
+      ]
+    }
+  ]
+}
